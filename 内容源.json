@@ -1,0 +1,4522 @@
+{
+ "版本": 1,
+ "说明": "这个文件是四六级作文模板页面的唯一内容源。改这里，再跑 build_site2.py，页面就重建。\n规则：\n1) 只改「标题 / 题干英文 / 中文题意 / 空位里的英文和中文 / 开头句 / 称呼 / 广告结尾」这些字段；\n2) 不要改 id、空位编号（N1、N8 这些）、样式 三个字段，它们是程序认位置用的；\n3) 空位英文必须是名词短语或一句完整短句（第 ⑧ 句），不要写成长段落；\n4) 改完保存为 UTF-8，别改文件名。",
+ "四级": [
+  {
+   "id": "2016.12|卷一",
+   "年份": "2016.12",
+   "卷次": "卷一",
+   "标题": "毕业选择：就业还是考研",
+   "题型": "观点·二选一",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay. Suppose you have two options upon graduation: one is to take a job in a company and the other to go to a graduate school. You are to make a choice between the two. Write an essay to explain the reasons for your choice. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文。假设毕业时你有两个选择：一是去公司工作，二是读研。你要在两者之间作出选择，并说明你选择的理由。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "a job or graduate school",
+     "中文": "工作还是读研"
+    },
+    "N2": {
+     "英文": "which failure you could survive",
+     "中文": "哪一种失败你扛得住"
+    },
+    "N3": {
+     "英文": "the salary the first offer brings",
+     "中文": "第一份录用函给的工资"
+    },
+    "N4": {
+     "英文": "the three years that cannot be recovered",
+     "中文": "那三年再也拿不回来"
+    },
+    "N5": {
+     "英文": "a reading list finished before June",
+     "中文": "六月前就该读完的书单"
+    },
+    "N6": {
+     "英文": "a supervisor who answers emails",
+     "中文": "一位会回你邮件的导师"
+    },
+    "N7": {
+     "英文": "a monthly amount you can live on",
+     "中文": "一份够生活的月收入"
+    },
+    "N8": {
+     "英文": "my cousin took the job first and came back to the exam two years later",
+     "中文": "表哥先工作，两年后又回来考研"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 172
+  },
+  {
+   "id": "2016.12|卷三",
+   "年份": "2016.12",
+   "卷次": "卷三",
+   "标题": "毕业选择：就业还是创业",
+   "题型": "观点·二选一",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay. Suppose you have two options upon graduation: one is to find a job somewhere and the other to start a business of your own. You are to make a decision. Write an essay to explain the reasons for your decision. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文。假设毕业时你有两个选择：一是去某个地方找份工作，二是自己创业。你要作出决定，并说明你决定的理由。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "a job or a business of your own",
+     "中文": "工作还是自己创业"
+    },
+    "N2": {
+     "英文": "which failure you could survive",
+     "中文": "哪一种失败你能扛得住"
+    },
+    "N3": {
+     "英文": "a salary on the tenth",
+     "中文": "每月十号准时到账的工资"
+    },
+    "N4": {
+     "英文": "the three years that cannot be recovered",
+     "中文": "那三年再也拿不回来"
+    },
+    "N5": {
+     "英文": "save three months before you start",
+     "中文": "签字前先存够三个月的钱"
+    },
+    "N6": {
+     "英文": "one thing sold to real customers",
+     "中文": "先卖给真人一件小东西"
+    },
+    "N7": {
+     "英文": "a date next June",
+     "中文": "明年六月可以回头检查的那一天"
+    },
+    "N8": {
+     "英文": "a friend opened a shop with two classmates and was job hunting again within a year",
+     "中文": "朋友和两个同学开了店，不到一年又回去找工作"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 176
+  },
+  {
+   "id": "2016.12|卷二",
+   "年份": "2016.12",
+   "卷次": "卷二",
+   "标题": "毕业选择：国企还是合资企业",
+   "题型": "观点·二选一",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay. Suppose you have two options upon graduation: one is to work in a state-owned business and the other in a joint venture. You are to make a choice between the two. Write an essay to explain the reasons for your choice. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文。假设毕业时你有两个选择：一是去国有企业工作，二是去合资企业工作。你要在两者之间作出选择，并说明你选择的理由。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "the two offers on the table",
+     "中文": "摆在面前的这两个录用机会"
+    },
+    "N2": {
+     "英文": "what training you are buying",
+     "中文": "你买的到底是什么训练"
+    },
+    "N3": {
+     "英文": "the stability of the state-owned firm",
+     "中文": "国企的稳定"
+    },
+    "N4": {
+     "英文": "the years spent learning one narrow job",
+     "中文": "那几年只学了一道窄工序"
+    },
+    "N5": {
+     "英文": "a written description of the daily work",
+     "中文": "一份写清楚的日常工作说明"
+    },
+    "N6": {
+     "英文": "the name of the manager you would report to",
+     "中文": "你要汇报的那位主管的名字"
+    },
+    "N7": {
+     "英文": "one talk with someone who left",
+     "中文": "和一个已经离职的人聊一次"
+    },
+    "N8": {
+     "英文": "a friend took the higher pay and stopped reading anything",
+     "中文": "朋友选了高薪那份，后来什么书都不看了"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 173
+  },
+  {
+   "id": "2016.6|卷一",
+   "年份": "2016.6",
+   "卷次": "卷一",
+   "标题": "写信感谢父母或家人",
+   "题型": "应用文·感谢信",
+   "样式": "thanks",
+   "题干英文": "For this part, you are allowed 30 minutes to write a letter to express your thanks to your parents or any family members upon making memorable achievement. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一封信，在你取得难忘的成绩之后，向父母或任意一位家人表达感谢。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "seven years of school fees and a lift to school at six every morning",
+     "中文": "七年的学费，和清晨六点的接送"
+    },
+    "N9": {
+     "英文": "neither of you bought a single thing for yourself that whole year",
+     "中文": "那一年你们谁也没给自己添过一件东西"
+    },
+    "N10": {
+     "英文": "the light in the kitchen at five thirty",
+     "中文": "五点半厨房里亮着的那盏灯"
+    },
+    "N11": {
+     "英文": "the way you never asked what my marks were",
+     "中文": "你们从不追问我考了多少分"
+    },
+    "N12": {
+     "英文": "call home on Sunday without being reminded",
+     "中文": "不用人提醒，周日主动打电话回家"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "Mum and Dad",
+   "称呼中文": "爸爸妈妈",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 160
+  },
+  {
+   "id": "2016.6|卷二",
+   "年份": "2016.6",
+   "卷次": "卷二",
+   "标题": "写信感谢中学老师",
+   "题型": "应用文·感谢信",
+   "样式": "thanks",
+   "题干英文": "For this part, you are allowed 30 minutes to write a letter to express your thanks to one of your school teachers upon entering college. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一封信，在你进入大学之际，向中学的一位老师表达感谢。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "three years of after-class answers after the last bell",
+     "中文": "三年来课后的那些答疑"
+    },
+    "N9": {
+     "英文": "you stayed behind every Thursday and nobody paid you for it",
+     "中文": "每个周四你都留下来，没人给你一分钱"
+    },
+    "N10": {
+     "英文": "the red pen marks on every composition I handed in",
+     "中文": "作文本上那些红笔批注"
+    },
+    "N11": {
+     "英文": "the one sentence you said the night I wanted to give up physics",
+     "中文": "我想放弃物理时你说的那句话"
+    },
+    "N12": {
+     "英文": "send you one honest letter every single term",
+     "中文": "每学期给你写一封说真话的信"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "Mr Wang",
+   "称呼中文": "王老师",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 160
+  },
+  {
+   "id": "2017.12|卷一",
+   "年份": "2017.12",
+   "卷次": "卷一",
+   "标题": "如何处理父母与孩子的关系",
+   "题型": "措施·关系",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write a short essay on how to best handle the relationship between parents and children. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈谈如何最好地处理父母与子女之间的关系。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "the gap between parents and children",
+     "中文": "父母和孩子之间的那道缝"
+    },
+    "N2": {
+     "英文": "the ten minutes a week they talk",
+     "中文": "一周里真正说话的十分钟"
+    },
+    "N3": {
+     "英文": "the money parents spend on a child",
+     "中文": "父母花在孩子身上的钱"
+    },
+    "N4": {
+     "英文": "the sentence neither of them ever says",
+     "中文": "两个人谁都没说出口的那句话"
+    },
+    "N5": {
+     "英文": "a Sunday call that is not about money",
+     "中文": "一个不谈钱的周日电话"
+    },
+    "N6": {
+     "英文": "one meal cooked together each week",
+     "中文": "每周一起做的一顿饭"
+    },
+    "N7": {
+     "英文": "a rule that advice is asked for first",
+     "中文": "一条规矩：先被问，再给建议"
+    },
+    "N8": {
+     "英文": "my aunt and her son say everything to each other through me",
+     "中文": "饭桌上，姑妈和她儿子的话全靠我转述"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 168
+  },
+  {
+   "id": "2017.12|卷三",
+   "年份": "2017.12",
+   "卷次": "卷三",
+   "标题": "如何处理医患关系",
+   "题型": "措施·关系",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write a short essay on how to best handle the relationship between doctors and patients. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈谈如何最好地处理医患之间的关系。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "the distance between doctors and patients",
+     "中文": "医生和病人之间的距离"
+    },
+    "N2": {
+     "英文": "how much a patient actually understands",
+     "中文": "病人到底听懂了多"
+    },
+    "N3": {
+     "英文": "the skill of the doctor",
+     "中文": "医生的技术"
+    },
+    "N4": {
+     "英文": "the instruction nobody dares to ask about",
+     "中文": "谁也不敢追问的那句医嘱"
+    },
+    "N5": {
+     "英文": "five minutes of explanation before the prescription",
+     "中文": "开药前的五分钟解释"
+    },
+    "N6": {
+     "英文": "a sheet written in plain language",
+     "中文": "一张说人话的说明单"
+    },
+    "N7": {
+     "英文": "one number that answers after discharge",
+     "中文": "一个出院后也打得通的电话"
+    },
+    "N8": {
+     "英文": "my father nodded at the doctor and then asked me what it meant",
+     "中文": "我爸对医生点头，回头问我那是什么意思"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 163
+  },
+  {
+   "id": "2017.12|卷二",
+   "年份": "2017.12",
+   "卷次": "卷二",
+   "标题": "如何处理师生关系",
+   "题型": "措施·关系",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write a short essay on how to best handle the relationship between teachers and students. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈谈如何最好地处理师生之间的关系。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "the distance between teachers and students",
+     "中文": "师生之间的距离"
+    },
+    "N2": {
+     "英文": "the questions that never reach the office",
+     "中文": "永远到不了办公室的那些问题"
+    },
+    "N3": {
+     "英文": "the marks a teacher gives",
+     "中文": "老师给的那个分数"
+    },
+    "N4": {
+     "英文": "the student who stops asking in week three",
+     "中文": "第三周就不再提问的学生"
+    },
+    "N5": {
+     "英文": "ten minutes of every seminar kept for questions",
+     "中文": "每节课留十分钟提问"
+    },
+    "N6": {
+     "英文": "an office hour printed on the door",
+     "中文": "印在门上的答疑时间"
+    },
+    "N7": {
+     "英文": "one email a week that gets a reply",
+     "中文": "每周一封必定有回复的邮件"
+    },
+    "N8": {
+     "英文": "I stopped asking my maths teacher questions after the third week",
+     "中文": "第三周起，我就不再问数学老师题了"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 167
+  },
+  {
+   "id": "2017.6|卷一",
+   "年份": "2017.6",
+   "卷次": "卷一",
+   "标题": "卖二手自行车",
+   "题型": "广告",
+   "样式": "ad",
+   "题干英文": "For this part, you are allowed 30 minutes to write an advertisement on your campus website to sell a bicycle you used at college. Your advertisement may include its brand, features, condition and price, and your contact information. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：在校园网站上写一则广告，出售你大学期间用过的自行车。广告可以包括品牌、特点、车况与价格，以及你的联系方式。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "bicycle",
+     "中文": "一辆二手自行车"
+    },
+    "N2": {
+     "英文": "the spring of last year",
+     "中文": "去年春天"
+    },
+    "N3": {
+     "英文": "riding to the lab and back every day",
+     "中文": "往返实验室上下课"
+    },
+    "N4": {
+     "英文": "an aluminium frame that weighs almost nothing in the hand",
+     "中文": "几乎没重量的铝架"
+    },
+    "N5": {
+     "英文": "gears that still shift cleanly after two years",
+     "中文": "变速还很清楚"
+    },
+    "N6": {
+     "英文": "a lock and a pump",
+     "中文": "一把锁和一个打气筒"
+    },
+    "N7": {
+     "英文": "260 yuan",
+     "中文": "260 元"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "It is parked outside Building 7. Call 138-0000-0000, or come and look at it any evening.",
+   "广告结尾中文": "车停在七栋楼下。电话 138-0000-0000，或者傍晚过来自己看。",
+   "词数": 165
+  },
+  {
+   "id": "2017.6|卷三",
+   "年份": "2017.6",
+   "卷次": "卷三",
+   "标题": "校园网卖二手电脑",
+   "题型": "广告",
+   "样式": "ad",
+   "题干英文": "For this part, you are allowed 30 minutes to write an advertisement on your campus website to sell a computer you used at college. Your advertisement may include its brand, specifications/features, condition and price, and your contact information. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：在校园网站上写一则广告，出售你大学期间用过的电脑。广告可以包括品牌、规格／配置与特点、机况与价格，以及你的联系方式。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "laptop",
+     "中文": "一台二手笔记本电脑"
+    },
+    "N2": {
+     "英文": "2022",
+     "中文": "2022年"
+    },
+    "N3": {
+     "英文": "writing and online classes",
+     "中文": "写论文和上网课"
+    },
+    "N4": {
+     "英文": "an i7 processor and 16 GB of memory",
+     "中文": "i7 处理器和 16G 内存"
+    },
+    "N5": {
+     "英文": "a battery that still lasts six hours of classes",
+     "中文": "电池还能撑六个小时"
+    },
+    "N6": {
+     "英文": "the original charger and a padded sleeve",
+     "中文": "充电器和内胆包"
+    },
+    "N7": {
+     "英文": "1,800 yuan",
+     "中文": "1800 元"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "It can be seen any afternoon this week. Call 138-0000-0000, or leave a message and I will bring it to your dorm.",
+   "广告结尾中文": "这周任意下午都可以来看。电话 138-0000-0000，或者留个言，我给你送到宿舍。",
+   "词数": 163
+  },
+  {
+   "id": "2017.6|卷二",
+   "年份": "2017.6",
+   "卷次": "卷二",
+   "标题": "卖用过的课程书",
+   "题型": "广告",
+   "样式": "ad",
+   "题干英文": "For this part, you are allowed 30 minutes to write an advertisement on your campus website to sell some of the course books you used at college. Your advertisement may include a brief description of their content, their condition and price, and your contact information. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：在校园网站上写一则广告，出售你大学期间用过的部分教材。广告可以包括内容简介、书况与价格，以及你的联系方式。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "set of course books",
+     "中文": "一套用过的课程教材"
+    },
+    "N2": {
+     "英文": "last September",
+     "中文": "去年九月"
+    },
+    "N3": {
+     "英文": "one term of CET-4 preparation",
+     "中文": "一学期四级备考"
+    },
+    "N4": {
+     "英文": "twelve books with almost no notes in them",
+     "中文": "十二本几乎没写字的书"
+    },
+    "N5": {
+     "英文": "the answer keys and the audio files",
+     "中文": "答案册和音频"
+    },
+    "N6": {
+     "英文": "a list of the pages I actually used",
+     "中文": "一张我实际用过的页码清单"
+    },
+    "N7": {
+     "英文": "80 yuan for the set",
+     "中文": "整套 80 元"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "They are in a box outside Room 302. Call 138-0000-0000 and I will carry them downstairs.",
+   "广告结尾中文": "书在 302 门外的箱子里。电话 138-0000-0000，我给你搬下楼。",
+   "词数": 162
+  },
+  {
+   "id": "2018.12|卷一",
+   "年份": "2018.12",
+   "卷次": "卷一",
+   "标题": "在大城市生活的挑战",
+   "题型": "挑战",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write a short essay on the challenges of living in a big city. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈在大城市生活所面临的挑战。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "living in a big city",
+     "中文": "在大城市生活"
+    },
+    "N2": {
+     "英文": "the hours a day it quietly takes",
+     "中文": "它每天悄悄拿走的那几个小时"
+    },
+    "N3": {
+     "英文": "the salary the city pays",
+     "中文": "这座城市给的薪水"
+    },
+    "N4": {
+     "英文": "the friend you stop calling",
+     "中文": "那个你不再联系的朋友"
+    },
+    "N5": {
+     "英文": "a room within walking distance",
+     "中文": "一间走路能到的房子"
+    },
+    "N6": {
+     "英文": "one evening a week with no commute",
+     "中文": "每周一个不用通勤的晚上"
+    },
+    "N7": {
+     "英文": "a budget that pays the rent first",
+     "中文": "先留房租的那份预算"
+    },
+    "N8": {
+     "英文": "my neighbour of three years moved out and I heard about it later",
+     "中文": "住了三年的邻居搬走，我是后来才知道的"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 160
+  },
+  {
+   "id": "2018.12|卷三",
+   "年份": "2018.12",
+   "卷次": "卷三",
+   "标题": "毕业后开始职业生涯的挑战",
+   "题型": "挑战",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write a short essay on the challenges of starting a career after graduation. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈毕业后开始职业生涯所面临的挑战。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "starting a career after graduation",
+     "中文": "毕业后开始职业生涯"
+    },
+    "N2": {
+     "英文": "what you are really being paid to learn",
+     "中文": "你真正拿工资在学的是什么"
+    },
+    "N3": {
+     "英文": "the title on the offer letter",
+     "中文": "录用函上的那个头衔"
+    },
+    "N4": {
+     "英文": "the two years spent on one small task",
+     "中文": "两年只做一件小事"
+    },
+    "N5": {
+     "英文": "a manager who explains the work",
+     "中文": "一个会讲清工作的上司"
+    },
+    "N6": {
+     "英文": "one skill practised until it is boring",
+     "中文": "一门练到发腻的技能"
+    },
+    "N7": {
+     "英文": "a note of what you did each week",
+     "中文": "每周记一下自己做了什么"
+    },
+    "N8": {
+     "英文": "a senior did the same spreadsheet for two years",
+     "中文": "一个师兄同一张表做了两年"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 163
+  },
+  {
+   "id": "2018.12|卷二",
+   "年份": "2018.12",
+   "卷次": "卷二",
+   "标题": "出国留学的挑战",
+   "题型": "挑战",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write a short essay on the challenges of studying abroad. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈出国留学所面临的挑战。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "studying abroad",
+     "中文": "出国留学"
+    },
+    "N2": {
+     "英文": "who you are when nobody knows you",
+     "中文": "没人认识你时你是谁"
+    },
+    "N3": {
+     "英文": "the degree at the end of it",
+     "中文": "最后拿到的那张文凭"
+    },
+    "N4": {
+     "英文": "the year of listening without speaking",
+     "中文": "只听不说的那一年"
+    },
+    "N5": {
+     "英文": "a call home every Sunday whatever the time difference",
+     "中文": "每周日给家里打电话"
+    },
+    "N6": {
+     "英文": "one local friend rather than ten classmates",
+     "中文": "一个本地朋友，而非十个同学"
+    },
+    "N7": {
+     "英文": "a written plan for the first month",
+     "中文": "第一个月的书面计划"
+    },
+    "N8": {
+     "英文": "a friend spent a whole term smiling and understanding half of it",
+     "中文": "朋友一学期都在笑，只听懂一半"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 160
+  },
+  {
+   "id": "2018.6|卷一",
+   "年份": "2018.6",
+   "卷次": "卷一",
+   "标题": "阅读能力的重要性与培养",
+   "题型": "重要性+措施",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write a short essay on the importance of reading ability and how to develop it. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈阅读能力的重要性以及如何培养它。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "reading ability",
+     "中文": "阅读能力"
+    },
+    "N2": {
+     "英文": "what a student can do with a page of argument",
+     "中文": "一页论证摆在面前，学生能拿它做什么"
+    },
+    "N3": {
+     "英文": "the student who finishes a book in a week",
+     "中文": "一周读完一本书的学生"
+    },
+    "N4": {
+     "英文": "the reading habit that never starts",
+     "中文": "始终没开始的那个阅读习惯"
+    },
+    "N5": {
+     "英文": "twenty minutes of a paper book before sleep",
+     "中文": "睡前二十分钟纸质书"
+    },
+    "N6": {
+     "英文": "one long article a week, read with a pen",
+     "中文": "每周一篇长文，拿笔读"
+    },
+    "N7": {
+     "英文": "a cheap second-hand shelf in every dorm",
+     "中文": "每栋宿舍一个便宜的二手书架"
+    },
+    "N8": {
+     "英文": "I read forty pages a week until the phone came",
+     "中文": "手机到手之前，我一周还能读四十页"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 165
+  },
+  {
+   "id": "2018.6|卷三",
+   "年份": "2018.6",
+   "卷次": "卷三",
+   "标题": "口语能力的重要性与培养",
+   "题型": "重要性+措施",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write a short essay on the importance of speaking ability and how to develop it. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈口语能力的重要性以及如何培养它。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "speaking ability",
+     "中文": "口语能力"
+    },
+    "N2": {
+     "英文": "what a student can say without a script",
+     "中文": "不看稿子学生能说出什么"
+    },
+    "N3": {
+     "英文": "the presentation read from a screen",
+     "中文": "照着屏幕念的那场汇报"
+    },
+    "N4": {
+     "英文": "the interview that ends in silence",
+     "中文": "以沉默收场的面试"
+    },
+    "N5": {
+     "英文": "five minutes of speaking in every class every single week",
+     "中文": "每节课五分钟开口"
+    },
+    "N6": {
+     "英文": "one recording a week, played back once in class",
+     "中文": "每周一段录音，回放一遍"
+    },
+    "N7": {
+     "英文": "a partner who answers in English",
+     "中文": "一个用英语回你的伙伴"
+    },
+    "N8": {
+     "英文": "I knew the answer in the interview and said nothing",
+     "中文": "面试时我知道答案，却一句话没说"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 161
+  },
+  {
+   "id": "2018.6|卷二",
+   "年份": "2018.6",
+   "卷次": "卷二",
+   "标题": "写作能力的重要性与培养",
+   "题型": "重要性+措施",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write a short essay on the importance of writing ability and how to develop it. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈写作能力的重要性以及如何培养它。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "writing ability",
+     "中文": "写作能力"
+    },
+    "N2": {
+     "英文": "what a student can put on one page",
+     "中文": "一页纸上学生能写出什么"
+    },
+    "N3": {
+     "英文": "the essay written the night before",
+     "中文": "前一晚赶出来的那篇作文"
+    },
+    "N4": {
+     "英文": "the argument that never gets made clearly",
+     "中文": "始终没说明白的那个观点"
+    },
+    "N5": {
+     "英文": "one page a week, written by hand",
+     "中文": "每周一页手写"
+    },
+    "N6": {
+     "英文": "a paragraph rewritten until it is short",
+     "中文": "一段改到足够短的文字"
+    },
+    "N7": {
+     "英文": "a folder of marked drafts kept for a term",
+     "中文": "一学期攒下的批改稿夹"
+    },
+    "N8": {
+     "英文": "our group report was rewritten by one person at midnight",
+     "中文": "小组报告最后是一个人半夜重写的"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 160
+  },
+  {
+   "id": "2019.12|卷一",
+   "年份": "2019.12",
+   "卷次": "卷一",
+   "标题": "给要来中国教书的外国朋友推荐一座城市",
+   "题型": "应用文·推荐信",
+   "样式": "letter",
+   "题干英文": "For this part, you are allowed 30 minutes to write a letter to a foreign friend who wants to teach English in China. Please recommend a city to him. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：给一位想来中国教英语的外国朋友写封信，向他推荐一座城市。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "the best city in China for a first teaching job",
+     "中文": "中国最适合第一份教书工作的城市"
+    },
+    "N9": {
+     "英文": "a new teacher needs colleagues more than a classroom",
+     "中文": "新老师需要同事，而不只是一间教室"
+    },
+    "N10": {
+     "英文": "a school where every class has a Chinese co-teacher beside you",
+     "中文": "每个班都配一名中国老师的学校"
+    },
+    "N11": {
+     "英文": "a neighbourhood where nobody speaks English to you",
+     "中文": "一个没人说英语的街区"
+    },
+    "N12": {
+     "英文": "the hour you prepare each evening",
+     "中文": "每晚备课的那一小时"
+    }
+   },
+   "开头句": "letter",
+   "称呼英文": "Jack",
+   "称呼中文": "杰克",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 162
+  },
+  {
+   "id": "2019.12|卷三",
+   "年份": "2019.12",
+   "卷次": "卷三",
+   "标题": "推荐一所大学",
+   "题型": "应用文·推荐信",
+   "样式": "letter",
+   "题干英文": "For this part, you are allowed 30 minutes to write a letter to a foreign friend who wants to study in China. Please recommend a university to him. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：给一位想来中国读书的外国朋友写封信，向他推荐一所大学。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "one university where you can study Chinese seriously",
+     "中文": "一所可以认真学中文的大学"
+    },
+    "N9": {
+     "英文": "a language is learned in the corridors, not only in class",
+     "中文": "语言是在走廊里学会的，不只在课堂"
+    },
+    "N10": {
+     "英文": "a Chinese programme with weekly one-to-one hours and a written test",
+     "中文": "每周有一对一课时的中文项目"
+    },
+    "N11": {
+     "英文": "a dormitory with local students on the same floor",
+     "中文": "同一层住着本地学生的宿舍"
+    },
+    "N12": {
+     "英文": "the timetable itself rather than the brochure",
+     "中文": "课表，而不是宣传册"
+    }
+   },
+   "开头句": "letter",
+   "称呼英文": "Mike",
+   "称呼中文": "迈克",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 160
+  },
+  {
+   "id": "2019.12|卷二",
+   "年份": "2019.12",
+   "卷次": "卷二",
+   "标题": "给外国朋友推荐学中文的地方",
+   "题型": "应用文·推荐信",
+   "样式": "letter",
+   "题干英文": "For this part, you are allowed 30 minutes to write a letter to a foreign friend who wants to learn Chinese. Please recommend a place to him. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：给一位想学中文的外国朋友写封信，向他推荐一个地方。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "the best place in China to start learning Chinese",
+     "中文": "中国最适合入门学中文的地方"
+    },
+    "N9": {
+     "英文": "a beginner needs somewhere to speak, not just somewhere to listen",
+     "中文": "初学者需要一个能开口的地方，而不只是能听的地方"
+    },
+    "N10": {
+     "英文": "a language school with classes of eight and a teacher who waits",
+     "中文": "八人小班语言学校"
+    },
+    "N11": {
+     "英文": "a canteen where nobody switches to English",
+     "中文": "没人会切成英语的食堂"
+    },
+    "N12": {
+     "英文": "the hour you spend there every day",
+     "中文": "你每天在那儿待的那一小时"
+    }
+   },
+   "开头句": "letter",
+   "称呼英文": "Bob",
+   "称呼中文": "鲍勃",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 160
+  },
+  {
+   "id": "2019.6|卷一",
+   "年份": "2019.6",
+   "卷次": "卷一",
+   "标题": "参观农场",
+   "题型": "新闻稿",
+   "样式": "news",
+   "题干英文": "For this part, you are allowed 30 minutes to write a news report to your campus newspaper on a visit to a local farm organized by your Student Union. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：给校报写一篇新闻报道，报道学生会组织的一次当地农场参观活动。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "a local farm",
+     "中文": "本地一家农场"
+    },
+    "N2": {
+     "英文": "picked vegetables in the greenhouse and weighed them in the yard",
+     "中文": "摘菜、过秤"
+    },
+    "N3": {
+     "英文": "milked a cow by hand and carried the bucket back",
+     "中文": "亲手挤了一次牛奶"
+    },
+    "N4": {
+     "英文": "show students where food actually comes from",
+     "中文": "看看食物到底从哪来"
+    },
+    "N5": {
+     "英文": "organize two more visits before the spring term ends",
+     "中文": "春季学期再组织两次"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 162
+  },
+  {
+   "id": "2019.6|卷三",
+   "年份": "2019.6",
+   "卷次": "卷三",
+   "标题": "参观敬老院",
+   "题型": "新闻稿",
+   "样式": "news",
+   "题干英文": "For this part, you are allowed 30 minutes to write a news report to your campus newspaper on a volunteer activity organized by your Student Union to assist elderly people in the neighborhood. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：给校报写一篇新闻报道，报道学生会组织的一次帮助社区老人的志愿活动。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "a nursing home near the campus",
+     "中文": "校区附近的一家敬老院"
+    },
+    "N2": {
+     "英文": "cleaned the rooms and sorted the medicines with the nurse",
+     "中文": "打扫房间、整理药品"
+    },
+    "N3": {
+     "英文": "sat with the residents and listened",
+     "中文": "坐下来听老人说话"
+    },
+    "N4": {
+     "英文": "bring a quiet afternoon to people who have few visitors",
+     "中文": "给少有人来看的老人一个安静的下午"
+    },
+    "N5": {
+     "英文": "make the visit a monthly arrangement",
+     "中文": "把探访变成每月一次"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 162
+  },
+  {
+   "id": "2019.6|卷二",
+   "年份": "2019.6",
+   "卷次": "卷二",
+   "标题": "参观希望小学",
+   "题型": "新闻稿",
+   "样式": "news",
+   "题干英文": "For this part, you are allowed 30 minutes to write a news report to your campus newspaper on a visit to a Hope elementary school organized by your Student Union. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：给校报写一篇新闻报道，报道学生会组织的一次希望小学参观活动。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "a village primary school",
+     "中文": "一所乡村小学"
+    },
+    "N2": {
+     "英文": "taught English songs and simple games",
+     "中文": "教英文歌和简单游戏"
+    },
+    "N3": {
+     "英文": "repaired the bookshelves in two classrooms and painted the doors",
+     "中文": "修好两间教室的书架"
+    },
+    "N4": {
+     "英文": "give the children one more reason to like going to school",
+     "中文": "让孩子多一个喜欢学校的理由"
+    },
+    "N5": {
+     "英文": "send twelve volunteers there every other week",
+     "中文": "每两周派十二名志愿者过去"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 162
+  },
+  {
+   "id": "2020.12|卷一",
+   "年份": "2020.12",
+   "卷次": "卷一",
+   "标题": "教育方式的变化",
+   "题型": "变化",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write on the topic Changes in the Way of Education. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：以“Changes in the Way of Education”（教育方式的变化）为题写一篇短文。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "the way we are taught",
+     "中文": "我们被教的方式"
+    },
+    "N2": {
+     "英文": "where a student's attention actually goes",
+     "中文": "学生的注意力到底去了哪儿"
+    },
+    "N3": {
+     "英文": "the lecture that can now be watched twice",
+     "中文": "可以看两遍的那节课"
+    },
+    "N4": {
+     "英文": "the hour of class in which nobody asks anything",
+     "中文": "一小时里没人提问的那堂课"
+    },
+    "N5": {
+     "英文": "a recorded lecture, watched at half speed",
+     "中文": "半速重看一遍录播"
+    },
+    "N6": {
+     "英文": "one question posted online before each class",
+     "中文": "课前在网上提一个问题"
+    },
+    "N7": {
+     "英文": "ten minutes of seminar on that question",
+     "中文": "课上十分钟专门谈这个问题"
+    },
+    "N8": {
+     "英文": "forty students sat through one question and nobody raised a hand",
+     "中文": "四十个学生坐了一节课，一个问题，没人举手"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 166
+  },
+  {
+   "id": "2020.12|卷三",
+   "年份": "2020.12",
+   "卷次": "卷三",
+   "标题": "沟通方式的变化",
+   "题型": "变化",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write on the topic Changes in the Way of Communication. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：以“Changes in the Way of Communication”（交流方式的变化）为题写一篇短文。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "the way we talk to each other",
+     "中文": "我们互相说话的方式"
+    },
+    "N2": {
+     "英文": "how much of a conversation survives",
+     "中文": "一段对话能剩下多少"
+    },
+    "N3": {
+     "英文": "the reply that arrives in ten seconds",
+     "中文": "十秒就到的那条回复"
+    },
+    "N4": {
+     "英文": "the conversation that ends in an emoji",
+     "中文": "以表情包收场的对话"
+    },
+    "N5": {
+     "英文": "one call a week instead of messages",
+     "中文": "每周一通电话代替消息"
+    },
+    "N6": {
+     "英文": "a meal with the phones in another room",
+     "中文": "手机放到另一个房间的一顿饭"
+    },
+    "N7": {
+     "英文": "a letter written once a term",
+     "中文": "每学期写一封信"
+    },
+    "N8": {
+     "英文": "my mother started sending stickers instead of calling",
+     "中文": "我妈后来不打电话了，改发表情"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 164
+  },
+  {
+   "id": "2020.12|卷二",
+   "年份": "2020.12",
+   "卷次": "卷二",
+   "标题": "交通方式的变化",
+   "题型": "变化",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write on the topic Changes in the Way of Transportation. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：以“Changes in the Way of Transportation”（出行方式的变化）为题写一篇短文。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "the way we get to class",
+     "中文": "我们去上课的方式"
+    },
+    "N2": {
+     "英文": "the minutes it used to take",
+     "中文": "以前要花的那些分钟"
+    },
+    "N3": {
+     "英文": "the app that finds a bike in a minute",
+     "中文": "一分钟找到车的 App"
+    },
+    "N4": {
+     "英文": "the walk that used to be part of the day",
+     "中文": "那段原本属于一天的步行"
+    },
+    "N5": {
+     "英文": "one day a week on foot",
+     "中文": "每周一天走路"
+    },
+    "N6": {
+     "英文": "a bus every eight minutes",
+     "中文": "八分钟一班的公交"
+    },
+    "N7": {
+     "英文": "a route planned the night before",
+     "中文": "前一晚定好路线"
+    },
+    "N8": {
+     "英文": "the ten minutes I used to walk became a lift ride",
+     "中文": "原来走十分钟的路，变成了坐电梯"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 166
+  },
+  {
+   "id": "2020.7|卷一",
+   "年份": "2020.7",
+   "卷次": "卷一",
+   "标题": "翻译 App 的使用",
+   "题型": "说明·好处",
+   "样式": "A7",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay on the use of translation apps. You can start your essay with the sentence \"The use of translation apps is becoming increasingly popular.\" You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈翻译软件的使用。你可以用这句话开头：“The use of translation apps is becoming increasingly popular.”（翻译软件的使用正变得越来越普遍。）时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "translation apps",
+     "中文": "翻译 App"
+    },
+    "N2": {
+     "英文": "whether we still read the sentence ourselves",
+     "中文": "我们还会不会自己读那句话"
+    },
+    "N3": {
+     "英文": "the menu a traveller can read in seconds",
+     "中文": "旅客几秒就能看懂的菜单"
+    },
+    "N4": {
+     "英文": "the sentence that never gets understood",
+     "中文": "始终没被读懂的那句"
+    },
+    "N5": {
+     "英文": "a phrase checked in a dictionary afterwards",
+     "中文": "事后到词典里核一遍"
+    },
+    "N6": {
+     "英文": "one paragraph a day read without help",
+     "中文": "每天一段不带工具读"
+    },
+    "N7": {
+     "英文": "writing the answer before checking it",
+     "中文": "先自己写答案的习惯"
+    },
+    "N8": {
+     "英文": "a shopkeeper and I settled a price with two phones and no words",
+     "中文": "我和店主用两部手机谈成了价钱，一句话没说"
+    }
+   },
+   "开头句": "The use of translation apps is becoming increasingly popular.",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 163
+  },
+  {
+   "id": "2020.9|卷一",
+   "年份": "2020.9",
+   "卷次": "卷一",
+   "标题": "在线图书馆",
+   "题型": "说明·好处",
+   "样式": "A7",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay on online libraries. You can start your essay with the sentence \"Online libraries are becoming increasingly popular\". You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈在线图书馆。你可以用这句话开头：“Online libraries are becoming increasingly popular”（在线图书馆正变得越来越普遍）。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "online libraries",
+     "中文": "在线图书馆"
+    },
+    "N2": {
+     "英文": "what a library is actually for",
+     "中文": "图书馆到底是干什么的"
+    },
+    "N3": {
+     "英文": "the book that appears in a minute",
+     "中文": "一分钟就到手的书"
+    },
+    "N4": {
+     "英文": "the shelf you never walk past",
+     "中文": "你从来不会走过的书架"
+    },
+    "N5": {
+     "英文": "one hour a week in the reading room",
+     "中文": "每周一小时坐在阅览室"
+    },
+    "N6": {
+     "英文": "a list of what you borrowed last term",
+     "中文": "一张上学期借书清单"
+    },
+    "N7": {
+     "英文": "a rule that the last chapter is read on paper",
+     "中文": "一条规矩：最后一章读纸书"
+    },
+    "N8": {
+     "英文": "I looked up the same word five times in one evening",
+     "中文": "一晚上我把同一个词查了五遍"
+    }
+   },
+   "开头句": "Online libraries are becoming increasingly popular.",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 162
+  },
+  {
+   "id": "2020.9|卷三",
+   "年份": "2020.9",
+   "卷次": "卷三",
+   "标题": "在线词典",
+   "题型": "说明·好处",
+   "样式": "A7",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay on online dictionaries. You can start your essay with the sentence \"Online dictionaries are becoming increasingly popular\". You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈在线词典。你可以用这句话开头：“Online dictionaries are becoming increasingly popular”（在线词典正变得越来越普遍）。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "online dictionaries",
+     "中文": "在线词典"
+    },
+    "N2": {
+     "英文": "whether a word is ever really learned",
+     "中文": "一个词到底有没有学会"
+    },
+    "N3": {
+     "英文": "the definition that appears in half a second",
+     "中文": "半秒就跳出来的释义"
+    },
+    "N4": {
+     "英文": "the word you look up five times a day",
+     "中文": "查了五遍的那个词"
+    },
+    "N5": {
+     "英文": "one word a day written into a sentence",
+     "中文": "每天一个词，写进句子里"
+    },
+    "N6": {
+     "英文": "a paper dictionary opened once a week",
+     "中文": "每周翻一次纸质词典"
+    },
+    "N7": {
+     "英文": "a list of the words you looked up this week",
+     "中文": "一张自己查过的词表"
+    },
+    "N8": {
+     "英文": "I downloaded six books in a week and opened none",
+     "中文": "我一周下了六本书，一本也没打开"
+    }
+   },
+   "开头句": "Online dictionaries are becoming increasingly popular.",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 165
+  },
+  {
+   "id": "2020.9|卷二",
+   "年份": "2020.9",
+   "卷次": "卷二",
+   "标题": "课堂上的 PPT",
+   "题型": "说明·好处",
+   "样式": "A7",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay on the use of PowerPoint (PPT) in class. You can start your essay with the sentence \"The use of PowerPoint is becoming increasingly popular in class\". You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈课堂上 PowerPoint（PPT）的使用。你可以用这句话开头：“The use of PowerPoint is becoming increasingly popular in class”（课堂上使用 PPT 正变得越来越普遍）。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "PowerPoint in class",
+     "中文": "课堂上的 PPT"
+    },
+    "N2": {
+     "英文": "where the attention in a lecture goes",
+     "中文": "一堂课里的注意力去了哪儿"
+    },
+    "N3": {
+     "英文": "the slide you can download",
+     "中文": "课后能下载的那页幻灯片"
+    },
+    "N4": {
+     "英文": "the page nobody writes anything on any more",
+     "中文": "再也没人写的那页笔记"
+    },
+    "N5": {
+     "英文": "one slide with one question and no bullet points",
+     "中文": "一页幻灯片只放一个问题"
+    },
+    "N6": {
+     "英文": "ten minutes of class with the screen off",
+     "中文": "十分钟关掉屏幕"
+    },
+    "N7": {
+     "英文": "a handout that leaves space for writing",
+     "中文": "留了空白可写的讲义"
+    },
+    "N8": {
+     "英文": "the slides went up and the notes stayed empty",
+     "中文": "幻灯放完了，笔记还是空的"
+    }
+   },
+   "开头句": "The use of PowerPoint is becoming increasingly popular in class.",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 164
+  },
+  {
+   "id": "2021.12|卷一",
+   "年份": "2021.12",
+   "卷次": "卷一",
+   "标题": "提案：新生适应项目",
+   "题型": "提案",
+   "样式": "proposal",
+   "题干英文": "Suppose your school is organizing an orientation program to help the freshmen adapt to the new environment and academic studies. You are now to write a proposal, which may include its aim, duration, participants and activities. You will have 30 minutes to write the proposal. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你校正在组织一项迎新活动，帮助新生适应新环境和学业。你要写一份活动提议，可包括目的、时长、参与对象与活动内容。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "four days of orientation for first-year students",
+     "中文": "给大一新生的四天入学引导"
+    },
+    "N9": {
+     "英文": "the first week decides whether a student ever asks for help",
+     "中文": "第一周决定学生以后会不会求助"
+    },
+    "N10": {
+     "英文": "a walking tour that ends at the library desk",
+     "中文": "一场以图书馆服务台收尾的步行参观"
+    },
+    "N11": {
+     "英文": "a dinner where every table has one second-year student",
+     "中文": "每桌坐一名大二学生的晚餐"
+    },
+    "N12": {
+     "英文": "the student union rather than the administration",
+     "中文": "学生会来办，而不是行政"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "A Proposal for a Week of Orientation",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 163
+  },
+  {
+   "id": "2021.12|卷三",
+   "年份": "2021.12",
+   "卷次": "卷三",
+   "标题": "报告：二手书回收项目",
+   "题型": "报告",
+   "样式": "report",
+   "题干英文": "Suppose you have just participated in a school project of collecting used books on campus. You are now to write a report about the project, which may include its aim, organizers, participants and activities. You will have 30 minutes to write the report. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你刚参加完学校的一次校园旧书回收项目。你要就该项目写一份报告，可包括目的、组织方、参与人员与活动内容。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "what the project collected and what it cost",
+     "中文": "这个项目收了多少书、花了多少钱"
+    },
+    "N9": {
+     "英文": "most first-year students buy the same twelve books and use them once",
+     "中文": "多数新生买同样的十二本书，只用一次"
+    },
+    "N10": {
+     "英文": "collection points at the door of every dormitory",
+     "中文": "每栋宿舍门口的收书点"
+    },
+    "N11": {
+     "英文": "a shelf in the student centre open on weekday afternoons",
+     "中文": "学生中心工作日下午开放的书架"
+    },
+    "N12": {
+     "英文": "two volunteers on duty rather than a budget",
+     "中文": "两个值班志愿者，而不是一笔预算"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "A Report on the Used-Book Collection",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 167
+  },
+  {
+   "id": "2021.12|卷二",
+   "年份": "2021.12",
+   "卷次": "卷二",
+   "标题": "提案：演讲比赛",
+   "题型": "提案",
+   "样式": "proposal",
+   "题干英文": "Suppose your university student union is planning to hold a speech contest. You are now to write a proposal for organizing the contest. The proposal may include the topic, aim, procedure and selection of contestants. You will have 30 minutes to write the proposal. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你校学生会计划举办演讲比赛。你要写一份组织该比赛的提议，可包括主题、目的、流程与选手选拔方式。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "a speech contest open to every year",
+     "中文": "面向所有年级的演讲比赛"
+    },
+    "N9": {
+     "英文": "students can write well and still freeze at a microphone",
+     "中文": "会写的人站到麦克风前也会僵住"
+    },
+    "N10": {
+     "英文": "a preliminary round recorded on a phone",
+     "中文": "用手机录的初赛"
+    },
+    "N11": {
+     "英文": "a final in the lecture hall with three judges",
+     "中文": "报告厅里三位评委的决赛"
+    },
+    "N12": {
+     "英文": "the hour of practice rather than the prize",
+     "中文": "一小时练习，而不是奖品"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "A Proposal for a Speech Contest",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 160
+  },
+  {
+   "id": "2021.6|卷一",
+   "年份": "2021.6",
+   "卷次": "卷一",
+   "标题": "人们是否对科技上瘾",
+   "题型": "观点·是否",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay titled \"Are people becoming addicted to technology?\". The statement given below is for your reference. You should write at least 120 words but no more than 180 words. Numerous studies claim that addiction to technology is real and it has the same effect on the brain as drug addiction.",
+   "中文题意": "本次任务：以“Are people becoming addicted to technology?”（人们是否正在对科技上瘾？）为题写一篇短文。下面这句供你参考：大量研究声称，对科技上瘾确有其事，且它对大脑的影响与吸毒成瘾相同。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "our use of technology",
+     "中文": "我们对科技的使用"
+    },
+    "N2": {
+     "英文": "the hours we no longer choose",
+     "中文": "那些不再由我们选择的小时"
+    },
+    "N3": {
+     "英文": "the two hours the phone reports back",
+     "中文": "手机自己报出来的那两小时"
+    },
+    "N4": {
+     "英文": "the evening that ends without one uninterrupted thought",
+     "中文": "一整个晚上没有一个完整的念头"
+    },
+    "N5": {
+     "英文": "a charging cable that lives in another room",
+     "中文": "充电线放在另一个房间"
+    },
+    "N6": {
+     "英文": "one meal a day with the phone face down",
+     "中文": "一天一顿饭手机扣着放"
+    },
+    "N7": {
+     "英文": "a screen-time report read once a week",
+     "中文": "每周看一次使用时长报告"
+    },
+    "N8": {
+     "英文": "I answered four messages during one dinner",
+     "中文": "一顿饭里我回了四条消息"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 162
+  },
+  {
+   "id": "2021.6|卷三",
+   "年份": "2021.6",
+   "卷次": "卷三",
+   "标题": "暴力游戏是否导致暴力",
+   "题型": "观点·是否",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay titled \"Do violent video games lead to violence?\". The statement given below is for your reference. You should write at least 120 words but no more than 180 words. A growing body of research finds that violent video games can make kids act aggressively in their real world relationships, causing an increase in violence.",
+   "中文题意": "本次任务：以“Do violent video games lead to violence?”（暴力电子游戏会导致暴力吗？）为题写一篇短文。下面这句供你参考：越来越多的研究发现，暴力电子游戏会让孩子在现实关系中表现得更具攻击性，导致暴力增加。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "violent video games",
+     "中文": "暴力电子游戏"
+    },
+    "N2": {
+     "英文": "what we are actually arguing about",
+     "中文": "我们真正在吵的是什么"
+    },
+    "N3": {
+     "英文": "the anger a player feels after an hour",
+     "中文": "玩一小时后那股火气"
+    },
+    "N4": {
+     "英文": "the line between the screen and the street",
+     "中文": "屏幕和街道之间的那条线"
+    },
+    "N5": {
+     "英文": "a rating label read before the purchase",
+     "中文": "买之前看一眼分级标识"
+    },
+    "N6": {
+     "英文": "one hour of play, then one hour outside",
+     "中文": "玩一小时，再到户外一小时"
+    },
+    "N7": {
+     "英文": "a conversation about what the game rewards",
+     "中文": "聊一聊游戏在奖励什么"
+    },
+    "N8": {
+     "英文": "a classmate laughed at a fall in the corridor",
+     "中文": "同学在走廊看见人摔倒，笑了一声"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 161
+  },
+  {
+   "id": "2021.6|卷二",
+   "年份": "2021.6",
+   "卷次": "卷二",
+   "标题": "科技是否让人变懒",
+   "题型": "观点·是否",
+   "样式": "A",
+   "题干英文": "For this part, you are allowed 30 minutes to write an essay titled \"Is technology making people lazy?\". The statement given below is for your reference. You should write at least 120 words but no more than 180 words. Many studies claim that computers distract people, make them lazy thinkers and even lower their work efficiency.",
+   "中文题意": "本次任务：以“Is technology making people lazy?”（科技是否正在让人变懒？）为题写一篇短文。下面这句供你参考：许多研究声称，电脑让人分心，让人懒得思考，甚至降低工作效率。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "what technology does to our patience",
+     "中文": "科技对我们的耐心做了什么"
+    },
+    "N2": {
+     "英文": "the effort we are no longer asked for",
+     "中文": "不再需要我们出的那点力"
+    },
+    "N3": {
+     "英文": "the direction found in three seconds",
+     "中文": "三秒就找到的方向"
+    },
+    "N4": {
+     "英文": "the map you can no longer read",
+     "中文": "你已经看不懂的地图"
+    },
+    "N5": {
+     "英文": "one journey planned without a phone",
+     "中文": "一次不用手机规划出行"
+    },
+    "N6": {
+     "英文": "a sum done by hand before the calculator",
+     "中文": "按计算器之前先手算"
+    },
+    "N7": {
+     "英文": "a day with the shortcuts off",
+     "中文": "一天关掉所有捷径"
+    },
+    "N8": {
+     "英文": "I took a wrong turn and stood there waiting for the map to think",
+     "中文": "我走错了路，站着等地图重新想"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 169
+  },
+  {
+   "id": "2022.12|卷一",
+   "年份": "2022.12",
+   "卷次": "卷一",
+   "标题": "健康生活方式的重要性",
+   "题型": "观点·重要性",
+   "样式": "A",
+   "题干英文": "In this task, you are to write an essay on the importance of developing a healthy lifestyle among college students. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈大学生养成健康生活方式的重要性。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "living healthily at college",
+     "中文": "大学里健康地生活"
+    },
+    "N2": {
+     "英文": "what a term actually costs your body",
+     "中文": "一个学期在身体上真实的账"
+    },
+    "N3": {
+     "英文": "the two hours a night lost to the phone",
+     "中文": "每晚被手机吃掉的两个小时"
+    },
+    "N4": {
+     "英文": "the other three in the room, awake at three too",
+     "中文": "同一个屋里跟着三点没睡的那三个人"
+    },
+    "N5": {
+     "英文": "one fixed sleeping hour on weekdays",
+     "中文": "工作日固定的一个睡觉时间"
+    },
+    "N6": {
+     "英文": "one hot meal eaten sitting down",
+     "中文": "坐下来吃的一顿热饭"
+    },
+    "N7": {
+     "英文": "twenty minutes of walking after dinner",
+     "中文": "晚饭后走二十分钟"
+    },
+    "N8": {
+     "英文": "my roommate slept at three for a month and then missed two exams",
+     "中文": "我室友连着一个月三点才睡，后来缺了两场考试"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 167
+  },
+  {
+   "id": "2022.12|卷三",
+   "年份": "2022.12",
+   "卷次": "卷三",
+   "标题": "社交能力的必要性",
+   "题型": "观点·必要性",
+   "样式": "A",
+   "题干英文": "In this task, you are to write an essay on the necessity of developing social skills for college students. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈大学生培养社交能力的必要性。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "social skills",
+     "中文": "社交能力"
+    },
+    "N2": {
+     "英文": "how anything gets done with other people",
+     "中文": "一件事怎么和别人一起办成"
+    },
+    "N3": {
+     "英文": "the friend who can introduce you",
+     "中文": "那个能把你介绍出去的朋友"
+    },
+    "N4": {
+     "英文": "the classmate in the corner nobody asks",
+     "中文": "角落里没人去问的那个同学"
+    },
+    "N5": {
+     "英文": "one club meeting a week, even in exam week",
+     "中文": "每周去一次社团例会，考试周也去"
+    },
+    "N6": {
+     "英文": "a name remembered and used",
+     "中文": "一个记住了并且叫得出口的名字"
+    },
+    "N7": {
+     "英文": "one question asked out loud in a class of forty",
+     "中文": "四十人的课上大声问出的一个问题"
+    },
+    "N8": {
+     "英文": "a classmate joined the debate club in October and was chairing its meetings by May",
+     "中文": "同班同学十月进了辩论社，五月已经在主持例会"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 165
+  },
+  {
+   "id": "2022.12|卷二",
+   "年份": "2022.12",
+   "卷次": "卷二",
+   "标题": "体育锻炼与学业成功",
+   "题型": "观点·重要性",
+   "样式": "A",
+   "题干英文": "In this task, you are to write an essay on the role of physical exercise in achieving success at college. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：写一篇短文，谈体育锻炼在大学生取得学业成功中所起的作用。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "physical exercise at college",
+     "中文": "大学里的体育锻炼"
+    },
+    "N2": {
+     "英文": "how a student keeps going for four years",
+     "中文": "一个学生怎么撑过四年"
+    },
+    "N3": {
+     "英文": "the hour on the track",
+     "中文": "田径场上那一小时"
+    },
+    "N4": {
+     "英文": "the weeks a partner spends doing your half",
+     "中文": "同伴替你干完你那一半的那几周"
+    },
+    "N5": {
+     "英文": "three mornings a week on the field",
+     "中文": "每周三个早晨去操场"
+    },
+    "N6": {
+     "英文": "a partner who waits at the gate",
+     "中文": "一个在门口等你的同伴"
+    },
+    "N7": {
+     "英文": "one number written on the wall and beaten",
+     "中文": "一个写在墙上、后来被你打破的数字"
+    },
+    "N8": {
+     "英文": "my roommate ran at seven every morning and finished the term without a cold",
+     "中文": "我室友每天早上七点跑步，一学期没感冒过"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 167
+  },
+  {
+   "id": "2022.6|卷一",
+   "年份": "2022.6",
+   "卷次": "卷一",
+   "标题": "提案：改进图书馆服务",
+   "题型": "提案",
+   "样式": "proposal",
+   "题干英文": "Suppose you are going to write a proposal to your school library for improving its service. You are to write about its current problems and possible solutions to these problems. You will have 30 minutes to write the proposal. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你要向学校图书馆写一份提议，改进它的服务。你要写出目前存在的问题以及相应的解决办法。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "three changes for using the library after ten",
+     "中文": "三条让十点后还能用图书馆的改动"
+    },
+    "N9": {
+     "英文": "the library closes at ten, and the students who need it study later",
+     "中文": "图书馆十点关，最需要它的学生学得更晚"
+    },
+    "N10": {
+     "英文": "a reading room open until one during exams",
+     "中文": "考试周开到凌晨一点的阅览室"
+    },
+    "N11": {
+     "英文": "a seat-booking system that takes thirty seconds",
+     "中文": "三十秒约到座位的系统"
+    },
+    "N12": {
+     "英文": "one member of staff on duty",
+     "中文": "一名值班馆员"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "A Proposal for the Library's Opening Hours",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 166
+  },
+  {
+   "id": "2022.6|卷三",
+   "年份": "2022.6",
+   "卷次": "卷三",
+   "标题": "提案：改进校医院服务",
+   "题型": "提案",
+   "样式": "proposal",
+   "题干英文": "Suppose you are going to write a proposal to your school clinic for improving its service. You are to write about its current problems and possible solutions to these problems. You will have 30 minutes to write the proposal. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你要向校医院写一份提议，改进它的服务。你要写出目前存在的问题以及相应的解决办法。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "two changes that would shorten a visit",
+     "中文": "两处能让看病时间变短的改动"
+    },
+    "N9": {
+     "英文": "a student with a fever waits forty minutes to be told to drink water",
+     "中文": "发烧的学生等四十分钟，被告诉多喝水"
+    },
+    "N10": {
+     "英文": "an online slot every ten minutes",
+     "中文": "每十分钟一个线上号"
+    },
+    "N11": {
+     "英文": "a poster that says what the clinic can and cannot treat",
+     "中文": "一张写明能治什么、不能治什么的告示"
+    },
+    "N12": {
+     "英文": "the queue rather than the equipment",
+     "中文": "排队，而不是设备"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "A Proposal for the Campus Clinic",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 164
+  },
+  {
+   "id": "2022.6|卷二",
+   "年份": "2022.6",
+   "卷次": "卷二",
+   "标题": "提案：丰富课外活动",
+   "题型": "提案",
+   "样式": "proposal",
+   "题干英文": "Suppose you are going to write a proposal to your student union for enriching students' extracurricular activities. You are to write about what activities to organize and why. You will have 30 minutes to write the proposal. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你要向学生会写一份提议，丰富学生的课外活动。你要写清组织哪些活动以及为什么。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "three activities that need almost no budget",
+     "中文": "三个几乎不用预算的活动"
+    },
+    "N9": {
+     "英文": "the same forty students attend everything, and everyone else stays in the dormitory",
+     "中文": "总是那四十个人什么活动都去，其余人留在宿舍"
+    },
+    "N10": {
+     "英文": "a weekly night walk around the lake",
+     "中文": "每周一次环湖夜走"
+    },
+    "N11": {
+     "英文": "a repair corner where broken things get fixed",
+     "中文": "一个修坏东西的修理角"
+    },
+    "N12": {
+     "英文": "one student who knows how to start rather than a room",
+     "中文": "一个知道怎么开头的人，而不是一间房"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "A Proposal for Three Cheap Activities",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 165
+  },
+  {
+   "id": "2022.9|卷一",
+   "年份": "2022.9",
+   "卷次": "卷一",
+   "标题": "申请信：去乡村支教",
+   "题型": "应用文·申请信",
+   "样式": "apply",
+   "题干英文": "Suppose your university is selecting some students to teach kids in remote rural areas during the coming vacation. You are now to write an application letter to the university to explain why you want to take part and what you can do for the kids. You will have 30 minutes to write the letter. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你校正在选拔一些学生在即将到来的假期里去偏远乡村教孩子。你要给学校写一封申请信，说明你为什么想参加、你能为这些孩子做什么。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "a place in the volunteer teaching programme this summer",
+     "中文": "今年暑假支教项目的一个名额"
+    },
+    "N9": {
+     "英文": "the children who need a teacher are the ones who never get one",
+     "中文": "最需要老师的孩子往往最得不到老师"
+    },
+    "N10": {
+     "英文": "two weeks of English classes every morning, songs included",
+     "中文": "两周里每天上午的英语课"
+    },
+    "N11": {
+     "英文": "afternoons when the children teach me their songs",
+     "中文": "下午让孩子教我唱他们的歌"
+    },
+    "N12": {
+     "英文": "the lesson plan rather than the enthusiasm I arrive with",
+     "中文": "教案，而不是热情"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "Sir or Madam",
+   "称呼中文": "尊敬的招聘负责人",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 162
+  },
+  {
+   "id": "2023.12|卷一",
+   "年份": "2023.12",
+   "卷次": "卷一",
+   "标题": "校报投稿：印象最深的校园活动",
+   "题型": "投稿",
+   "样式": "submission",
+   "题干英文": "Suppose the university newspaper is inviting submissions from the students for its coming edition on a campus event that has impressed them most. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设校报正在征稿，下一期主题是“最让你印象深刻的校园事件”。你要写一篇短文投稿。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "the campus marathon the Student Union ran last month",
+     "中文": "上个月学生会办的那场校园马拉松"
+    },
+    "N9": {
+     "英文": "nobody remembers the times, only the noise at the finish line",
+     "中文": "没人记得成绩，只记得终点线的声音"
+    },
+    "N10": {
+     "英文": "At seven the first runners left the library gate, and by eight strangers were queuing to clap at the finish line.",
+     "中文": "七点，第一批跑者从图书馆门口出发；到八点，终点线旁已经有人排着队为陌生人鼓掌。"
+    },
+    "N11": {
+     "英文": "A boy in a lab coat handed out water for three hours, and the girl who came last got the loudest cheer.",
+     "中文": "一个穿白大褂的男生发了三个小时的水，最后一名女生得到的欢呼最响。"
+    },
+    "N12": {
+     "英文": "how one morning turned a road into a place where nobody was a stranger",
+     "中文": "一个早上把一条路变成没人算陌生人的地方"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "The Morning the Campus Ran",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 176
+  },
+  {
+   "id": "2023.12|卷三",
+   "年份": "2023.12",
+   "卷次": "卷三",
+   "标题": "校报投稿：学校最打动你的事",
+   "题型": "投稿",
+   "样式": "submission",
+   "题干英文": "Suppose the university newspaper is inviting submissions from the students for its coming edition on what in their university impresses them most. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设校报正在征稿，下一期主题是“你所在大学里最让你印象深刻的地方”。你要写一篇短文投稿。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "one thing about this university that I did not expect",
+     "中文": "这所大学一件我没料到的事"
+    },
+    "N9": {
+     "英文": "a university can be quiet in a good way, and nobody tells you that at the gate",
+     "中文": "大学可以安静得很好，而这一点没人会在校门口告诉你"
+    },
+    "N10": {
+     "英文": "In my first week I found a bench outside the library with a note on it: take one, leave one, no name needed.",
+     "中文": "开学第一周，我在图书馆外看见一张长椅，上面贴着一张条：拿走一本，留下一本，不用署名。"
+    },
+    "N11": {
+     "英文": "Under the bench was a box of books, and beside it a notice board that nobody monitors and nobody abuses.",
+     "中文": "长椅底下是一只书箱，旁边一块告示板，没人管，也没人乱用。"
+    },
+    "N12": {
+     "英文": "how quickly a stranger becomes someone you nod to",
+     "中文": "一个陌生人变成点头之交有多快"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "The Bench Outside the Library",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 168
+  },
+  {
+   "id": "2023.12|卷二",
+   "年份": "2023.12",
+   "卷次": "卷二",
+   "标题": "校报投稿：家乡的近期发展",
+   "题型": "投稿",
+   "样式": "submission",
+   "题干英文": "Suppose the university newspaper is inviting submissions from the students for its coming edition on the recent development in their hometown. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设校报正在征稿，下一期主题是“家乡近来的发展”。你要写一篇短文投稿。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N8": {
+     "英文": "two changes I saw in my hometown last winter",
+     "中文": "去年冬天在家乡看到的两处变化"
+    },
+    "N9": {
+     "英文": "the town did not get bigger, it got later, and that turned out to be enough",
+     "中文": "镇子没有变大，只是变晚了，而这就够了"
+    },
+    "N10": {
+     "英文": "The bus that used to come once a day now leaves every twenty minutes, and at seven in the morning it was already full.",
+     "中文": "以前一天一班的公交，现在二十分钟就有一趟，早上七点已经坐满。"
+    },
+    "N11": {
+     "英文": "The old bus station has become a night market that stays open until midnight, and half the people there are under thirty.",
+     "中文": "老汽车站变成了开到半夜的夜市，摊主一半不到三十岁。"
+    },
+    "N12": {
+     "英文": "the fact that nobody was leaving any more",
+     "中文": "已经没有人再往外走这件事"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "The Road Back Home",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 169
+  },
+  {
+   "id": "2023.6|卷一",
+   "年份": "2023.6",
+   "卷次": "卷一",
+   "标题": "网课调查：利弊与改进",
+   "题型": "利弊+措施",
+   "样式": "A",
+   "题干英文": "Suppose your university is conducting a survey to collect students' opinions of online classes. You are to write a response to the survey about their advantages and disadvantages, and what improvements can be made. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你校正在做一项调查，收集学生对网课的看法。你要写一份回应，谈网课的优点与不足，以及可以作哪些改进。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "online classes",
+     "中文": "网课"
+    },
+    "N2": {
+     "英文": "what a class is supposed to do",
+     "中文": "一堂课本该做到什么"
+    },
+    "N3": {
+     "英文": "the lecture a student can pause and replay",
+     "中文": "能暂停重播的那节课"
+    },
+    "N4": {
+     "英文": "the question that never gets asked, because nobody is in the room",
+     "中文": "因为屋里没人而永远没人问的那个问题"
+    },
+    "N5": {
+     "英文": "a camera that stays on during discussion",
+     "中文": "讨论时开着的摄像头"
+    },
+    "N6": {
+     "英文": "one tutorial a week in a real room",
+     "中文": "每周一次在真教室里的辅导课"
+    },
+    "N7": {
+     "英文": "a rule about how many hours may be recorded",
+     "中文": "一条规定：一学期最多录多少小时"
+    },
+    "N8": {
+     "英文": "in one term of online classes I asked nothing",
+     "中文": "一学期网课，我一个问题没问"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 166
+  },
+  {
+   "id": "2023.6|卷三",
+   "年份": "2023.6",
+   "卷次": "卷三",
+   "标题": "社区服务的好处与你能做什么",
+   "题型": "好处+措施",
+   "样式": "A",
+   "题干英文": "Suppose the student union of your university is organizing an online discussion on college students doing community service. You are to write an essay on its benefits and the service you can provide to the community. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你校学生会正在组织一场关于大学生做社区服务的线上讨论。你要写一篇短文，谈它的好处，以及你能为社区提供什么服务。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "community service",
+     "中文": "社区服务"
+    },
+    "N2": {
+     "英文": "what a student can actually give",
+     "中文": "一个学生真能给出什么"
+    },
+    "N3": {
+     "英文": "the hours printed on the certificate",
+     "中文": "证书上印的那些小时"
+    },
+    "N4": {
+     "英文": "the neighbour on the fourth floor nobody visits",
+     "中文": "没人去看的那位邻居"
+    },
+    "N5": {
+     "英文": "two hours a week at the community centre",
+     "中文": "每周两小时在社区中心"
+    },
+    "N6": {
+     "英文": "a reading hour for children after school",
+     "中文": "放学后给孩子的阅读一小时"
+    },
+    "N7": {
+     "英文": "a repair day for broken chairs and fans",
+     "中文": "一天专门修坏椅子和电扇"
+    },
+    "N8": {
+     "英文": "the old man downstairs had nobody to carry his rice up",
+     "中文": "楼下老人没人帮他扛米上去"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 160
+  },
+  {
+   "id": "2023.6|卷二",
+   "年份": "2023.6",
+   "卷次": "卷二",
+   "标题": "如何维持同学关系及其好处",
+   "题型": "措施+好处",
+   "样式": "A",
+   "题干英文": "Suppose the student union of your university is organizing an online discussion on interpersonal relationships. You are to write an essay on ways to maintain a warm and friendly relationship with your classmates and on the benefits of such a relationship. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你校学生会正在组织一场关于人际关系的线上讨论。你要写一篇短文，谈与同学保持温暖友好关系的方法，以及这种关系带来的好处。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "a warm relationship with classmates",
+     "中文": "和同学的温和关系"
+    },
+    "N2": {
+     "英文": "who you would ask for help at eleven at night",
+     "中文": "晚上十一点你会找谁帮忙"
+    },
+    "N3": {
+     "英文": "the group chat that answers in a minute",
+     "中文": "一分钟就回的群聊"
+    },
+    "N4": {
+     "英文": "the classmate nobody has spoken to",
+     "中文": "那个没人搭过话的同学"
+    },
+    "N5": {
+     "英文": "one shared meal a week",
+     "中文": "每周一起吃的顿饭"
+    },
+    "N6": {
+     "英文": "a study group of four in the same room",
+     "中文": "四个人在同一间屋里的学习小组"
+    },
+    "N7": {
+     "英文": "a rule that nobody studies alone",
+     "中文": "一条规矩：谁也不单独复习"
+    },
+    "N8": {
+     "英文": "a classmate sat beside me for a term and we never spoke",
+     "中文": "同桌一学期，我们没说过话"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 168
+  },
+  {
+   "id": "2024.6|卷一",
+   "年份": "2024.6",
+   "卷次": "卷一",
+   "标题": "图书馆是否对公众开放",
+   "题型": "观点·是否",
+   "样式": "A",
+   "题干英文": "Suppose your university is seeking students' opinions on whether university libraries should be open to the public. You are now to write an essay to express your view. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你校正在征求学生对“大学图书馆是否应对公众开放”的意见。你要写一篇短文表达你的看法。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "opening the library to the public",
+     "中文": "图书馆对社会开放"
+    },
+    "N2": {
+     "英文": "who the building is for",
+     "中文": "这栋楼到底为谁而建"
+    },
+    "N3": {
+     "英文": "the reader next door with nowhere to sit",
+     "中文": "隔壁没地方看书的读者"
+    },
+    "N4": {
+     "英文": "the seat a student cannot find at exam time",
+     "中文": "考试周学生找不到的座位"
+    },
+    "N5": {
+     "英文": "an entrance with its own hours",
+     "中文": "一个单独设开放时间的入口"
+    },
+    "N6": {
+     "英文": "a card that costs little and can be cancelled",
+     "中文": "一张便宜又能注销的卡"
+    },
+    "N7": {
+     "英文": "one floor kept for students",
+     "中文": "留一层给学生"
+    },
+    "N8": {
+     "英文": "in exam week I walked round the library twice and went home",
+     "中文": "考试周我绕了图书馆两圈，回家了"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 168
+  },
+  {
+   "id": "2024.6|卷三",
+   "年份": "2024.6",
+   "卷次": "卷三",
+   "标题": "食堂是否对公众开放",
+   "题型": "观点·是否",
+   "样式": "A",
+   "题干英文": "Suppose your university is seeking students' opinions on whether university canteens should be open to the public. You are now to write an essay to express your view. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你校正在征求学生对“大学食堂是否应对公众开放”的意见。你要写一篇短文表达你的看法。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "opening the canteen to the public",
+     "中文": "食堂对社会开放"
+    },
+    "N2": {
+     "英文": "what a canteen is actually for",
+     "中文": "食堂到底是干什么的"
+    },
+    "N3": {
+     "英文": "the office worker who eats here at noon",
+     "中文": "中午来这儿吃饭的上班族"
+    },
+    "N4": {
+     "英文": "the queue a student joins at twelve",
+     "中文": "十二点学生排的那条队"
+    },
+    "N5": {
+     "英文": "a separate counter for visitors",
+     "中文": "一个给外来人员的单独窗口"
+    },
+    "N6": {
+     "英文": "prices printed for both groups",
+     "中文": "两类人的价格都印出来"
+    },
+    "N7": {
+     "英文": "one floor kept for students at lunch",
+     "中文": "午餐留一层给学生"
+    },
+    "N8": {
+     "英文": "at noon the queue for rice reached the door of the canteen",
+     "中文": "中午队伍排到了门口"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 164
+  },
+  {
+   "id": "2024.6|卷二",
+   "年份": "2024.6",
+   "卷次": "卷二",
+   "标题": "体育设施是否对公众开放",
+   "题型": "观点·是否",
+   "样式": "A",
+   "题干英文": "Suppose your university is seeking students' opinions on whether university sports facilities should be open to the public. You are now to write an essay to express your view. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+   "中文题意": "本次任务：假设你校正在征求学生对“大学体育设施是否应对公众开放”的意见。你要写一篇短文表达你的看法。时间 30 分钟，不少于 120 词、不超过 180 词。",
+   "空位": {
+    "N1": {
+     "英文": "opening the sports facilities to the public",
+     "中文": "体育设施对社会开放"
+    },
+    "N2": {
+     "英文": "who the courts are actually for",
+     "中文": "球场到底给谁用"
+    },
+    "N3": {
+     "英文": "the runner from the neighbourhood with no track",
+     "中文": "附近没跑道可跑的跑者"
+    },
+    "N4": {
+     "英文": "the court a student cannot book",
+     "中文": "学生约不到的场地"
+    },
+    "N5": {
+     "英文": "a booking system that opens at six",
+     "中文": "六点开放的预约系统"
+    },
+    "N6": {
+     "英文": "a fee that pays for the lights",
+     "中文": "一笔够付灯电费的费用"
+    },
+    "N7": {
+     "英文": "two hours kept for students",
+     "中文": "留两小时给学生"
+    },
+    "N8": {
+     "英文": "I booked a court at six and played at nine",
+     "中文": "六点抢的场地，九点才打上"
+    }
+   },
+   "开头句": "",
+   "称呼英文": "",
+   "称呼中文": "",
+   "广告结尾英文": "",
+   "广告结尾中文": "",
+   "词数": 165
+  }
+ ],
+ "六级": [
+  {
+   "id": "2016.6|卷一",
+   "年份": "2016.6",
+   "卷次": "卷一",
+   "标题": "机器人的使用",
+   "题型": "想象·影响",
+   "样式": "A6",
+   "题干英文": "a short essay on the use of robots. Try to imagine what will happen when more and more robots take the place of human beings in industry as well as people's daily lives.",
+   "中文题意": "本次任务：写一篇关于机器人使用的短文。试着想象，当越来越多的机器人在工业以及人们的日常生活中取代人类，会发生什么。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "the use of robots",
+     "中文": "机器人的使用"
+    },
+    "N2": {
+     "英文": "who still decides what work is worth doing",
+     "中文": "谁还在决定什么工作值得做"
+    },
+    "N3": {
+     "英文": "the hours a machine gives back",
+     "中文": "机器替我们省下的那些小时"
+    },
+    "N4": {
+     "英文": "the worker whose skill nobody asks for any more",
+     "中文": "再没人问起手艺的那个工人"
+    },
+    "N5": {
+     "英文": "one task a week still done by hand",
+     "中文": "每周仍有一件事用手做"
+    },
+    "N6": {
+     "英文": "a training hour paid by the employer",
+     "中文": "雇主出钱的一小时培训"
+    },
+    "N7": {
+     "英文": "a written rule about who checks the machine",
+     "中文": "写明由谁检查机器的一条规矩"
+    }
+   },
+   "开头句": "Few students have seen a factory floor, but most of them have already met a machine that answers questions.",
+   "词数": 181
+  },
+  {
+   "id": "2016.6|卷二",
+   "年份": "2016.6",
+   "卷次": "卷二",
+   "标题": "在线教育",
+   "题型": "想象·影响",
+   "样式": "A6",
+   "题干英文": "a short essay on e-learning. Try to imagine what will happen when more and more people study online instead of attending school.",
+   "中文题意": "本次任务：写一篇关于在线学习的短文。试着想象，当越来越多的人在网上学习而不再去学校上课，会发生什么。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "e-learning",
+     "中文": "在线教育"
+    },
+    "N2": {
+     "英文": "whether anyone is still awake on the other side",
+     "中文": "屏幕那头是不是还有人醒着"
+    },
+    "N3": {
+     "英文": "the lecture you can replay at midnight",
+     "中文": "半夜还能重播的那堂课"
+    },
+    "N4": {
+     "英文": "the question that never gets asked in a chat box",
+     "中文": "在聊天框里始终没问出口的问题"
+    },
+    "N5": {
+     "英文": "one class a week with the camera on",
+     "中文": "每周一次必须开摄像头的那节课"
+    },
+    "N6": {
+     "英文": "a fixed hour when the teacher answers questions",
+     "中文": "老师固定答疑的那一个小时"
+    },
+    "N7": {
+     "英文": "a study group of four that meets offline",
+     "中文": "四个人线下见面的学习小组"
+    }
+   },
+   "开头句": "The first term of online classes taught students more about Wi-Fi than about their subjects.",
+   "词数": 178
+  },
+  {
+   "id": "2016.6|卷三",
+   "年份": "2016.6",
+   "卷次": "卷三",
+   "标题": "生活在虚拟世界",
+   "题型": "想象·影响",
+   "样式": "A6",
+   "题干英文": "a short essay on living in the virtual world. Try to imagine what will happen when people spend more and more time in the virtual world instead of interacting in the real world.",
+   "中文题意": "本次任务：写一篇关于生活在虚拟世界里的短文。试着想象，当人们在虚拟世界里花的时间越来越多、而不再在现实世界中交流，会发生什么。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "living in the virtual world",
+     "中文": "生活在虚拟世界"
+    },
+    "N2": {
+     "英文": "what is left of a friendship that never meets",
+     "中文": "一段从不见面的友情还剩下什么"
+    },
+    "N3": {
+     "英文": "the company you can find at three in the morning",
+     "中文": "凌晨三点也能找到的陪伴"
+    },
+    "N4": {
+     "英文": "the conversation that ends when the screen goes dark",
+     "中文": "屏幕一黑就结束的那场聊天"
+    },
+    "N5": {
+     "英文": "one evening a week with the phone in a drawer",
+     "中文": "每周一个晚上把手机放进抽屉"
+    },
+    "N6": {
+     "英文": "a meal where nobody photographs the food",
+     "中文": "一顿没人拍菜的饭"
+    },
+    "N7": {
+     "英文": "a standing appointment with one real friend",
+     "中文": "和一个真实朋友固定不变的约"
+    }
+   },
+   "开头句": "A student can now spend a whole weekend online and call it a social life.",
+   "词数": 184
+  },
+  {
+   "id": "2016.12|卷一",
+   "年份": "2016.12",
+   "卷次": "卷一",
+   "标题": "创新的重要性",
+   "题型": "重要性+措施",
+   "样式": "A6",
+   "题干英文": "a short essay on innovation. Your essay should include the importance of innovation and measures to be taken to encourage innovation.",
+   "中文题意": "本次任务：写一篇关于创新的短文，内容应包括创新的重要性，以及为鼓励创新应采取的举措。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "innovation",
+     "中文": "创新"
+    },
+    "N2": {
+     "英文": "who is allowed to fail twice",
+     "中文": "谁被允许失败两次"
+    },
+    "N3": {
+     "英文": "the bright idea itself",
+     "中文": "那个聪明的点子本身"
+    },
+    "N4": {
+     "英文": "the year a good idea waits for a signature",
+     "中文": "一个好点子等签字等掉的那一年"
+    },
+    "N5": {
+     "英文": "a small budget nobody has to justify in advance",
+     "中文": "一笔不用解释用途的小预算"
+    },
+    "N6": {
+     "英文": "a monthly hour when staff show what did not work",
+     "中文": "每月一小时，讲自己没做成的事"
+    },
+    "N7": {
+     "英文": "a rule that a first attempt may fail",
+     "中文": "写明第一次可以失败的一条规矩"
+    }
+   },
+   "开头句": "Every university now has an innovation centre; very few have a rule about failure.",
+   "词数": 173
+  },
+  {
+   "id": "2016.12|卷二",
+   "年份": "2016.12",
+   "卷次": "卷二",
+   "标题": "创造",
+   "题型": "重要性+措施",
+   "样式": "A6",
+   "题干英文": "a short essay on creation. Your essay should include the importance of creation and measures to be taken to encourage creation.",
+   "中文题意": "本次任务：写一篇关于创造的短文，内容应包括创造的重要性，以及为鼓励创造应采取的举措。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "creation",
+     "中文": "创造"
+    },
+    "N2": {
+     "英文": "how much empty time a person is given",
+     "中文": "一个人能被给多少空白时间"
+    },
+    "N3": {
+     "英文": "the talent people are born with",
+     "中文": "人与生俱来的天赋"
+    },
+    "N4": {
+     "英文": "the afternoon that is booked solid from Monday",
+     "中文": "从周一起就被排满的那个下午"
+    },
+    "N5": {
+     "英文": "two unbooked hours a week with no phone",
+     "中文": "每周两小时不排任何事"
+    },
+    "N6": {
+     "英文": "a notebook that is never shown to a supervisor",
+     "中文": "一本不给导师看的本子"
+    },
+    "N7": {
+     "英文": "a class where the mark is never given",
+     "中文": "一门不打分的课"
+    }
+   },
+   "开头句": "Creation is talked about at every opening ceremony and scheduled into almost no timetable.",
+   "词数": 174
+  },
+  {
+   "id": "2016.12|卷三",
+   "年份": "2016.12",
+   "卷次": "卷三",
+   "标题": "发明",
+   "题型": "重要性+措施",
+   "样式": "A6",
+   "题干英文": "a short essay on invention. Your essay should include the importance of invention and measures to be taken to encourage invention.",
+   "中文题意": "本次任务：写一篇关于发明的短文，内容应包括发明的重要性，以及为鼓励发明应采取的举措。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "invention",
+     "中文": "发明"
+    },
+    "N2": {
+     "英文": "whether a workshop is open after six",
+     "中文": "六点以后车间还开不开"
+    },
+    "N3": {
+     "英文": "the patent at the end of it",
+     "中文": "最后拿到的那张专利"
+    },
+    "N4": {
+     "英文": "the idea that dies in a form nobody reads",
+     "中文": "死在一张没人看的表格里的想法"
+    },
+    "N5": {
+     "英文": "a workshop open every evening until ten",
+     "中文": "开到晚上十点的车间"
+    },
+    "N6": {
+     "英文": "one technician who answers questions until ten",
+     "中文": "一个能回答问题的技术员"
+    },
+    "N7": {
+     "英文": "a form of two pages instead of twenty, signed by one person",
+     "中文": "两页而不是二十页的申请表"
+    }
+   },
+   "开头句": "Most student inventions stop at the form, not at the idea.",
+   "词数": 173
+  },
+  {
+   "id": "2017.6|卷一",
+   "年份": "2017.6",
+   "卷次": "卷一",
+   "标题": "读职校还是读大学",
+   "题型": "观点·二选一",
+   "样式": "A6",
+   "题干英文": "Suppose you are asked to give advice on whether to attend a vocational college or a university, write an essay to state your opinion.",
+   "中文题意": "本次任务：假设有人请你提建议：是上高职院校还是上综合性大学。写一篇短文陈述你的看法。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "a vocational college and a university",
+     "中文": "职校与大学"
+    },
+    "N2": {
+     "英文": "what you want to be able to do at thirty",
+     "中文": "三十岁时你想能做什么"
+    },
+    "N3": {
+     "英文": "the salary of the first job",
+     "中文": "第一份工作的工资"
+    },
+    "N4": {
+     "英文": "the three years nobody can give back",
+     "中文": "谁也拿不回来的那三年"
+    },
+    "N5": {
+     "英文": "a list of jobs you would actually take",
+     "中文": "一张你真会去做的岗位清单"
+    },
+    "N6": {
+     "英文": "one graduate of each path you have met",
+     "中文": "两条路上各认识的一个毕业生"
+    },
+    "N7": {
+     "英文": "a plan for the money",
+     "中文": "一份关于钱的计划"
+    }
+   },
+   "开头句": "Every June, thousands of families make this decision in a week.",
+   "词数": 182
+  },
+  {
+   "id": "2017.6|卷二",
+   "年份": "2017.6",
+   "卷次": "卷二",
+   "标题": "学文科还是学理科",
+   "题型": "观点·二选一",
+   "样式": "A6",
+   "题干英文": "Suppose you are asked to give advice on whether to major in humanities or science, write an essay to state your opinion.",
+   "中文题意": "本次任务：假设有人请你提建议：专业该选文科还是理科。写一篇短文陈述你的看法。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "humanities and science",
+     "中文": "文科与理科"
+    },
+    "N2": {
+     "英文": "the kind of question you want to live with",
+     "中文": "你愿意长期带着哪一类问题生活"
+    },
+    "N3": {
+     "英文": "the employment rate printed in the newspaper",
+     "中文": "报纸上印的那个就业率"
+    },
+    "N4": {
+     "英文": "the subject you drop and never read again",
+     "中文": "被你丢掉、再也不读的那门课"
+    },
+    "N5": {
+     "英文": "one course from the other side",
+     "中文": "对面学科的一门课"
+    },
+    "N6": {
+     "英文": "a teacher you can ask a stupid question",
+     "中文": "一个你可以问蠢问题的老师"
+    },
+    "N7": {
+     "英文": "a plan for the second year",
+     "中文": "一份关于大二的计划"
+    }
+   },
+   "开头句": "The choice looks like a choice between two buildings; it is closer to a choice between two habits of mind.",
+   "词数": 188
+  },
+  {
+   "id": "2017.6|卷三",
+   "年份": "2017.6",
+   "卷次": "卷三",
+   "标题": "国内读大学还是出国",
+   "题型": "观点·二选一",
+   "样式": "A6",
+   "题干英文": "Suppose you are asked to give advice on whether to attend college at home or abroad, write an essay to state your opinion.",
+   "中文题意": "本次任务：假设有人请你提建议：是在国内读大学还是出国读大学。写一篇短文陈述你的看法。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "college at home and college abroad",
+     "中文": "国内读大学与出国读大学"
+    },
+    "N2": {
+     "英文": "how much of the week you spend alone",
+     "中文": "你一周里有多少时间是一个人"
+    },
+    "N3": {
+     "英文": "the name on the diploma",
+     "中文": "文凭上那个校名"
+    },
+    "N4": {
+     "英文": "the year of listening without speaking",
+     "中文": "只听不说的那一年"
+    },
+    "N5": {
+     "英文": "one local friend rather than ten classmates",
+     "中文": "一个本地朋友，而不是十个同学"
+    },
+    "N6": {
+     "英文": "a call home every Sunday, however short",
+     "中文": "每周日打一次电话回家"
+    },
+    "N7": {
+     "英文": "a written plan for the first month",
+     "中文": "写下来的第一个月计划"
+    }
+   },
+   "开头句": "The brochure shows the campus; it never shows the Sunday afternoon.",
+   "词数": 178
+  },
+  {
+   "id": "2017.12|卷一",
+   "年份": "2017.12",
+   "卷次": "卷一",
+   "标题": "尊重别人，才会被尊重",
+   "题型": "谚语·评论",
+   "样式": "A6",
+   "题干英文": "commenting on the saying \"Respect others, and you will be respected.\"",
+   "中文题意": "本次任务：写一篇短文，就这句话发表评论：“尊重他人，你才会受到尊重。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "respect",
+     "中文": "尊重"
+    },
+    "N2": {
+     "英文": "whether you can hear a no without taking it personally",
+     "中文": "你能不能听完一个“不”而不觉得被冒犯"
+    },
+    "N3": {
+     "英文": "good manners in the first five minutes",
+     "中文": "见面头五分钟的礼貌"
+    },
+    "N4": {
+     "英文": "the colleague who stops offering ideas",
+     "中文": "那个不再提意见的同事"
+    },
+    "N5": {
+     "英文": "one meeting every month where the quietest person speaks first",
+     "中文": "一次让最安静的人先说的会"
+    },
+    "N6": {
+     "英文": "a rule against interrupting",
+     "中文": "一条不许打断的规矩"
+    },
+    "N7": {
+     "英文": "a habit of repeating the other side before answering",
+     "中文": "回答前先复述对方观点的习惯"
+    }
+   },
+   "开头句": "Respect is easy in the first five minutes and expensive in the fifth month.",
+   "词数": 173
+  },
+  {
+   "id": "2017.12|卷二",
+   "年份": "2017.12",
+   "卷次": "卷二",
+   "标题": "帮助别人，你也会被帮助",
+   "题型": "谚语·评论",
+   "样式": "A6",
+   "题干英文": "commenting on the saying \"Help others, and you will be helped when you are in need.\"",
+   "中文题意": "本次任务：写一篇短文，就这句话发表评论：“帮助他人，你在需要时才会得到帮助。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "help",
+     "中文": "帮助"
+    },
+    "N2": {
+     "英文": "whether anyone knows what you are good at",
+     "中文": "有没有人知道你擅长什么"
+    },
+    "N3": {
+     "英文": "the favour you did last term",
+     "中文": "上学期你帮过的那个忙"
+    },
+    "N4": {
+     "英文": "the person who never asks because nobody offered",
+     "中文": "因为没人开口而一直不问的那个人"
+    },
+    "N5": {
+     "英文": "one hour a week listed on a public sheet",
+     "中文": "每周一小时写在公开表上"
+    },
+    "N6": {
+     "英文": "a name and a skill written on a door",
+     "中文": "门后写着的名字和特长"
+    },
+    "N7": {
+     "英文": "a habit of asking for help out loud",
+     "中文": "把“我需要帮忙”说出口的习惯"
+    }
+   },
+   "开头句": "Everyone says help is free; almost nobody says where to find it.",
+   "词数": 173
+  },
+  {
+   "id": "2017.12|卷三",
+   "年份": "2017.12",
+   "卷次": "卷三",
+   "标题": "理解别人，才会被理解",
+   "题型": "谚语·评论",
+   "样式": "A6",
+   "题干英文": "commenting on the saying \"Seek to understand others, and you will be understood.\"",
+   "中文题意": "本次任务：写一篇短文，就这句话发表评论：“努力去理解他人，你才会被理解。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "understanding",
+     "中文": "理解"
+    },
+    "N2": {
+     "英文": "how long you can listen before you explain yourself",
+     "中文": "你能在解释自己之前听多久"
+    },
+    "N3": {
+     "英文": "the sympathy you feel in the first minute of a story",
+     "中文": "第一分钟里那点同情"
+    },
+    "N4": {
+     "英文": "the argument that repeats because nobody restates",
+     "中文": "因为没人复述而反复吵的那场架"
+    },
+    "N5": {
+     "英文": "one question asked before any answer is given",
+     "中文": "给答案之前先问的一个问题"
+    },
+    "N6": {
+     "英文": "a written summary of the other side in your own words",
+     "中文": "用自己的话把对方说的重讲一遍"
+    },
+    "N7": {
+     "英文": "a ten-minute pause before you reply",
+     "中文": "回复之前停十分钟"
+    }
+   },
+   "开头句": "Most quarrels are two people answering questions nobody asked.",
+   "词数": 174
+  },
+  {
+   "id": "2018.6|卷一",
+   "年份": "2018.6",
+   "卷次": "卷一",
+   "标题": "商家与消费者之间的信任",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on the importance of building trust between business and consumers.",
+   "中文题意": "本次任务：写一篇短文，谈在商家与消费者之间建立信任的重要性。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "trust between business and consumers",
+     "中文": "商家与消费者之间的信任"
+    },
+    "N2": {
+     "英文": "whether the price on the label is the price",
+     "中文": "标签上的价是不是最后那个价"
+    },
+    "N3": {
+     "英文": "the refund policy in the contract",
+     "中文": "合同里写的退款条款"
+    },
+    "N4": {
+     "英文": "the customer who reads every line twice",
+     "中文": "把每行字读两遍的那个顾客"
+    },
+    "N5": {
+     "英文": "one price that does not change at checkout",
+     "中文": "一个到结账时不变的价格"
+    },
+    "N6": {
+     "英文": "a complaint answered within three days",
+     "中文": "三天内给出答复的投诉"
+    },
+    "N7": {
+     "英文": "a receipt that says what was actually done",
+     "中文": "写明到底做了什么的那张单据"
+    }
+   },
+   "开头句": "A shop can win one sale with a discount and lose a customer with one hidden fee.",
+   "词数": 178
+  },
+  {
+   "id": "2018.6|卷二",
+   "年份": "2018.6",
+   "卷次": "卷二",
+   "标题": "师生之间的信任",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on the importance of building trust between teachers and students.",
+   "中文题意": "本次任务：写一篇短文，谈在师生之间建立信任的重要性。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "trust between teachers and students",
+     "中文": "师生之间的信任"
+    },
+    "N2": {
+     "英文": "whether a wrong answer costs you anything",
+     "中文": "答错一个问题要不要付代价"
+    },
+    "N3": {
+     "英文": "the mark at the end of the term",
+     "中文": "期末那个分数"
+    },
+    "N4": {
+     "英文": "the question a student stops asking in week three",
+     "中文": "学生到第三周就不再问的那个问题"
+    },
+    "N5": {
+     "英文": "one office hour that is never cancelled",
+     "中文": "一次从不取消的答疑时间"
+    },
+    "N6": {
+     "英文": "a rule that a wrong answer is not recorded",
+     "中文": "写明答错不记录的一条规矩"
+    },
+    "N7": {
+     "英文": "a five-minute talk after every exam",
+     "中文": "每次考后五分钟的谈话"
+    }
+   },
+   "开头句": "Students do not stop asking because they understand; they stop because of one bad laugh.",
+   "词数": 178
+  },
+  {
+   "id": "2018.6|卷三",
+   "年份": "2018.6",
+   "卷次": "卷三",
+   "标题": "雇主与员工之间的信任",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on the importance of building trust between employers and employees.",
+   "中文题意": "本次任务：写一篇短文，谈在雇主与雇员之间建立信任的重要性。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "trust between employers and employees",
+     "中文": "雇主与员工之间的信任"
+    },
+    "N2": {
+     "英文": "whether bad news travels upward",
+     "中文": "坏消息能不能往上走"
+    },
+    "N3": {
+     "英文": "the salary paid on time",
+     "中文": "按时发的工资"
+    },
+    "N4": {
+     "英文": "the problem reported only after it breaks",
+     "中文": "等到出事才被说出来的问题"
+    },
+    "N5": {
+     "英文": "a ten-minute meeting every Monday morning",
+     "中文": "每周一十分钟的会"
+    },
+    "N6": {
+     "英文": "a promise about overtime written down and signed",
+     "中文": "把加班写下来的承诺"
+    },
+    "N7": {
+     "英文": "a rule that anyone on the floor may stop the line",
+     "中文": "任何人可以叫停的一条规矩"
+    }
+   },
+   "开头句": "A team that hides small problems is saving them up for a large one.",
+   "词数": 173
+  },
+  {
+   "id": "2018.12|卷一",
+   "年份": "2018.12",
+   "卷次": "卷一",
+   "标题": "学业与课外活动的平衡",
+   "题型": "平衡",
+   "样式": "A6",
+   "题干英文": "an essay on how to balance academic study and extracurricular activities.",
+   "中文题意": "本次任务：写一篇短文，谈如何平衡学业与课外活动。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "academic study and extracurricular activities",
+     "中文": "学业与课外活动"
+    },
+    "N2": {
+     "英文": "what the week actually contains",
+     "中文": "这一周实际装了些什么"
+    },
+    "N3": {
+     "英文": "the activities listed on the resume",
+     "中文": "简历上列的那些活动"
+    },
+    "N4": {
+     "英文": "the reading done at two in the morning",
+     "中文": "凌晨两点才补的阅读"
+    },
+    "N5": {
+     "英文": "two fixed evenings for study",
+     "中文": "两个固定用来学习的晚上"
+    },
+    "N6": {
+     "英文": "one activity chosen and the rest refused",
+     "中文": "只留一个活动，其余全拒"
+    },
+    "N7": {
+     "英文": "a Sunday hour for planning the week",
+     "中文": "周日一小时排下一周"
+    }
+   },
+   "开头句": "The balanced student is not the one who does everything; it is the one who refused most of it.",
+   "词数": 173
+  },
+  {
+   "id": "2018.12|卷二",
+   "年份": "2018.12",
+   "卷次": "卷二",
+   "标题": "工作与休闲的平衡",
+   "题型": "平衡",
+   "样式": "A6",
+   "题干英文": "an essay on how to balance work and leisure.",
+   "中文题意": "本次任务：写一篇短文，谈如何平衡工作与休闲。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "work and leisure",
+     "中文": "工作与休闲"
+    },
+    "N2": {
+     "英文": "whether rest is scheduled or left over",
+     "中文": "休息是被安排的，还是剩下的"
+    },
+    "N3": {
+     "英文": "the holiday at the end of the year",
+     "中文": "年底那个假期"
+    },
+    "N4": {
+     "英文": "the evening spent answering messages",
+     "中文": "用来回消息的那个晚上"
+    },
+    "N5": {
+     "英文": "one evening a week with no screen at all",
+     "中文": "每周一个不看屏幕的晚上"
+    },
+    "N6": {
+     "英文": "a fixed time to stop work",
+     "中文": "一个固定停下来的时间"
+    },
+    "N7": {
+     "英文": "a walk of thirty minutes after dinner, every night",
+     "中文": "晚饭后三十分钟的散步"
+    }
+   },
+   "开头句": "Leisure that is left over is not leisure; it is the gap between two tasks.",
+   "词数": 173
+  },
+  {
+   "id": "2018.12|卷三",
+   "年份": "2018.12",
+   "卷次": "卷三",
+   "标题": "工作职责与个人兴趣的平衡",
+   "题型": "平衡",
+   "样式": "A6",
+   "题干英文": "an essay on how to balance job responsibilities and personal interests.",
+   "中文题意": "本次任务：写一篇短文，谈如何平衡工作职责与个人兴趣。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "job responsibilities and personal interests",
+     "中文": "工作职责与个人兴趣"
+    },
+    "N2": {
+     "英文": "how much of yourself is left at six",
+     "中文": "六点以后你还剩下多少自己"
+    },
+    "N3": {
+     "英文": "the hobby you keep for the weekend",
+     "中文": "留到周末的那个爱好"
+    },
+    "N4": {
+     "英文": "the guitar that has not been touched since March",
+     "中文": "从三月起就没碰过的那把吉他"
+    },
+    "N5": {
+     "英文": "twenty minutes before work every morning",
+     "中文": "上班前的二十分钟"
+    },
+    "N6": {
+     "英文": "one interest that is not for sale",
+     "中文": "一个不出售的兴趣"
+    },
+    "N7": {
+     "英文": "a monthly evening kept for it",
+     "中文": "每月留出来的一个晚上"
+    }
+   },
+   "开头句": "The hobby does not need more time; it needs a place in the week.",
+   "词数": 173
+  },
+  {
+   "id": "2019.6|卷一",
+   "年份": "2019.6",
+   "卷次": "卷一",
+   "标题": "学习中动力与方法的重要性",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on the importance of motivation and methods in learning.",
+   "中文题意": "本次任务：写一篇短文，谈学习中的动力与方法的重要性。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "motivation and methods in learning",
+     "中文": "学习中的动力与方法"
+    },
+    "N2": {
+     "英文": "what you do in the hour after the plan fails",
+     "中文": "计划失败后的那一小时你在做什么"
+    },
+    "N3": {
+     "英文": "the enthusiasm of the first week",
+     "中文": "第一周的那股热情"
+    },
+    "N4": {
+     "英文": "the term spent rereading the same chapter",
+     "中文": "反复重读同一章的那一学期"
+    },
+    "N5": {
+     "英文": "a fixed hour and a fixed desk",
+     "中文": "固定的时间与固定的座位"
+    },
+    "N6": {
+     "英文": "one method tested for two weeks",
+     "中文": "一个只试两周的方法"
+    },
+    "N7": {
+     "英文": "a weekly check of what did not work",
+     "中文": "每周检查一次哪里没成"
+    }
+   },
+   "开头句": "Motivation gets students to the desk; method is what keeps them there after the first week.",
+   "词数": 177
+  },
+  {
+   "id": "2019.6|卷二",
+   "年份": "2019.6",
+   "卷次": "卷二",
+   "标题": "人际交往中相互理解与尊重",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on the importance of mutual understanding and respect in interpersonal relationships.",
+   "中文题意": "本次任务：写一篇短文，谈人际关系中相互理解与尊重的重要性。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "mutual understanding and respect",
+     "中文": "相互理解与尊重"
+    },
+    "N2": {
+     "英文": "whether disagreement can be said out loud",
+     "中文": "不同意见能不能说出口"
+    },
+    "N3": {
+     "英文": "the politeness of the first meeting only",
+     "中文": "初次见面时的客气"
+    },
+    "N4": {
+     "英文": "the friend who quietly stopped saying what she thinks",
+     "中文": "那个不再说出真实想法的朋友"
+    },
+    "N5": {
+     "英文": "one rule about not interrupting anyone",
+     "中文": "一条不打断别人的规矩"
+    },
+    "N6": {
+     "英文": "a question asked before any judgement is made at all",
+     "中文": "下判断之前先问的一个问题"
+    },
+    "N7": {
+     "英文": "a habit of naming the disagreement out loud",
+     "中文": "把分歧说清楚的习惯"
+    }
+   },
+   "开头句": "A relationship without open disagreement is not peaceful; it is quiet.",
+   "词数": 174
+  },
+  {
+   "id": "2019.6|卷三",
+   "年份": "2019.6",
+   "卷次": "卷三",
+   "标题": "职场中的团队精神与沟通",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on the importance of team spirit and communication in the workplace.",
+   "中文题意": "本次任务：写一篇短文，谈职场中团队精神与沟通的重要性。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "team spirit and communication",
+     "中文": "团队精神与沟通"
+    },
+    "N2": {
+     "英文": "whether bad news reaches the person who can fix it",
+     "中文": "坏消息能不能到能解决它的人那里"
+    },
+    "N3": {
+     "英文": "the group photo taken after the project",
+     "中文": "项目结束后那张合影"
+    },
+    "N4": {
+     "英文": "the task two people were both doing",
+     "中文": "两个人重复做了的那件事"
+    },
+    "N5": {
+     "英文": "a ten-minute meeting every Monday morning",
+     "中文": "每周一十分钟的会"
+    },
+    "N6": {
+     "英文": "one page that says who does what",
+     "中文": "写明谁做什么的一页纸"
+    },
+    "N7": {
+     "英文": "a rule that problems are raised the same day",
+     "中文": "当天就提问题的规矩"
+    }
+   },
+   "开头句": "Most team failures are not failures of effort; they are failures of the same information reaching two people.",
+   "词数": 180
+  },
+  {
+   "id": "2019.12|卷一",
+   "年份": "2019.12",
+   "卷次": "卷一",
+   "标题": "社会责任感的培养",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on the importance of having a sense of social responsibility.",
+   "中文题意": "本次任务：写一篇短文，谈拥有社会责任感的重要性。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "a sense of social responsibility",
+     "中文": "社会责任感"
+    },
+    "N2": {
+     "英文": "what you do when nobody is checking",
+     "中文": "没人检查时你会怎么做"
+    },
+    "N3": {
+     "英文": "the volunteer hours on the certificate",
+     "中文": "证书上那些志愿时长"
+    },
+    "N4": {
+     "英文": "the rubbish left for someone else to sort",
+     "中文": "留给别人去分类的那袋垃圾"
+    },
+    "N5": {
+     "英文": "one hour a week that is not counted",
+     "中文": "每周一小时不记时长的事"
+    },
+    "N6": {
+     "英文": "a rule about the shared kitchen",
+     "中文": "一条关于公用厨房的规矩"
+    },
+    "N7": {
+     "英文": "a habit of putting the chair back quietly",
+     "中文": "把椅子放回去的习惯"
+    }
+   },
+   "开头句": "Responsibility is what a person does in the ten minutes nobody is watching.",
+   "词数": 173
+  },
+  {
+   "id": "2019.12|卷二",
+   "年份": "2019.12",
+   "卷次": "卷二",
+   "标题": "家庭责任感的培养",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on the importance of having a sense of family responsibility.",
+   "中文题意": "本次任务：写一篇短文，谈拥有家庭责任感的重要性。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "a sense of family responsibility",
+     "中文": "家庭责任感"
+    },
+    "N2": {
+     "英文": "who makes the call nobody wants to make",
+     "中文": "那个谁都不想打的电话由谁打"
+    },
+    "N3": {
+     "英文": "the money sent home",
+     "中文": "寄回家的钱"
+    },
+    "N4": {
+     "英文": "the parent who hears from you once a term",
+     "中文": "一学期只接到你一次电话的父母"
+    },
+    "N5": {
+     "英文": "a call home every Sunday, however short",
+     "中文": "每周日打一次电话回家"
+    },
+    "N6": {
+     "英文": "one task at home that nobody has to assign",
+     "中文": "家里一件没人分配给你的事"
+    },
+    "N7": {
+     "英文": "a fixed week in the holiday for the family",
+     "中文": "假期里固定留给家人的一周"
+    }
+   },
+   "开头句": "Family duty is measured in ordinary weeks, not in festival dinners.",
+   "词数": 174
+  },
+  {
+   "id": "2019.12|卷三",
+   "年份": "2019.12",
+   "卷次": "卷三",
+   "标题": "社区责任感的培养",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on the importance of having a sense of community responsibility.",
+   "中文题意": "本次任务：写一篇短文，谈拥有社区责任感的重要性。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "a sense of community responsibility",
+     "中文": "社区责任感"
+    },
+    "N2": {
+     "英文": "who speaks up at the residents' meeting",
+     "中文": "业主会上谁开口"
+    },
+    "N3": {
+     "英文": "the fee paid every month",
+     "中文": "每月交的那笔费"
+    },
+    "N4": {
+     "英文": "the corridor light nobody reports",
+     "中文": "那盏没人报修的走廊灯"
+    },
+    "N5": {
+     "英文": "one meeting attended per term",
+     "中文": "每学期参加一次会"
+    },
+    "N6": {
+     "英文": "a name on the list for the shared garden",
+     "中文": "公共花园值班表上的一个名字"
+    },
+    "N7": {
+     "英文": "a habit of reporting what is broken",
+     "中文": "看到坏了就报的习惯"
+    }
+   },
+   "开头句": "A community is not held together by the fee; it is held together by the person who reports the light.",
+   "词数": 175
+  },
+  {
+   "id": "2020.7|合卷",
+   "年份": "2020.7",
+   "卷次": "合卷",
+   "标题": "明天最好的准备是把今天做到最好",
+   "题型": "谚语·评论",
+   "样式": "A6",
+   "题干英文": "an essay on the saying \"The best preparation for tomorrow is doing your best today.\"",
+   "中文题意": "本次任务：就这句话写一篇短文：“对明天最好的准备，就是把今天做到最好。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "doing today's work well",
+     "中文": "把今天的事做好"
+    },
+    "N2": {
+     "英文": "whether tomorrow is being planned or postponed",
+     "中文": "明天是在被计划，还是被推后"
+    },
+    "N3": {
+     "英文": "the plan written for next month",
+     "中文": "写给下个月的那份计划"
+    },
+    "N4": {
+     "英文": "the task that is always started the night before",
+     "中文": "永远拖到前一晚才开始的任务"
+    },
+    "N5": {
+     "英文": "one hour with the phone in a drawer",
+     "中文": "一小时把手机放进抽屉"
+    },
+    "N6": {
+     "英文": "a short list finished before lunch",
+     "中文": "午饭前做完的一张短清单"
+    },
+    "N7": {
+     "英文": "a fixed time to stop for the day",
+     "中文": "每天固定收工的时间"
+    }
+   },
+   "开头句": "Everyone has a plan for next month and an unfinished task for tonight.",
+   "词数": 173
+  },
+  {
+   "id": "2020.9|卷一",
+   "年份": "2020.9",
+   "卷次": "卷一",
+   "标题": "精神的财富才是真正的财富",
+   "题型": "谚语·评论",
+   "样式": "A6",
+   "题干英文": "an essay on the saying \"Wealth of the mind is the only true wealth.\"",
+   "中文题意": "本次任务：就这句话写一篇短文：“心灵的财富才是唯一真正的财富。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "wealth of the mind",
+     "中文": "精神的财富"
+    },
+    "N2": {
+     "英文": "what you can still do when the money stops",
+     "中文": "钱断了以后你还能做什么"
+    },
+    "N3": {
+     "英文": "the books on the shelf",
+     "中文": "书架上的那些书"
+    },
+    "N4": {
+     "英文": "the year spent buying things instead of learning",
+     "中文": "用来买东西而不是学习的那一年"
+    },
+    "N5": {
+     "英文": "twenty pages read on paper before sleep",
+     "中文": "睡前读的二十页"
+    },
+    "N6": {
+     "英文": "one skill practised without a certificate",
+     "中文": "一个不为证书练的技能"
+    },
+    "N7": {
+     "英文": "a notebook of what you actually understood, in your own words",
+     "中文": "一本记下你到底懂了什么的本子"
+    }
+   },
+   "开头句": "A degree can be lost in a fire; a habit of reading cannot.",
+   "词数": 175
+  },
+  {
+   "id": "2020.9|卷二",
+   "年份": "2020.9",
+   "卷次": "卷二",
+   "标题": "值得做的事就值得做好",
+   "题型": "谚语·评论",
+   "样式": "A6",
+   "题干英文": "an essay on the saying \"What is worth doing is worth doing well.\"",
+   "中文题意": "本次任务：就这句话写一篇短文：“值得做的事，就值得做好。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "doing a small job well",
+     "中文": "把一件小事做好"
+    },
+    "N2": {
+     "英文": "whether anyone will notice how it was done",
+     "中文": "有没有人会注意你是怎么做的"
+    },
+    "N3": {
+     "英文": "the result on the screen",
+     "中文": "屏幕上那个结果"
+    },
+    "N4": {
+     "英文": "the reader who has to repair your work later",
+     "中文": "以后要替你返工的那个读的人"
+    },
+    "N5": {
+     "英文": "one page checked twice before sending",
+     "中文": "发出去之前检查两遍的一页"
+    },
+    "N6": {
+     "英文": "a rule about finishing the last ten per cent",
+     "中文": "关于做完最后百分之十的一条规矩"
+    },
+    "N7": {
+     "英文": "a habit of reading your own work out loud",
+     "中文": "把自己的东西读出声的习惯"
+    }
+   },
+   "开头句": "The last ten per cent of a job is where most of the quality is.",
+   "词数": 178
+  },
+  {
+   "id": "2020.9|卷三",
+   "年份": "2020.9",
+   "卷次": "卷三",
+   "标题": "心灵之美才是本质之美",
+   "题型": "谚语·评论",
+   "样式": "A6",
+   "题干英文": "an essay on the saying \"Beauty of the soul is the essential beauty.\"",
+   "中文题意": "本次任务：就这句话写一篇短文：“灵魂之美才是本质之美。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "beauty of the soul",
+     "中文": "心灵之美"
+    },
+    "N2": {
+     "英文": "how a person behaves when the photograph is over",
+     "中文": "照片拍完之后一个人怎么做事"
+    },
+    "N3": {
+     "英文": "the face in the picture",
+     "中文": "照片里的那张脸"
+    },
+    "N4": {
+     "英文": "the classmate who is kind only when watched",
+     "中文": "只在有人看时才友善的那个同学"
+    },
+    "N5": {
+     "英文": "one small kindness a day that is not posted",
+     "中文": "每天一件不发的善事"
+    },
+    "N6": {
+     "英文": "a rule about not laughing at a wrong answer",
+     "中文": "一条不嘲笑答错的规矩"
+    },
+    "N7": {
+     "英文": "a habit of asking how someone actually is",
+     "中文": "认真问一句“你还好吗”的习惯"
+    }
+   },
+   "开头句": "A photograph takes a second; a character takes a term to show.",
+   "词数": 176
+  },
+  {
+   "id": "2020.12|卷一",
+   "年份": "2020.12",
+   "卷次": "卷一",
+   "标题": "培养有效沟通能力",
+   "题型": "好处·为什么",
+   "样式": "A76",
+   "题干英文": "an essay on why students should be encouraged to develop effective communication skills.",
+   "中文题意": "本次任务：写一篇短文，谈为什么应鼓励学生培养有效的沟通能力。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "effective communication skills",
+     "中文": "有效沟通能力"
+    },
+    "N2": {
+     "英文": "whether the other person understood what you meant",
+     "中文": "对方懂不懂你的意思"
+    },
+    "N3": {
+     "英文": "the fluent English in the presentation",
+     "中文": "演示里那口流利的英语"
+    },
+    "N4": {
+     "英文": "the task redone because two people read it differently",
+     "中文": "因为两个人理解不同而重做的那件事"
+    },
+    "N5": {
+     "英文": "a five-minute talk before every group task begins",
+     "中文": "每次小组任务前五分钟的说明"
+    },
+    "N6": {
+     "英文": "one page that says who does what",
+     "中文": "写明谁做什么的一页纸"
+    },
+    "N7": {
+     "英文": "a habit of repeating the request back",
+     "中文": "把要求复述一遍的习惯"
+    }
+   },
+   "开头句": "Group projects rarely fail because of ability; they fail because two people imagined different tasks.",
+   "词数": 171
+  },
+  {
+   "id": "2020.12|卷二",
+   "年份": "2020.12",
+   "卷次": "卷二",
+   "标题": "培养创造力",
+   "题型": "好处·为什么",
+   "样式": "A76",
+   "题干英文": "an essay on why students should be encouraged to develop creativity.",
+   "中文题意": "本次任务：写一篇短文，谈为什么应鼓励学生培养创造力。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "creativity",
+     "中文": "创造力"
+    },
+    "N2": {
+     "英文": "how much empty time a student is given",
+     "中文": "学生能被给多少空白时间"
+    },
+    "N3": {
+     "英文": "the good idea at the end of the term",
+     "中文": "最后那个好点子"
+    },
+    "N4": {
+     "英文": "the afternoon booked solid from Monday",
+     "中文": "从周一起就排满的那个下午"
+    },
+    "N5": {
+     "英文": "two unbooked hours a week with no phone",
+     "中文": "每周两小时不排任何事"
+    },
+    "N6": {
+     "英文": "a class where the mark is never given",
+     "中文": "一门不打分的课"
+    },
+    "N7": {
+     "英文": "a notebook that nobody ever grades",
+     "中文": "一本没人批改的本子"
+    }
+   },
+   "开头句": "Creativity is not a talent that arrives; it is a slot in the timetable that somebody protected.",
+   "词数": 171
+  },
+  {
+   "id": "2020.12|卷三",
+   "年份": "2020.12",
+   "卷次": "卷三",
+   "标题": "培养应对挑战的能力",
+   "题型": "好处·为什么",
+   "样式": "A76",
+   "题干英文": "an essay on why students should be encouraged to develop the ability to meet challenges.",
+   "中文题意": "本次任务：写一篇短文，谈为什么应鼓励学生培养应对挑战的能力。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "the ability to meet challenges",
+     "中文": "应对挑战的能力"
+    },
+    "N2": {
+     "英文": "what a student does in the week after failing",
+     "中文": "失败之后那一周学生在做什么"
+    },
+    "N3": {
+     "英文": "the confidence of the first attempt",
+     "中文": "第一次尝试时的那点自信"
+    },
+    "N4": {
+     "英文": "the second attempt that never happens at all",
+     "中文": "始终没有发生的第二次尝试"
+    },
+    "N5": {
+     "英文": "one task slightly above your level each month",
+     "中文": "每月一件略高于自己水平的事"
+    },
+    "N6": {
+     "英文": "a rule that a first failure is never recorded anywhere",
+     "中文": "写明第一次失败不记录的一条规矩"
+    },
+    "N7": {
+     "英文": "a five-minute review after every single attempt",
+     "中文": "每次尝试后五分钟的复盘"
+    }
+   },
+   "开头句": "Students do not lack challenges; they lack a second attempt.",
+   "词数": 171
+  },
+  {
+   "id": "2021.6|卷一",
+   "年份": "2021.6",
+   "卷次": "卷一",
+   "标题": "中国城镇化的成就（图表）",
+   "题型": "图表·评论",
+   "样式": "A6",
+   "题干英文": "an essay based on the graph. Start with a brief description of the graph and comment on China's achievements in urbanization.",
+   "中文题意": "本次任务：根据所给图表写一篇短文。开头先简要描述图表，再评述中国在城镇化方面取得的成就。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "China's urbanization",
+     "中文": "中国城镇化"
+    },
+    "N2": {
+     "英文": "whether the people who moved have a place to belong",
+     "中文": "搬进城里的人有没有归属"
+    },
+    "N3": {
+     "英文": "the skyline in the photograph",
+     "中文": "照片里的天际线"
+    },
+    "N4": {
+     "英文": "the worker who lives in the city and is registered elsewhere",
+     "中文": "住在城里、户口在别处的那个工人"
+    },
+    "N5": {
+     "英文": "a school place for every child who moves",
+     "中文": "给每个随迁孩子的学位"
+    },
+    "N6": {
+     "英文": "a clinic that accepts the local card",
+     "中文": "能用本地卡的诊所"
+    },
+    "N7": {
+     "英文": "a bus route that reaches the new district",
+     "中文": "通到新区的公交线"
+    }
+   },
+   "开头句": "The graph is not only about buildings: the share of city dwellers rose from about a third to nearly two thirds in twenty years.",
+   "词数": 187
+  },
+  {
+   "id": "2021.6|卷二",
+   "年份": "2021.6",
+   "卷次": "卷二",
+   "标题": "中国脱贫的成就（图表）",
+   "题型": "图表·评论",
+   "样式": "A6",
+   "题干英文": "an essay based on the chart. Start with a brief description of the chart and comment on China's achievements in poverty alleviation.",
+   "中文题意": "本次任务：根据所给图表写一篇短文。开头先简要描述图表，再评述中国在减贫方面取得的成就。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "China's poverty alleviation",
+     "中文": "中国脱贫"
+    },
+    "N2": {
+     "英文": "whether the income lasts after the officials leave",
+     "中文": "干部走了以后那份收入还在不在"
+    },
+    "N3": {
+     "英文": "the number printed in the report",
+     "中文": "报告里的那个数字"
+    },
+    "N4": {
+     "英文": "the family that slips back when the subsidy stops",
+     "中文": "补贴一停就返贫的那家人"
+    },
+    "N5": {
+     "英文": "a road that reaches the last village",
+     "中文": "通到最后一个村子的路"
+    },
+    "N6": {
+     "英文": "one local product with a buyer for three years",
+     "中文": "有三年买家的一个本地产品"
+    },
+    "N7": {
+     "英文": "a clinic within an hour of every household",
+     "中文": "一小时能到的诊所"
+    }
+   },
+   "开头句": "The chart shows the poor population falling by hundreds of millions; the harder question is what keeps it down.",
+   "词数": 181
+  },
+  {
+   "id": "2021.6|卷三",
+   "年份": "2021.6",
+   "卷次": "卷三",
+   "标题": "中国高等教育的成就（图表）",
+   "题型": "图表·评论",
+   "样式": "A6",
+   "题干英文": "an essay based on the chart. Start with a brief description of the chart and comment on China's achievements in higher education.",
+   "中文题意": "本次任务：根据所给图表写一篇短文。开头先简要描述图表，再评述中国在高等教育方面取得的成就。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "China's higher education",
+     "中文": "中国高等教育"
+    },
+    "N2": {
+     "英文": "what a degree is actually worth in the job market",
+     "中文": "一张文凭在就业市场上到底值多少"
+    },
+    "N3": {
+     "英文": "the enrolment figure",
+     "中文": "那个入学人数"
+    },
+    "N4": {
+     "英文": "the graduate with a diploma and no interview",
+     "中文": "有文凭却没有面试机会的毕业生"
+    },
+    "N5": {
+     "英文": "one internship arranged by the department",
+     "中文": "院系安排的一次实习"
+    },
+    "N6": {
+     "英文": "a course taught by someone who does the job",
+     "中文": "由真正做这行的人上的课"
+    },
+    "N7": {
+     "英文": "a careers office that answers in three days",
+     "中文": "三天内给答复的就业中心"
+    }
+   },
+   "开头句": "The chart shows enrolment more than doubling in twenty years; it says nothing about what happens in June.",
+   "词数": 177
+  },
+  {
+   "id": "2021.12|卷一",
+   "年份": "2021.12",
+   "卷次": "卷一",
+   "标题": "年轻人难辨网络虚假信息",
+   "题型": "现象+措施",
+   "样式": "A6",
+   "题干英文": "comment on the phenomenon that young people cannot always tell real news from fake, and suggest measures.",
+   "中文题意": "本次任务：就“年轻人未必总能分辨真新闻与假新闻”这一现象发表评论，并提出应对措施。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "false information online",
+     "中文": "网络虚假信息"
+    },
+    "N2": {
+     "英文": "whether anyone checks before forwarding",
+     "中文": "转发之前有没有人核一下"
+    },
+    "N3": {
+     "英文": "the speed of the share button",
+     "中文": "转发键的速度"
+    },
+    "N4": {
+     "英文": "the classmate who repeated a rumour in a group chat",
+     "中文": "在群里转了一条谣言的那个同学"
+    },
+    "N5": {
+     "英文": "one rule about checking the source",
+     "中文": "一条先查来源的规矩"
+    },
+    "N6": {
+     "英文": "a class hour on how a claim is verified",
+     "中文": "一节讲怎么核实说法的课"
+    },
+    "N7": {
+     "英文": "a habit of reading past the headline before sharing",
+     "中文": "把标题之外也读一遍的习惯"
+    }
+   },
+   "开头句": "A false story travels faster than the correction, because nobody forwards a correction.",
+   "词数": 173
+  },
+  {
+   "id": "2021.12|卷二",
+   "年份": "2021.12",
+   "卷次": "卷二",
+   "标题": "青少年追星现象",
+   "题型": "现象+措施",
+   "样式": "A6",
+   "题干英文": "comment on the phenomenon that teenagers chase pop stars at great expense, and suggest measures.",
+   "中文题意": "本次任务：就“青少年花大笔钱追星”这一现象发表评论，并提出应对措施。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "star chasing among teenagers",
+     "中文": "青少年追星"
+    },
+    "N2": {
+     "英文": "what a teenager is looking for that the week does not give",
+     "中文": "一周里给不了他的东西，他在找什么"
+    },
+    "N3": {
+     "英文": "the happiness of a concert night",
+     "中文": "演唱会那一晚的快乐"
+    },
+    "N4": {
+     "英文": "the money saved for months and spent in an hour",
+     "中文": "攒了几个月、一小时花掉的钱"
+    },
+    "N5": {
+     "英文": "one skill the star actually has, practised weekly",
+     "中文": "每周练一次偶像真有的那个本事"
+    },
+    "N6": {
+     "英文": "a monthly budget written down",
+     "中文": "写下来的每月预算"
+    },
+    "N7": {
+     "英文": "a rule about spending over a set amount",
+     "中文": "超过一定金额要先说一声的规矩"
+    }
+   },
+   "开头句": "Fandom is not stupid; it is a young person looking for a model in the wrong shop.",
+   "词数": 182
+  },
+  {
+   "id": "2021.12|卷三",
+   "年份": "2021.12",
+   "卷次": "卷三",
+   "标题": "父母对孩子的过度保护",
+   "题型": "现象+措施",
+   "样式": "A6",
+   "题干英文": "comment on the phenomenon that some parents are overprotective, and suggest measures.",
+   "中文题意": "本次任务：就“一些家长对孩子过度保护”这一现象发表评论，并提出应对措施。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "overprotective parenting",
+     "中文": "父母的过度保护"
+    },
+    "N2": {
+     "英文": "whether a child has ever been allowed to fail small",
+     "中文": "孩子有没有被允许小败一次"
+    },
+    "N3": {
+     "英文": "the safety parents are buying",
+     "中文": "父母买下的那份安全"
+    },
+    "N4": {
+     "英文": "the eighteen-year-old who cannot book a train ticket",
+     "中文": "连火车票都不会订的十八岁孩子"
+    },
+    "N5": {
+     "英文": "one decision a week left entirely to the child",
+     "中文": "每周留给孩子自己决定的一件事"
+    },
+    "N6": {
+     "英文": "a small budget the child controls",
+     "中文": "一笔由孩子自己管的小钱"
+    },
+    "N7": {
+     "英文": "a rule that small mistakes are discussed, not prevented",
+     "中文": "出错之后讨论、而不是提前挡住的一条规矩"
+    }
+   },
+   "开头句": "Protection is measured in years, and so is the cost of it.",
+   "词数": 173
+  },
+  {
+   "id": "2022.6|卷一",
+   "年份": "2022.6",
+   "卷次": "卷一",
+   "标题": "不断学习新技能以适应变化",
+   "题型": "现象·评论",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"Nowadays more and more people keep learning new skills to adapt to a fast-changing world.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“如今越来越多的人不断学习新技能，以适应快速变化的世界。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "learning new skills as an adult",
+     "中文": "成年人学新技能"
+    },
+    "N2": {
+     "英文": "whether the skill is practised or only enrolled in",
+     "中文": "这个技能是练了，还是只报了名"
+    },
+    "N3": {
+     "英文": "the certificate at the end",
+     "中文": "最后那张证书"
+    },
+    "N4": {
+     "英文": "the course bought in January and never opened",
+     "中文": "一月买下、从没打开的那门课"
+    },
+    "N5": {
+     "英文": "thirty minutes a day at a fixed time",
+     "中文": "每天固定时间的三十分钟"
+    },
+    "N6": {
+     "英文": "one small project that uses the skill",
+     "中文": "一个用到这个技能的小项目"
+    },
+    "N7": {
+     "英文": "a monthly check of what you can now do",
+     "中文": "每月检查一次你现在会做什么"
+    }
+   },
+   "开头句": "The world changes faster than a syllabus, and slower than a habit.",
+   "词数": 176
+  },
+  {
+   "id": "2022.6|卷二",
+   "年份": "2022.6",
+   "卷次": "卷二",
+   "标题": "选择环保的生活方式",
+   "题型": "现象·评论",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"Nowadays more and more people choose to live an environmentally friendly lifestyle.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“如今越来越多的人选择过一种环保的生活方式。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "an environmentally friendly lifestyle",
+     "中文": "环保的生活方式"
+    },
+    "N2": {
+     "英文": "whether the habit survives a busy week",
+     "中文": "这个习惯能不能撑过一个忙周"
+    },
+    "N3": {
+     "英文": "the cloth bag in the photograph",
+     "中文": "照片里那个布袋"
+    },
+    "N4": {
+     "英文": "the takeaway box thrown away every noon",
+     "中文": "每天中午扔掉的那个外卖盒"
+    },
+    "N5": {
+     "英文": "one meal a day eaten without any packaging",
+     "中文": "每天一顿不产生包装的饭"
+    },
+    "N6": {
+     "英文": "a bottle refilled instead of bought",
+     "中文": "一个反复灌的水瓶"
+    },
+    "N7": {
+     "英文": "a rule about buying nothing new for a month",
+     "中文": "一个月不买东西的一条规矩"
+    }
+   },
+   "开头句": "A lifestyle is what you still do in the week when everything goes wrong.",
+   "词数": 173
+  },
+  {
+   "id": "2022.6|卷三",
+   "年份": "2022.6",
+   "卷次": "卷三",
+   "标题": "越来越多人乐于助人",
+   "题型": "现象·评论",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"More and more people take delight in helping the needy.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“越来越多的人以帮助有需要的人为乐。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "helping those in need",
+     "中文": "帮助有需要的人"
+    },
+    "N2": {
+     "英文": "whether the help is asked for or assumed",
+     "中文": "这份帮助是被要的，还是被假设的"
+    },
+    "N3": {
+     "英文": "the warm feeling of the first donation",
+     "中文": "第一次捐钱时的那点温暖"
+    },
+    "N4": {
+     "英文": "the family that receives what nobody wanted",
+     "中文": "收到一堆没人要的东西的那家人"
+    },
+    "N5": {
+     "英文": "one question about what is actually needed first",
+     "中文": "先问一句“你们到底缺什么”"
+    },
+    "N6": {
+     "英文": "a monthly hour given to one person, not a fund",
+     "中文": "每月给一个人的一小时"
+    },
+    "N7": {
+     "英文": "a habit of asking before giving",
+     "中文": "给之前先问的习惯"
+    }
+   },
+   "开头句": "Giving is easy; giving what was asked for is the harder half.",
+   "词数": 174
+  },
+  {
+   "id": "2022.9|卷一",
+   "年份": "2022.9",
+   "卷次": "卷一",
+   "标题": "培养数字技能的重要性",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"Nowadays more and more students are becoming increasingly aware of the importance of developing digital skills.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“如今越来越多的学生越来越意识到培养数字技能的重要性。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "digital skills",
+     "中文": "数字技能"
+    },
+    "N2": {
+     "英文": "whether you can tell a tool from a shortcut",
+     "中文": "你分不分得清工具和捷径"
+    },
+    "N3": {
+     "英文": "the speed of the search box",
+     "中文": "搜索框有多快"
+    },
+    "N4": {
+     "英文": "the student who cannot check a source",
+     "中文": "不会核对来源的那个学生"
+    },
+    "N5": {
+     "英文": "one task a week done without a template",
+     "中文": "每周一件不用模板完成的事"
+    },
+    "N6": {
+     "英文": "a class on how data is collected",
+     "中文": "一节讲数据怎么被收集的课"
+    },
+    "N7": {
+     "英文": "a habit of reading the settings page",
+     "中文": "读一遍设置页面的习惯"
+    }
+   },
+   "开头句": "A generation that can use an app is not yet a generation that can question one.",
+   "词数": 174
+  },
+  {
+   "id": "2022.9|卷二",
+   "年份": "2022.9",
+   "卷次": "卷二",
+   "标题": "合作中的相互信任与坦诚",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay on mutual trust and openness as the key to promoting cooperation.",
+   "中文题意": "本次任务：写一篇短文，谈相互信任与坦诚是促进合作的关键。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "trust and openness in cooperation",
+     "中文": "合作中的信任与坦诚"
+    },
+    "N2": {
+     "英文": "whether a problem can be said in the first week",
+     "中文": "第一周能不能把问题说出来"
+    },
+    "N3": {
+     "英文": "the friendly atmosphere of the first meeting",
+     "中文": "第一次见面时那个友好的气氛"
+    },
+    "N4": {
+     "英文": "the delay announced only at the deadline",
+     "中文": "拖到截止日才宣布的延期"
+    },
+    "N5": {
+     "英文": "a five-minute check-in every Monday morning",
+     "中文": "每周一五分钟的对表"
+    },
+    "N6": {
+     "英文": "one page of what is not going well yet",
+     "中文": "一页写清哪里不顺"
+    },
+    "N7": {
+     "英文": "a rule that bad news travels first, without blame",
+     "中文": "坏消息先走的规矩"
+    }
+   },
+   "开头句": "Cooperation fails quietly, months before it fails visibly.",
+   "词数": 173
+  },
+  {
+   "id": "2022.9|卷三",
+   "年份": "2022.9",
+   "卷次": "卷三",
+   "标题": "线下社交活动的乐趣",
+   "题型": "好处",
+   "样式": "A76",
+   "题干英文": "an essay on the pleasure of offline social activities.",
+   "中文题意": "本次任务：写一篇短文，谈线下社交活动的乐趣。时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "offline social activities",
+     "中文": "线下社交活动"
+    },
+    "N2": {
+     "英文": "what a room full of people gives that a group chat cannot",
+     "中文": "一屋子人能给的、群聊给不了的是什么"
+    },
+    "N3": {
+     "英文": "the convenience of a message",
+     "中文": "发条消息的方便"
+    },
+    "N4": {
+     "英文": "the friendship that never leaves the screen",
+     "中文": "始终没离开屏幕的那段友情"
+    },
+    "N5": {
+     "英文": "one evening a week with people in a room",
+     "中文": "每周一个晚上和人待在一个屋里"
+    },
+    "N6": {
+     "英文": "a club that meets at a fixed hour",
+     "中文": "固定时间碰面的社团"
+    },
+    "N7": {
+     "英文": "a meal where phones stay in pockets",
+     "中文": "手机放进口袋的一顿饭"
+    }
+   },
+   "开头句": "A group chat can keep a friendship alive; it cannot make one.",
+   "词数": 171
+  },
+  {
+   "id": "2022.12|卷一",
+   "年份": "2022.12",
+   "卷次": "卷一",
+   "标题": "信息技术让学习更多样高效",
+   "题型": "现象·评论",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"With the application of information technology in education, college students can now learn in more diverse and efficient ways.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“随着信息技术在教育中的应用，大学生如今能以更多样、更高效的方式学习。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "technology in learning",
+     "中文": "学习中的技术"
+    },
+    "N2": {
+     "英文": "whether the efficiency reaches the exam room",
+     "中文": "这份效率能不能进考场"
+    },
+    "N3": {
+     "英文": "the lecture available at two in the morning",
+     "中文": "凌晨两点也能看的课"
+    },
+    "N4": {
+     "英文": "the student who watches at double speed and remembers nothing",
+     "中文": "两倍速看完、什么也没记住的学生"
+    },
+    "N5": {
+     "英文": "one video watched at normal speed",
+     "中文": "一个用正常速度看完的视频"
+    },
+    "N6": {
+     "英文": "a page of notes written by hand afterwards",
+     "中文": "一页手写的笔记"
+    },
+    "N7": {
+     "英文": "a weekly test without the search box open",
+     "中文": "每周一次不许搜索的小测"
+    }
+   },
+   "开头句": "Technology has made studying faster; it has not made remembering easier.",
+   "词数": 173
+  },
+  {
+   "id": "2022.12|卷三",
+   "年份": "2022.12",
+   "卷次": "卷三",
+   "标题": "培养大学生团队精神",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"Today increasing importance is being attached to cultivating college students' team spirit.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“如今人们越来越重视培养大学生的团队精神。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "team spirit",
+     "中文": "团队精神"
+    },
+    "N2": {
+     "英文": "whether anyone will do the part nobody wants at all",
+     "中文": "没人愿意做的那部分有没有人做"
+    },
+    "N3": {
+     "英文": "the group photo taken after the project",
+     "中文": "项目结束后那张合影"
+    },
+    "N4": {
+     "英文": "the member who quietly disappears in week three",
+     "中文": "第三周就消失的那个组员"
+    },
+    "N5": {
+     "英文": "a list of tasks with a name beside each one",
+     "中文": "写明名字的任务清单"
+    },
+    "N6": {
+     "英文": "a ten-minute meeting every Monday morning",
+     "中文": "每周一十分钟的会"
+    },
+    "N7": {
+     "英文": "a rule that the quiet one speaks first",
+     "中文": "让最安静的人先说的规矩"
+    }
+   },
+   "开头句": "A team is tested by the task nobody volunteered for.",
+   "词数": 173
+  },
+  {
+   "id": "2023.6|卷一",
+   "年份": "2023.6",
+   "卷次": "卷一",
+   "标题": "心理健康应与身体健康同等重视",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"Today there is a growing awareness that mental well-being needs to be given as much attention as physical health.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“如今人们越来越认识到，心理健康需要得到与身体健康同等的重视。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "mental well-being",
+     "中文": "心理健康"
+    },
+    "N2": {
+     "英文": "whether anyone asks how you are and waits for the answer",
+     "中文": "有没有人问你怎么样，并且等你说完"
+    },
+    "N3": {
+     "英文": "the fitness test every term",
+     "中文": "每学期的体测"
+    },
+    "N4": {
+     "英文": "the classmate who sleeps four hours and says he is fine",
+     "中文": "每天睡四小时还说没事的那个同学"
+    },
+    "N5": {
+     "英文": "one hour a week that is not scheduled",
+     "中文": "每周一小时不安排任何事"
+    },
+    "N6": {
+     "英文": "a counselor who answers within a day",
+     "中文": "一天内能约到的心理咨询"
+    },
+    "N7": {
+     "英文": "a rule that nobody studies past midnight in the dorm",
+     "中文": "宿舍里不许过半夜还学的规矩"
+    }
+   },
+   "开头句": "Nobody is asked to prove a broken arm; everybody is asked to prove a bad week.",
+   "词数": 182
+  },
+  {
+   "id": "2023.6|卷二",
+   "年份": "2023.6",
+   "卷次": "卷二",
+   "标题": "意见不同时用友好讨论达成一致",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"When faced with differing opinions, we should try to reach agreement through friendly discussion and reasonable argument.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“面对不同意见时，我们应通过友好的讨论与理性的论证努力达成一致。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "disagreeing well",
+     "中文": "好好分歧"
+    },
+    "N2": {
+     "英文": "whether the argument is about the problem or the person",
+     "中文": "这场争论是关于问题，还是关于人"
+    },
+    "N3": {
+     "英文": "the calm tone of the first reply",
+     "中文": "第一次回复时那个平静的语气"
+    },
+    "N4": {
+     "英文": "the colleague who stops bringing ideas to meetings",
+     "中文": "不再在会上提想法的那个同事"
+    },
+    "N5": {
+     "英文": "a rule that the other side is restated first",
+     "中文": "先复述对方观点的一条规矩"
+    },
+    "N6": {
+     "英文": "one question asked before any objection",
+     "中文": "反对之前先问的一个问题"
+    },
+    "N7": {
+     "英文": "a habit of writing the disagreement down",
+     "中文": "把分歧写下来的习惯"
+    }
+   },
+   "开头句": "Most arguments are lost in the first sentence, before any reason is given.",
+   "词数": 174
+  },
+  {
+   "id": "2023.6|卷三",
+   "年份": "2023.6",
+   "卷次": "卷三",
+   "标题": "教育的重要目标是学会如何学习",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"It is widely accepted that an important goal of education is to help students learn how to learn.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“人们普遍认为，教育的一个重要目标是帮助学生学会如何学习。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "learning how to learn",
+     "中文": "学会如何学习"
+    },
+    "N2": {
+     "英文": "what you do when there is no teacher and no deadline",
+     "中文": "没有老师、没有截止日时你会做什么"
+    },
+    "N3": {
+     "英文": "the notes copied from the blackboard",
+     "中文": "从黑板上抄下来的笔记"
+    },
+    "N4": {
+     "英文": "the graduate who cannot start without an assignment",
+     "中文": "没有任务就无法开始的毕业生"
+    },
+    "N5": {
+     "英文": "one topic studied without a syllabus",
+     "中文": "一个没有大纲也去学的题目"
+    },
+    "N6": {
+     "英文": "a weekly hour of checking your own method",
+     "中文": "每周一小时检查自己的方法"
+    },
+    "N7": {
+     "英文": "a habit of writing what confused you",
+     "中文": "写下哪里没懂的习惯"
+    }
+   },
+   "开头句": "A syllabus ends in June; the method is supposed to last longer.",
+   "词数": 174
+  },
+  {
+   "id": "2023.12|卷一",
+   "年份": "2023.12",
+   "卷次": "卷一",
+   "标题": "打好基础对掌握学科至关重要",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"As is known to all, gaining a sound knowledge of the basics is of vital importance for students to master an academic subject.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“众所周知，扎实掌握基础知识对学生学好一门学科至关重要。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "a sound knowledge of the basics",
+     "中文": "扎实的基础"
+    },
+    "N2": {
+     "英文": "whether you can explain the first chapter without notes",
+     "中文": "不看笔记能不能讲清第一章"
+    },
+    "N3": {
+     "英文": "the advanced course on the timetable",
+     "中文": "课表上那门高级课"
+    },
+    "N4": {
+     "英文": "the student who cannot follow the third lecture",
+     "中文": "第三讲就跟不上的学生"
+    },
+    "N5": {
+     "英文": "twenty minutes a day on the first chapter",
+     "中文": "每天二十分钟回到第一章"
+    },
+    "N6": {
+     "英文": "a weekly exercise set at the basic level",
+     "中文": "每周一套基础题"
+    },
+    "N7": {
+     "英文": "a habit of teaching the idea to someone else",
+     "中文": "把概念讲给别人听的习惯"
+    }
+   },
+   "开头句": "The third lecture is where the first chapter is examined.",
+   "词数": 176
+  },
+  {
+   "id": "2023.12|卷二",
+   "年份": "2023.12",
+   "卷次": "卷二",
+   "标题": "给孩子自由探索有助于培养独立性",
+   "题型": "好处",
+   "样式": "A76",
+   "题干英文": "an essay beginning \"Nowadays parents are increasingly aware that allowing kids more freedom to explore and learn on their own helps foster their independence and boost their confidence.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“如今家长越来越意识到，给孩子更多自由去探索和自主学习，有助于培养他们的独立性、增强他们的自信。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "letting children explore on their own",
+     "中文": "让孩子自己探索"
+    },
+    "N2": {
+     "英文": "whether a child has ever been allowed to fail small",
+     "中文": "孩子有没有被允许小败一次"
+    },
+    "N3": {
+     "英文": "the safety parents are buying",
+     "中文": "父母买下的那份安全"
+    },
+    "N4": {
+     "英文": "the eighteen-year-old who cannot book a ticket",
+     "中文": "连票都不会订的十八岁孩子"
+    },
+    "N5": {
+     "英文": "one decision a week left entirely to the child",
+     "中文": "每周留给孩子自己决定的一件事"
+    },
+    "N6": {
+     "英文": "a small budget the child controls",
+     "中文": "一笔由孩子自己管的小钱"
+    },
+    "N7": {
+     "英文": "a rule that small mistakes are discussed, not prevented",
+     "中文": "出错后讨论而不是提前挡住的一条规矩"
+    }
+   },
+   "开头句": "Independence is not taught in a lecture; it is granted in small amounts.",
+   "词数": 173
+  },
+  {
+   "id": "2023.12|卷三",
+   "年份": "2023.12",
+   "卷次": "卷三",
+   "标题": "老年人的技能与经验仍能贡献社会",
+   "题型": "重要性",
+   "样式": "A6",
+   "题干英文": "an essay beginning \"With their valuable skills and experience, elderly people can continue to make significant contributions to society.\"",
+   "中文题意": "本次任务：写一篇短文，以这句话开头：“凭借宝贵的技能与经验，老年人可以继续为社会作出重要贡献。”时间 30 分钟，不少于 150 词、不超过 200 词。",
+   "空位": {
+    "N1": {
+     "英文": "the skills of older people",
+     "中文": "老年人的技能"
+    },
+    "N2": {
+     "英文": "whether anyone still asks an older worker how it used to be done",
+     "中文": "还有没有人去问一位老师傅以前是怎么做的"
+    },
+    "N3": {
+     "英文": "the retirement party",
+     "中文": "那场退休欢送会"
+    },
+    "N4": {
+     "英文": "the thirty years of experience that leaves with the badge",
+     "中文": "随着工牌一起离开的三十年经验"
+    },
+    "N5": {
+     "英文": "one afternoon a week of teaching",
+     "中文": "每周一个下午的带教"
+    },
+    "N6": {
+     "英文": "a name on a list of people to call",
+     "中文": "“可以打电话问”的名单上的一个名字"
+    },
+    "N7": {
+     "英文": "a rule that a young worker is paired with one",
+     "中文": "每个年轻人和一位老师傅结对"
+    }
+   },
+   "开头句": "Experience is the only resource that is thrown away while it is still working.",
+   "词数": 182
+  }
+ ]
+}
