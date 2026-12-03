@@ -85,6 +85,7 @@ h1 small{font-family:"Noto Sans SC",sans-serif;font-size:12px;color:var(--gold);
 .slot{color:var(--gold);font-family:"Times New Roman",serif;letter-spacing:1px}
 .zh{font-size:13px;color:var(--ink2);border-left:3px solid var(--gold2);padding-left:12px;line-height:1.9;margin-top:6px}
 .zh p{margin:0 0 8px}
+.zh-in{margin:7px 0 0;font-size:12.5px;color:#8b7a5c;line-height:1.85;font-family:"Noto Sans SC",sans-serif;border-left:2px solid #ece1cb;padding-left:10px}
 textarea{width:100%;min-height:300px;resize:vertical;font-family:"Times New Roman",Georgia,serif;font-size:16.5px;line-height:2.0;
 padding:16px 18px;border:1px solid var(--line);border-radius:6px;background:#fffef9;color:#1a2b3f;outline:none}
 textarea:focus{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(201,167,106,.15)}
@@ -224,7 +225,8 @@ function render(){
     $("stagetxt").innerHTML = "<b>① 跟敲</b> · 照着打一遍，标点和大小写都要对上";
     $("target").innerHTML = tp.paras.map(p =>
       `<div class="p"><span class="lab">${p.label}</span>` +
-      p.sent.map(s => s.en.replace(/___+/g, '<span class="slot">___</span>')).join(" ") + "</div>").join("");
+      p.sent.map(s => s.en.replace(/___+/g, '<span class="slot">___</span>')).join(" ") +
+      `<div class="zh-in">${p.sent.map(s => s.zh).join("")}</div></div>`).join("");
     $("zhbox").style.display = "none";
     $("tools").innerHTML = "";
   } else if (!S.done && S.stage === 2){
@@ -279,7 +281,7 @@ function grade(){
     cur += toks.length;
     const okN = seg.filter(x => x === "eq").length;
     const a = toks.length ? okN / toks.length : 0;
-    return {k, acc:a, ok:a >= (S.stage === 1 ? 0.96 : 0.90), seg, en:s.en, label:DATA[S.tpl].paras[s.pi].label};
+    return {k, acc:a, ok:a >= (S.stage === 1 ? 0.96 : 0.90), seg, en:s.en, zh:s.zh, label:DATA[S.tpl].paras[s.pi].label};
   });
 
   S.results = rows.map(r => ({ok:r.ok}));
@@ -294,7 +296,8 @@ function grade(){
     const cls = r.ok ? "ok" : "bad";
     const tag = r.ok ? '<span class="tag">过</span>' : `<span class="tag b">${Math.round(r.acc*100)}%</span>`;
     return `<div class="sent ${cls}"><div class="h">${r.label} · 第 ${r.k+1} 句 ${tag}</div>
-      <div class="en">${markSentence(r.en, r.seg)}</div></div>`;
+      <div class="en">${markSentence(r.en, r.seg)}</div>
+      <div class="zh-in">${r.zh}</div></div>`;
   }).join("");
 
   const bad = rows.length - passed;
