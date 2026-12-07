@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173f40">
+<title>四级翻译 · 汉译英考场练习室</title>
+<style>
+:root{
+  --paper:#fffefa; --bg:#f5f4ef; --ink:#1d2422; --muted:#6c7570;
+  --teal:#173f40; --teal-soft:#eef2ee; --amber:#b66a23; --amber-soft:#fbf1e4;
+  --line:#e3ded2; --shadow:0 1px 2px rgba(23,63,64,.06),0 8px 24px rgba(23,63,64,.05);
+}
+html.night{
+  --paper:#191b16; --bg:#101310; --ink:#e2ddcd; --muted:#9aa492;
+  --teal:#7fa9a4; --teal-soft:#1d2621; --amber:#e6ab63; --amber-soft:#2a2419;
+  --line:#2c2f28; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}
+html.night body{background:#101310;color:#e2ddcd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+html{font-size:100%}
+body.fz-1{font-size:94%} body.fz-2{font-size:107%} body.fz-3{font-size:116%}
+a{color:var(--teal)}
+.serif{font-family:"SimSun","Songti SC","STSong",serif}
+.tnr{font-family:"Times New Roman",Georgia,serif}
+/* ---------- top ---------- */
+.top{position:sticky;top:0;z-index:40;background:rgba(245,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+html.night .top{background:rgba(16,19,16,.92)}
+.top-in{max-width:1180px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:12px}
+.logo{width:40px;height:40px;border-radius:9px;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:"SimSun",serif;font-size:21px;flex:none}
+html.night .logo{color:#173f40}
+.brand b{display:block;font-family:"SimSun",serif;font-size:17px;letter-spacing:.04em;line-height:1.3}
+.brand span{font-size:11.5px;color:var(--muted);letter-spacing:.12em}
+.top-tools{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tbtn{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:13px;padding:6px 11px;border-radius:8px;cursor:pointer;line-height:1.4}
+.tbtn:hover{border-color:var(--teal)}
+.tbtn.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+html.night .tbtn.on{background:var(--teal);color:#0f1210}
+/* ---------- layout ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:22px 18px 90px;display:grid;grid-template-columns:206px minmax(0,1fr);gap:26px}
+.side{position:sticky;top:76px;align-self:start}
+.nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--paper);border-radius:9px;padding:9px 12px;margin-bottom:7px;font-size:13.5px;transition:.15s}
+.nav a:hover{border-color:var(--teal)}
+.nav a.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+html.night .nav a.on{color:#0f1210}
+.nav a em{font-style:normal;font-size:11px;color:var(--muted)}
+.nav a.on em{color:rgba(255,255,255,.7)}
+html.night .nav a.on em{color:rgba(0,0,0,.6)}
+.side-note{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.9}
+.side-note a{display:block;margin-top:6px;color:var(--amber);text-decoration:none;border-bottom:1px solid transparent}
+.side-note a:hover{border-bottom-color:var(--amber)}
+/* ---------- sections ---------- */
+main{min-width:0}
+.sec{margin-bottom:34px;scroll-margin-top:78px}
+.sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 14px}
+.sec-h h2{margin:0;font-family:"SimSun",serif;font-size:22px;letter-spacing:.03em}
+.sec-h i{font-style:normal;font-size:11px;color:var(--muted);letter-spacing:.16em;text-transform:uppercase}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow)}
+.lead{color:var(--muted);font-size:13.5px;margin:-4px 0 14px}
+.p{font-size:14.5px}
+.p b{color:var(--teal)}
+html.night .p b{color:var(--teal)}
+.kv{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.kv span{background:var(--teal-soft);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:12.5px;color:var(--ink)}
+.kv span b{color:var(--amber)}
+/* steps */
+.steps{display:grid;gap:12px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.step .num{position:absolute;left:-1px;top:16px;bottom:16px;width:3px;background:var(--amber);border-radius:3px}
+.step h3{margin:0 0 8px;font-size:15.5px;font-family:"SimSun",serif}
+.step p{margin:6px 0;font-size:14px}
+.step .eg{background:var(--amber-soft);border-left:2px solid var(--amber);border-radius:0 8px 8px 0;padding:8px 12px;font-size:13.5px;margin:10px 0 2px}
+.step .eg .tnr{font-size:14px}
+.arrow{color:var(--amber);font-weight:700;padding:0 4px}
+/* table */
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-soft);font-weight:600;font-size:12.5px;letter-spacing:.03em}
+td:first-child{white-space:nowrap;color:var(--amber);font-weight:600}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+/* ---------- bank ---------- */
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.chip{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer}
+.chip:hover{border-color:var(--teal)}
+.chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+html.night .chip.on{color:#0f1210}
+.chip u{text-decoration:none;opacity:.55;font-size:11px;margin-left:3px}
+.q{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px;box-shadow:var(--shadow)}
+.q h3{margin:0 0 10px;font-family:"SimSun",serif;font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.badge{font-family:"Times New Roman",serif;font-size:11.5px;color:#fff;background:var(--teal);border-radius:5px;padding:2px 7px;letter-spacing:.02em;font-weight:400}
+html.night .badge{color:#0f1210}
+.tag{font-size:11px;color:var(--amber);border:1px solid var(--amber);border-radius:5px;padding:1px 6px;font-weight:400;font-family:inherit}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .col{min-width:0}
+.col-h{font-size:11px;letter-spacing:.16em;color:var(--muted);margin-bottom:6px;text-transform:uppercase}
+ol.s{list-style:none;margin:0;padding:0;counter-reset:n}
+ol.s li{position:relative;padding:0 0 9px 22px;font-size:14px;line-height:1.8}
+ol.s li:before{counter-increment:n;content:counter(n);position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:var(--teal-soft);color:var(--teal);font-size:10.5px;line-height:16px;text-align:center;font-family:"Times New Roman",serif}
+ol.s.en li{font-family:"Times New Roman",Georgia,serif;font-size:15px;line-height:1.7}
+ol.s.en li:before{background:var(--amber-soft);color:var(--amber)}
+.sk{margin-top:14px;background:var(--teal-soft);border-radius:9px;padding:10px 13px;font-size:13.5px;line-height:1.85}
+.sk s{text-decoration:none;color:var(--teal);font-weight:600;letter-spacing:.06em;font-size:12px}
+.tips{margin:10px 0 0;padding:0 0 0 2px;list-style:none;font-size:13px;line-height:1.85;color:var(--muted)}
+.tips li{padding-left:16px;position:relative}
+.tips li:before{content:"×";position:absolute;left:0;top:0;color:var(--amber);font-size:12px}
+body.test .duo .col.en{display:none}
+body.test .duo{grid-template-columns:1fr}
+/* hero */
+.hero{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 24px;box-shadow:var(--shadow);margin-bottom:16px}
+.hero h1{margin:0 0 6px;font-family:"SimSun",serif;font-size:26px;letter-spacing:.02em}
+.hero .sub{color:var(--muted);font-size:13.5px}
+.hero .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.hero .cell{border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:var(--bg)}
+.hero .cell u{text-decoration:none;display:block;font-size:11px;color:var(--muted);letter-spacing:.1em}
+.hero .cell b{display:block;font-family:"SimSun",serif;font-size:19px;color:var(--teal);margin-top:2px}
+.hero .cell s{text-decoration:none;font-size:12px;color:var(--muted)}
+.foot{text-align:center;color:var(--muted);font-size:12px;padding:22px 0 10px}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;padding-top:14px}
+  .side{position:static}
+  .nav{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+  .nav a{margin:0}
+  .side-note{display:none}
+  .duo{grid-template-columns:1fr;gap:10px}
+  .hero .grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="top-in">
+    <div class="logo">译</div>
+    <div class="brand"><b>四级翻译</b><span>汉译英 · 考场练习室</span></div>
+    <div class="top-tools">
+      <button class="tbtn on" id="b-en" type="button">显示译文</button>
+      <button class="tbtn" id="b-night" type="button">夜间</button>
+      <button class="tbtn" id="b-f1" type="button">A−</button>
+      <button class="tbtn" id="b-f2" type="button">A＋</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <aside class="side">
+    <nav class="nav" id="nav">
+      <a href="#top" data-t="top">概览与考法<em>01</em></a>
+      <a href="#method" data-t="method">四刀拆句法<em>02</em></a>
+      <a href="#bank" data-t="bank">真题题库<em>26 段</em></a>
+      <a href="#trap" data-t="trap">九条致命错<em>03</em></a>
+      <a href="#sum" data-t="sum">总结与词库<em>04</em></a>
+    </nav>
+    <div class="side-note">
+      按题材筛题，先只读中文，用 8 分钟译完再对照。
+      <a href="./index.html">← 回到作文练习室</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="sec" id="top">
+      <div class="hero">
+        <h1>汉译英不是写作文，是“搬运 + 重装”</h1>
+        <div class="sub">四级翻译考的是把一段 140–160 字的中文说明性文字，用 30 分钟拆成 6–8 个英文句子。它不考文采，只考四件事：断句、主干、谓语、修饰。这份练习室按这四件事拆开练。</div>
+        <div class="grid">
+          <div class="cell"><u>分值</u><b>15 分</b><s>折合 106.5 分</s></div>
+          <div class="cell"><u>建议用时</u><b>26 分钟</b><s>末尾留 2 分钟查错</s></div>
+          <div class="cell"><u>篇幅</u><b>140–160 字</b><s>约 6–8 句</s></div>
+          <div class="cell"><u>本题库</u><b>26 段</b><s>2016.6–2023.12</s></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="p"><b>三类题材，一套骨架。</b>翻过的真题只有三种：① 文化地理（泰山、大运河、都江堰、舞狮、脸谱）——几乎全是“位于 + 历史 + 特色 + 意义”；② 社会现象（手机阅读、移动支付、公交地铁）——几乎全是“随着…出现 + 带来变化 + 因此问题 + 但是仍…”；③ 生活教育（健康饮食、终身教育、义务教育）——几乎全是“政府重视 + 采取举措 + 取得成效”。把这三套骨架背到能默写，题干换了词也不慌。</div>
+        <div class="kv"><span>文化地理 <b>11</b> 段</span><span>社会科技 <b>6</b> 段</span><span>寓言成语 <b>3</b> 段</span><span>生活饮食 <b>3</b> 段</span><span>教育 <b>3</b> 段</span></div>
+      </div>
+    </section>
+
+    <section class="sec" id="method">
+      <div class="sec-h"><h2>四刀拆句法</h2><i>split · subject · verb · modifier</i></div>
+      <div class="lead">顺序不能乱：先切句，再找主干，再定谓语，最后挂修饰。切句切错，后面全废。</div>
+      <div class="steps">
+
+        <div class="step"><span class="num"></span>
+          <h3>第一刀：按句号切，中文一个句号 ≈ 英文一个句子</h3>
+          <p>四级翻译的中文是按句号断好的，<b>一个句号就写一个英文句子</b>，最多用 and / which / so 并成两句。千万不要把两句中文硬塞进一个英文长句，也不要一句中文拆成三个碎句。</p>
+          <div class="eg">泰山位于山东省西部。<span class="arrow">→</span><span class="tnr">Mount Tai is located in western Shandong Province.</span></div>
+        </div>
+
+        <div class="step"><span class="num"></span>
+          <h3>第二刀：句内找“谁 + 做什么”，剩下的都是零件</h3>
+          <p>一句中文里先圈出主干（主语 + 谓语 + 宾语），再问“其余部分在修饰谁”。修饰成分要么变介词短语（of / in / with / for），要么变从句（which / who / that），要么变分词（located / making / built）。</p>
+          <div class="eg">乌镇所有房屋都用石木建造。<span class="arrow">→</span> 主干：房屋 + 建造；材料是修饰 →<span class="tnr"> All the houses in Wuzhen are built of stone and wood.</span></div>
+        </div>
+
+        <div class="step"><span class="num"></span>
+          <h3>第三刀：把“的”字结构和“其中/此外/因此”单独拎出来</h3>
+          <p>中文“的”字前面一长串，英文不能照抄在名词前（太长）。两种处理：<b>短的放前</b>（a famous historical and cultural mountain），<b>长的甩后</b>（a new path for continuing education <u>that suits China's national conditions</u>）。连接词“此外/因此/然而”单独起句，用 In addition / As a result / However。</p>
+          <div class="eg">努力探索一条符合中国国情的继续教育发展新路<span class="arrow">→</span><span class="tnr"> explore a new path for continuing education that suits China's national conditions</span></div>
+        </div>
+
+        <div class="step"><span class="num"></span>
+          <h3>第四刀：没有主语就补，时态按“故事 / 如今 / 以来”三档定</h3>
+          <p>中文常无主语：“海拔 1500 余米”→ 补 <span class="tnr">It is more than 1,500 metres above sea level</span>；“得向上看”→ 补 <span class="tnr">one has to look up</span>；“实现了目标”→ 改被动 <span class="tnr">the goal has been achieved</span>。时态只有三档：讲从前的事用过去时；出现“如今/目前/现在”切现在时；出现“以来/已经/一直”用现在完成时。</p>
+          <div class="eg">自上世纪 90 年代安装缆车以来，参观人数大大增加。<span class="arrow">→</span><span class="tnr"> Since cable cars were installed in the 1990s, the number of visitors has increased greatly.</span></div>
+        </div>
+
+      </div>
+
+      <div class="sec-h" style="margin-top:22px"><h2 style="font-size:18px">必背 14 个结构（中文触发词 → 英文句型）</h2></div>
+      <div class="tw"><table>
+        <tr><th style="width:34%">中文看到这个</th><th>英文就写这个</th></tr>
+        <tr><td>位于 / 坐落在</td><td class="tnr">be located in / sit on / lie in</td></tr>
+        <tr><td>…之一</td><td class="tnr">one of the + 最高级 + 复数名词</td></tr>
+        <tr><td>以…闻名 / 著称</td><td class="tnr">be known as … / be famous for …</td></tr>
+        <tr><td>被誉为 / 被视为</td><td class="tnr">be regarded as / be seen as</td></tr>
+        <tr><td>据说 / 传说</td><td class="tnr">It is said that … / Legend has it that …</td></tr>
+        <tr><td>追溯到 / 始于</td><td class="tnr">date back to / trace back to / originate in</td></tr>
+        <tr><td>由…组成 / 构成</td><td class="tnr">be made up of / consist of / make up</td></tr>
+        <tr><td>象征 / 代表</td><td class="tnr">symbolise / be a symbol of / represent</td></tr>
+        <tr><td>发挥重要作用</td><td class="tnr">play an important role in</td></tr>
+        <tr><td>随着…</td><td class="tnr">with + 名词短语 / as + 从句</td></tr>
+        <tr><td>越来越…</td><td class="tnr">more and more + adj / increasingly + adj</td></tr>
+        <tr><td>不仅…而且…</td><td class="tnr">not only … but also …（两边词性一致）</td></tr>
+        <tr><td>使 / 让…做</td><td class="tnr">make / enable / allow sb to do（make it easy for sb to do）</td></tr>
+        <tr><td>…以来</td><td class="tnr">Since + 过去时，主句用现在完成时</td></tr>
+      </table></div>
+    </section>
+
+    <section class="sec" id="bank">
+      <div class="sec-h"><h2>真题题库</h2><i id="cnt">26 passages</i></div>
+      <div class="lead">原文逐句编号，右边是逐句参考译文；下面“主干”一行是这句话真正该抓的骨架，“×”是这句最容易扣分的点。点顶部“显示译文”可切成自测模式。</div>
+      <div class="filters" id="filters"></div>
+      <div id="banklist"></div>
+      <div class="card" style="margin-top:4px;border-style:dashed;box-shadow:none">
+        <div class="p" style="font-size:13.5px;color:var(--muted)">
+          <b>关于“全部试卷”的说明：</b>这里收的是能取出文字的 26 段，覆盖 2016.6–2023.12 共 10 次考试。2016.12、2017.6、2019.12、2020 年三次、2021.6、2022.12、2024 各套的本地真题文件是扫描件或字体加密，抽不出干净文字，暂缺。缺口年份的题目仍然跳不出“文化地理 / 社会现象 / 生活教育”这三类，用下面 26 段练熟的骨架与词库足以应付；需要的话可以再做一次 OCR 补全。
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="trap">
+      <div class="sec-h"><h2>九条致命错</h2><i>what actually costs marks</i></div>
+      <div class="card">
+        <ol class="s">
+          <li><b>主谓不一致。</b>the number of … 用单数，a number of … 用复数；one of the + 复数名词，但谓语跟 one。</li>
+          <li><b>一个句子里两个谓语。</b>“它有上百种风格，是世界上练得最多的”必须二选一：and is … 或 which is …，不能 It has … it is …。</li>
+          <li><b>although 和 but 同句。</b>中文“虽然…但是…”只能留一个；拆成 Although …, … 或 … , but …。</li>
+          <li><b>Since 后面配一般过去，主句却用一般现在。</b>“自 1986 年以来”必须 has been / has improved。</li>
+          <li><b>动词照字面翻。</b>“重视”不是 think important 而是 attach importance to；“离不开”不是 can't leave 而是 cannot live without。</li>
+          <li><b>“的”字结构堆在名词前。</b>超过 4 个词就甩到后面用 that / which / 介词短语。</li>
+          <li><b>数字与世纪写错。</b>公元前三世纪 = the 3rd century BC；4700 万 = 47 million（不是 4,700 million）。</li>
+          <li><b>专有名词不大写、不用官方译名。</b>Mount Tai / the Grand Canal / the Karez / Dujiangyan / the Spring Festival。</li>
+          <li><b>最后不检查单复数与冠词。</b>卷面 15 分里，语法小错累计扣分很狠；留 2 分钟专门扫 s、a/the、时态三样。</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec" id="sum">
+      <div class="sec-h"><h2>总结：三套骨架 + 一页词库</h2><i>carry this into the exam</i></div>
+
+      <div class="card" style="margin-bottom:14px">
+        <div class="p"><b>骨架一 · 文化地理（最常考）</b><br>
+        ① X 位于 / 坐落在 …，距 … 公里。→ <span class="tnr">X is located in …, about … kilometres from …</span><br>
+        ② 它始建于 … 世纪，… 年建成。→ <span class="tnr">It was first built in the … century and completed in …</span><br>
+        ③ 它以 … 闻名，是 … 之一。→ <span class="tnr">It is known for … and is one of …</span><br>
+        ④ 它不仅 …，而且 …，象征着 …。→ <span class="tnr">It is not only …, but also …, symbolising …</span><br>
+        ⑤ 如今它已成为 …，吸引了 …。→ <span class="tnr">Today it has become …, attracting …</span></div>
+      </div>
+
+      <div class="card" style="margin-bottom:14px">
+        <div class="p"><b>骨架二 · 社会现象</b><br>
+        ① 随着 … 的快速发展，… 在中国迅速普及。→ <span class="tnr">With the rapid development of …, … has become widespread in China.</span><br>
+        ② 这极大地改变了人们 … 的方式。→ <span class="tnr">This has greatly changed the way people …</span><br>
+        ③ 人们不再 …，而是 …。→ <span class="tnr">People no longer …, but instead …</span><br>
+        ④ 然而，这一趋势也带来了 … 问题。→ <span class="tnr">However, this trend has also brought about the problem of …</span><br>
+        ⑤ 因此，政府和专家都呼吁 …。→ <span class="tnr">Therefore, both the government and experts are calling for …</span></div>
+      </div>
+
+      <div class="card" style="margin-bottom:14px">
+        <div class="p"><b>骨架三 · 政府举措（教育 / 饮食 / 环保通用）</b><br>
+        ① 中国政府高度重视 …。→ <span class="tnr">The Chinese government attaches great importance to …</span><br>
+        ② 通过大力推广 …，人们 … 有了更深的认识。→ <span class="tnr">By vigorously promoting …, people have gained a deeper understanding of …</span><br>
+        ③ 目前，各级政府正在采取多种举措 …。→ <span class="tnr">At present, governments at all levels are taking various measures to …</span><br>
+        ④ 这为 … 提供了有力保障。→ <span class="tnr">This has provided a strong guarantee for …</span></div>
+      </div>
+
+      <div class="tw" style="margin-bottom:14px"><table>
+        <tr><th style="width:20%">题材</th><th>高频词（考前扫一遍，会拼就够）</th></tr>
+        <tr><td>文化</td><td class="tnr">be located in, date back to, be known as, symbolise, be regarded as, cultural relics, historic sites, traditional folk performance, landscape, civilisation, in harmony with nature</td></tr>
+        <tr><td>社会科技</td><td class="tnr">mobile payment, smartphone, app, communication network, traffic congestion, air pollution, means of transport, privacy, rely on, face-to-face, convenience, boom</td></tr>
+        <tr><td>生活饮食</td><td class="tnr">diet, nutrition, nutritious, organic food, low-fat, low-sugar, food quality, living standards, the logistics industry, agricultural products, sense of happiness</td></tr>
+        <tr><td>教育</td><td class="tnr">compulsory education, higher education, lifelong education, continuing education, enrolment, tuition fees, teaching quality, national conditions, development strategy</td></tr>
+      </table></div>
+
+      <div class="card">
+        <div class="p"><b>从今天到 12 月 11 日，怎么用这个题库</b></div>
+        <ol class="s" style="margin-top:8px">
+          <li>今晚：只读不译，把 26 段的“主干”行全看一遍，确认每句的主语和谓语都找得到。</li>
+          <li>12/9：文化地理 11 段，每段 8 分钟先译再对照，错的地方只抄错的那一句。</li>
+          <li>12/10：社会科技 + 生活教育 12 段，重点练“随着…”与“高度重视…”两套开头。</li>
+          <li>12/11：3 段寓言 + 三套骨架默写一遍 + 九条致命错过一遍，然后早睡。</li>
+        </ol>
+        <div class="p" style="margin-top:10px;color:var(--muted);font-size:13px">考场 90 秒自查：① 每句都有谓语吗 ② 主谓一致吗 ③ 时态统一吗 ④ 名词有冠词/复数吗 ⑤ 专有名词大写吗 ⑥ 两个谓语同句吗 ⑦ although 与 but 并存吗 ⑧ 数字写对了吗 ⑨ 有没有整句没译。</div>
+      </div>
+    </section>
+
+    <div class="foot">四级翻译 · 汉译英练习室 · 原文取自历年真题，译文为练习用参考译文</div>
+  </main>
+</div>
+
+<script src="./翻译题库A.js"></script>
+<script src="./翻译题库B.js"></script>
+<script>
+
+var D = [];
+(window.TQ || []).forEach(function(x){
+  if (Object.prototype.toString.call(x) === "[object Array]") { D = D.concat(x); }
+  else { D.push(x); }
+});
+var state = {f:"all", en:true};
+
+function words(a){ return a.join(" ").split(/\s+/).filter(Boolean).length; }
+
+function buildFilters(){
+  var fs = document.getElementById("filters");
+  var themes = ["all","文化","社会","科技","寓言","生活","教育"];
+  var names = {all:"全部"};
+  themes.forEach(function(t){
+    var n = t==="all" ? D.length : D.filter(function(q){return q.theme===t;}).length;
+    var b = document.createElement("button");
+    b.type="button"; b.className="chip"+(state.f===t?" on":"");
+    b.innerHTML = (names[t]||t)+"<u>"+n+"</u>";
+    b.onclick=function(){ state.f=t; buildFilters(); render(); };
+    fs.appendChild(b);
+  });
+}
+
+function render(){
+  var host = document.getElementById("banklist");
+  var list = state.f==="all" ? D : D.filter(function(q){return q.theme===state.f;});
+  document.getElementById("cnt").textContent = list.length+" passages";
+  host.innerHTML = list.map(function(q,i){
+    var cn = q.cn.map(function(s){return "<li>"+s+"</li>";}).join("");
+    var en = q.en.map(function(s){return "<li>"+s+"</li>";}).join("");
+    return '<div class="q">'+
+      '<h3>'+q.title+'<span class="badge">'+q.ym+' '+q.set+'</span><span class="tag">'+q.theme+'</span></h3>'+
+      '<div class="duo">'+
+        '<div class="col"><div class="col-h">原文 · 中文 '+q.cn.length+' 句</div><ol class="s">'+cn+'</ol></div>'+
+        '<div class="col en"><div class="col-h">参考译文 · English '+words(q.en)+' words</div><ol class="s en">'+en+'</ol></div>'+
+      '</div>'+
+      '<div class="sk"><s>抓主干</s> '+q.sk+'</div>'+
+      '<ul class="tips">'+q.tips.map(function(t){return "<li>"+t+"</li>";}).join("")+'</ul>'+
+    '</div>';
+  }).join("");
+  document.body.classList.toggle("test", !state.en);
+}
+
+function setEn(on){
+  state.en = on;
+  var b=document.getElementById("b-en");
+  b.classList.toggle("on", on);
+  b.textContent = on ? "显示译文" : "隐藏译文";
+  document.body.classList.toggle("test", !on);
+  try{ localStorage.setItem("fy:en", on?"1":"0"); }catch(e){}
+}
+
+function setNight(on){
+  document.documentElement.classList.toggle("night", on);
+  var b=document.getElementById("b-night");
+  b.classList.toggle("on", on);
+  b.textContent = on ? "日间" : "夜间";
+  var meta = document.querySelector('meta[name=theme-color]');
+  if(meta) meta.setAttribute("content", on?"#101310":"#173f40");
+  try{ localStorage.setItem("fy:night", on?"1":"0"); }catch(e){}
+}
+
+var FZ=["","fz-1","fz-2","fz-3"];
+var fz = 0;
+function setFz(n){
+  fz = Math.min(3, Math.max(0, n));
+  document.body.classList.remove("fz-1","fz-2","fz-3");
+  if(FZ[fz]) document.body.classList.add(FZ[fz]);
+  document.getElementById("b-f1").classList.toggle("on", fz>0);
+  document.getElementById("b-f2").classList.toggle("on", fz===3);
+  try{ localStorage.setItem("fy:fz", String(fz)); }catch(e){}
+}
+
+(function(){
+  var en = true, night=false;
+  try{
+    if(localStorage.getItem("fy:en")=== "0") en=false;
+    if(localStorage.getItem("fy:night")==="1") night=true;
+  }catch(e){}
+  buildFilters(); render();
+  setEn(en); setNight(night);
+  try{ setFz(parseInt(localStorage.getItem("fy:fz")||"0",10)||0); }catch(e){ setFz(0); }
+
+  document.getElementById("b-en").onclick = function(){ setEn(!state.en); };
+  document.getElementById("b-night").onclick = function(){ setNight(!document.documentElement.classList.contains("night")); };
+  document.getElementById("b-f1").onclick = function(){ setFz(Math.max(0, fz-1)); };
+  document.getElementById("b-f2").onclick = function(){ setFz(Math.min(3, fz+1)); };
+
+  var links = Array.prototype.slice.call(document.querySelectorAll("#nav a"));
+  var secs = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function sync(){
+    var top = window.scrollY + 90, cur = 0;
+    secs.forEach(function(s,i){ if(s && s.offsetTop <= top) cur = i; });
+    links.forEach(function(a,i){ a.classList.toggle("on", i===cur); });
+  }
+  window.addEventListener("scroll", sync, {passive:true});
+  sync();
+
+  links.forEach(function(a){
+    a.onclick = function(e){
+      e.preventDefault();
+      var t = document.getElementById(a.dataset.t);
+      if(t) window.scrollTo({top: t.offsetTop - 72, behavior:"smooth"});
+      history.replaceState(null,"","#"+a.dataset.t);
+    };
+  });
+})();
+
+</script>
+</body>
+</html>
