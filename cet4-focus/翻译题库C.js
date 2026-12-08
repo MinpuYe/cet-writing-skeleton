@@ -1,0 +1,408 @@
+/* 四级翻译真题题库 C：2024.6–2026.6，原文取自历年真题公开整理，译文为练习用参考译文 */
+window.TQ = window.TQ || [];
+TQ.push([
+{
+"id": "syy",
+"ym": "2024.6",
+"set": "第1套",
+"theme": "文化",
+"title": "北京四合院",
+"cn": [
+  "四合院（siheyuan）是中国一种传统的住宅建筑，其特点是房屋建造在一个院子的四周，将院子合围在中间。",
+  "四合院通常冬暖夏凉，环境舒适，尤其适合大家庭居住。",
+  "四合院在中国各地有多种类型，其中以北京的四合院最为典型。",
+  "如今，随着现代城市的发展，传统的四合院已逐渐减少，但因其独特的建筑风格，四合院对中国文化的传承和中国历史的研究具有重要意义。",
+],
+"en": [
+  "“Siheyuan” is a traditional residential building in China, characterized by houses built around a courtyard, enclosing the courtyard in the middle.",
+  "A siheyuan is usually warm in winter and cool in summer, with a comfortable environment, especially suitable for large families to live in.",
+  "There are various types of siheyuan in different parts of China, among which the siheyuan in Beijing is the most typical.",
+  "Today, with the development of modern cities, traditional siheyuan has gradually decreased, but due to its unique architectural style, it is of great significance to the inheritance of Chinese culture and the study of Chinese history.",
+],
+"sk": "第1句主干 Siheyuan is a building，“其特点是…”用 characterized by 过去分词短语挂在后面。第3句“其中以…最典型”用 among which 定语从句。第4句 but 连接两个并列分句，“具有重要意义”用 be of great significance to。",
+"tips": [
+  "“住宅建筑”residential building，不要直译成 house。",
+  "“合围”enclose … in the middle。",
+  "among which 引导非限定性定语从句，逗号要保留。",
+  "be of great significance to = be very important to。",
+]
+},
+{
+"id": "nl",
+"ym": "2024.6",
+"set": "第2套",
+"theme": "文化",
+"title": "农历",
+"cn": [
+  "农历（the lunar calendar）起源于数千年前的中国，根据太阳和月亮的运行规律制定。",
+  "长期以来农历在农业生产和人们日常生活中发挥着重要作用。",
+  "古人依据农历记录日期，安排农活，以便最有效地利用自然资源和气候条件，提高农作物的产量和质量。",
+  "中国的春节、中秋节等传统节日的日期都基于农历。",
+  "农历是中国传统文化的重要组成部分，当今依然广为使用。",
+],
+"en": [
+  "The lunar calendar, which originated in China thousands of years ago, was devised according to the movement of the sun and the moon.",
+  "For a long time, it has played an important role in agricultural production and people's daily life.",
+  "Ancient Chinese arranged their farm work by the lunar calendar to make the best use of natural resources and climate and improve the yield and quality of crops.",
+  "Traditional festivals such as the Spring Festival and the Mid-Autumn Festival are based on the lunar calendar.",
+  "The lunar calendar is an important part of traditional Chinese culture and is still widely used today.",
+],
+"sk": "第1句“起源于…根据…制定”两个谓语，主干 the lunar calendar was devised，originated 处理成 which 定语从句。第3句“以便…”用 to make the best use of 不定式表目的，“利用”与“提高”并列。",
+"tips": [
+  "“运行规律”movement of the sun and the moon，不要用 law。",
+  "play an important role in …。",
+  "“产量和质量”yield and quality，yield 指农作物产量。",
+  "“广为使用”widely used，用被动语态。",
+]
+},
+{
+"id": "fuzi",
+"ym": "2024.6",
+"set": "第3套",
+"theme": "文化",
+"title": "春节贴福字",
+"cn": [
+  "汉语中的福表示幸福和好运，是中国传统文化中最常用的吉祥符号之一。",
+  "人们通常将一个大大的福字写在红纸上，寓意期盼家庭幸福、社会安定、国家昌盛。",
+  "春节贴福字是民间由来已久的习俗。",
+  "为了欢庆春节，家家户户都会将福字贴在门上或墙上，表达对幸福生活的期待。",
+  "人们有时还将福字倒过来贴，表示幸福已到。",
+],
+"en": [
+  "The Chinese character “Fu” means happiness and good fortune and is one of the most commonly used auspicious symbols in traditional Chinese culture.",
+  "People usually write a large character “Fu” on red paper, expressing their wish for family happiness, social stability and national prosperity.",
+  "Pasting the character “Fu” during the Spring Festival is a long-standing folk custom.",
+  "To celebrate the Spring Festival, every household pastes the character “Fu” on doors or walls, expressing their expectation of a happy life.",
+  "Sometimes people also paste the character “Fu” upside down to indicate that happiness and good fortune have arrived.",
+],
+"sk": "第1句“福表示…是…之一”双谓语并列 means … and is …。第2句“寓意…”用现在分词 expressing 作伴随。第5句“倒过来贴”paste … upside down，“表示”用 to indicate。",
+"tips": [
+  "“吉祥符号”auspicious symbol。",
+  "“社会安定、国家昌盛”social stability and national prosperity，并列名词。",
+  "“由来已久的习俗”a long-standing folk custom。",
+  "upside down 是固定短语，不要写成 reversely。",
+]
+},
+{
+"id": "nev",
+"ym": "2024.12",
+"set": "第1套",
+"theme": "科技",
+"title": "新能源汽车",
+"cn": [
+  "近年来，中国新能源汽车（NEV）产业发展迅速。",
+  "目前，中国新能源汽车年产量已接近1000万辆，占全球市场份额的60%以上，出口量也在不断创下新高。",
+  "中国政府通过增加资金投入和提供政策引导，鼓励新能源汽车企业开展技术创新，不断提升其产品在市场上的竞争力。",
+  "中国新能源汽车产业的发展不仅有力地推动了国内经济增长，还为全球新能源利用和环境保护做出了积极贡献。",
+],
+"en": [
+  "In recent years, China's new energy vehicle (NEV) industry has developed rapidly.",
+  "Currently, China's annual production of NEVs has reached nearly ten million units, accounting for over 60% of the global market share, with exports continuously setting new highs.",
+  "The Chinese government has encouraged NEV enterprises to engage in technological innovation by increasing capital investment and providing policy guidance, continuously enhancing their products' competitiveness in the market.",
+  "The development of China's NEV industry has not only vigorously promoted domestic economic growth but also made positive contributions to global new energy utilization and environmental protection.",
+],
+"sk": "第2句“占…份额”用 accounting for 分词状语，“出口量创新高”用 with 复合结构挂后。第3句“通过…鼓励…”主干 government has encouraged …，by increasing … 是方式状语，“提升…”用 enhancing 分词伴随。第4句 not only … but also … 并列两个谓语。",
+"tips": [
+  "“市场份额”market share。",
+  "“创下新高”setting new highs / hitting new records。",
+  "encourage sb. to do sth.；“技术创新”technological innovation。",
+  "make contributions to … 中 to 是介词，后接名词。",
+]
+},
+{
+"id": "eco",
+"ym": "2024.12",
+"set": "第2套",
+"theme": "社会",
+"title": "生态环境保护",
+"cn": [
+  "中国政府高度重视生态环境保护。",
+  "近年来，中国在减少空气、水和土壤污染方面取得了显著成效。",
+  "为了不断改善人们的生活环境，中国采取了一系列有效措施，包括大力发展清洁能源、改善公共交通、推广共享单车和实施垃圾分类。",
+  "通过这些措施，中国的城市和农村正在变得更加绿色和美丽。",
+  "中国还积极参与国际合作，为全球生态环境保护作出了重要贡献。",
+],
+"en": [
+  "The Chinese government places great importance on ecological and environmental protection.",
+  "In recent years, China has made significant progress in reducing air, water and soil pollution.",
+  "To continuously improve people's living environment, China has adopted a series of effective measures, including vigorously developing clean energy, improving public transportation, promoting bike-sharing and implementing waste sorting.",
+  "Through these measures, China's cities and rural areas are becoming greener and more beautiful.",
+  "China is also actively participating in international cooperation, making important contributions to global ecological and environmental protection.",
+],
+"sk": "第3句“包括…”四个动名词并列 including doing …, doing …, doing … and doing …，保持平行。第5句“作出贡献”用现在分词 making 表结果伴随。",
+"tips": [
+  "“高度重视”place great importance on。",
+  "“取得成效”make progress in …。",
+  "“垃圾分类”waste sorting。",
+  "“参与国际合作”participate in international cooperation。",
+]
+},
+{
+"id": "dh",
+"ym": "2024.12",
+"set": "第3套",
+"theme": "文化",
+"title": "敦煌莫高窟数字展示中心",
+"cn": [
+  "敦煌莫高窟（Mogao Grottoes）数字展示中心于2014年开放启用，是莫高窟保护利用工程的重要组成部分。",
+  "展示中心采用数字技术和多媒体展示手段，使游客进入洞窟参观之前就能了解莫高窟的历史文化，鉴赏莫高窟的艺术经典。",
+  "这将减少开放洞窟的数量，缩短游客在洞窟内的逗留时间，减轻参观对莫高窟造成的影响，以使这一世界文化遗产得到妥善保护、长久利用。",
+],
+"en": [
+  "The Digital Exhibition Center of the Mogao Grottoes in Dunhuang was opened in 2014 and is an important part of the conservation and utilization project of the Mogao Grottoes.",
+  "The center employs digital technology and multimedia display methods, enabling visitors to learn about the history and culture of the Mogao Grottoes and appreciate its artistic classics before entering the caves.",
+  "This will reduce the number of caves open to the public, shorten the time visitors spend inside the caves, and mitigate the impact of tourism on the Mogao Grottoes, so that this world cultural heritage site can be properly protected and sustainably utilized for the long term.",
+],
+"sk": "第2句“使游客…”用 enabling visitors to do 分词结果状语，learn 与 appreciate 并列。第3句三个谓语 reduce / shorten / mitigate 并列，“以使…”用 so that 目的从句，遗产作主语用被动 be protected and utilized。",
+"tips": [
+  "“保护利用工程”conservation and utilization project。",
+  "“鉴赏艺术经典”appreciate artistic classics。",
+  "“逗留时间”the time visitors spend inside …。",
+  "“文化遗产”cultural heritage site；“妥善保护”properly protected。",
+]
+},
+{
+"id": "rice",
+"ym": "2025.6",
+"set": "第1套",
+"theme": "科技",
+"title": "超级杂交水稻",
+"cn": [
+  "被誉为“杂交水稻（hybrid rice）之父”的袁隆平和他的科研团队克服重重困难，研发出了一种超级杂交水稻。",
+  "这项技术获得了举世公认的巨大成功。",
+  "通过这项技术的应用，水稻抗旱抗病能力更强，能适应不同的气候和土壤条件，产量可提高20%–30%。",
+  "超级杂交水稻营养丰富，口感更佳。",
+  "目前，这项技术已经在许多国家得到广泛应用，为全球粮食安全做出了重大贡献。",
+],
+"en": [
+  "Yuan Longping, honored as the “father of hybrid rice”, together with his research team, overcame numerous difficulties to develop a super hybrid rice.",
+  "This technology has achieved great success that is widely recognized around the world.",
+  "Through the application of this technology, rice has become more resistant to drought and disease, and can adapt to different climates and soil conditions, with yields increased by 20% to 30%.",
+  "Super hybrid rice is rich in nutrition and has a better taste.",
+  "At present, this technology has been widely applied in many countries, making a significant contribution to global food security.",
+],
+"sk": "第1句“被誉为…”用 honored as 插入语，主干 Yuan Longping overcame … to develop …；together with 不影响谓语单数。第3句“产量提高”用 with yields increased 独立结构挂后。第5句“做出贡献”用 making 分词伴随。",
+"tips": [
+  "“克服重重困难”overcome numerous difficulties。",
+  "“抗旱抗病”be resistant to drought and disease。",
+  "“适应气候土壤条件”adapt to climates and soil conditions。",
+  "“粮食安全”food security。",
+]
+},
+{
+"id": "ice",
+"ym": "2025.6",
+"set": "第2套",
+"theme": "社会",
+"title": "东北冰雪经济",
+"cn": [
+  "近年来，中国东北地区正在大力发展冰雪资源，例如哈尔滨利用丰富的冰雪资源，打造了独具特色的冰雪大世界，让游客在欣赏冰雪之美的同时也能体验当地独特的民俗文化。",
+  "如今，曾经令人畏惧的冰天雪地正吸引着四面八方的游客，成为了备受欢迎的旅游胜地，冰雪资源也为当地的经济发展做出越来越大的贡献。",
+],
+"en": [
+  "In recent years, northeast China has been vigorously developing ice-snow resources. For example, Harbin has built the unique Ice and Snow World by using its rich ice-snow resources, allowing tourists to appreciate the beauty of ice and snow while experiencing the local unique folk culture.",
+  "Nowadays, the once daunting ice and snow are attracting tourists from all directions, becoming a popular tourist destination. Ice-snow resources are also making greater contributions to the local economic development.",
+],
+"sk": "第1句“让游客…同时…”用 allowing tourists to … while experiencing …，while 后省掉 they are。第2句“成为…”用 becoming 分词伴随；“四面八方”from all directions。",
+"tips": [
+  "“大力发展”vigorously develop，用现在完成进行时 has been developing。",
+  "“民俗文化”folk culture。",
+  "“令人畏惧的”daunting。",
+  "“旅游胜地”tourist destination。",
+]
+},
+{
+"id": "life",
+"ym": "2025.6",
+"set": "第3套",
+"theme": "社会",
+"title": "15分钟便民生活圈",
+"cn": [
+  "近年来，中国越来越多的城市致力打造“15分钟便民生活圈”。",
+  "生活在便民生活圈里的居民可以在15分钟步行范围内获得公共服务。",
+  "便民生活圈配备便利店、公园、健身设施、图书馆、学校、社区食堂和诊所等。",
+  "建立这样的生活圈有助于为居民提供更便捷、舒适、友好和宜人的生活环境，更好地满足多样化的城市居民需求，提高居民生活质量和幸福感。",
+],
+"en": [
+  "In recent years, more and more cities in China have been committed to building “15-minute convenient living circles”.",
+  "Residents living in these circles can access public services within a 15-minute walking distance.",
+  "Such living circles are equipped with convenience stores, parks, fitness facilities, libraries, schools, community canteens, clinics and so on.",
+  "Establishing these circles helps provide residents with a more convenient, comfortable, friendly and pleasant living environment, better meet the diverse needs of urban residents, and improve their quality of life and happiness.",
+],
+"sk": "第4句主干 Establishing … helps (to) do，后面 provide / meet / improve 三个并列动词平行。“有助于”help do sth.。",
+"tips": [
+  "“致力打造”be committed to doing，to 是介词。",
+  "“步行范围内”within a walking distance。",
+  "“配备”be equipped with。",
+  "并列形容词 convenient, comfortable, friendly, pleasant 顺序保留。",
+]
+},
+{
+"id": "priv",
+"ym": "2025.12",
+"set": "第1套",
+"theme": "社会",
+"title": "民营经济",
+"cn": [
+  "近年来，中国政府高度重视民营经济（private economy）的发展，出台了一系列政策支持民营企业。",
+  "截至2025年3月底，全国民营企业数量超过5700万家，占企业总量的92.3%。",
+  "民营企业不仅数量稳步增长，质量和结构也在不断提升。",
+  "民营企业的研发投入不断增加，在新一代信息技术、人工智能等领域发展迅速。",
+  "民营企业核心竞争力的增强为中国经济的高质量发展提供了有力支撑。",
+],
+"en": [
+  "In recent years, the Chinese government has attached great importance to the development of the private economy and has introduced a series of policies to support private enterprises.",
+  "By the end of March 2025, the number of private enterprises nationwide had exceeded 57 million, accounting for 92.3% of the total number of enterprises.",
+  "Private enterprises have not only grown steadily in number, but also improved in quality and structure.",
+  "Their investment in research and development has continued to increase, and they have made rapid progress in fields such as new-generation information technology and artificial intelligence.",
+  "The strengthening of private enterprises' core competitiveness has provided strong support for the high-quality development of China's economy.",
+],
+"sk": "第2句“占…”用 accounting for 分词状语。第3句 not only … but also … 并列，介词 in 保留。第5句主干 The strengthening … has provided support for …。",
+"tips": [
+  "“高度重视”attach great importance to。",
+  "“截至…底”by the end of …。",
+  "“研发投入”investment in research and development (R&D)。",
+  "“核心竞争力”core competitiveness；“高质量发展”high-quality development。",
+]
+},
+{
+"id": "green",
+"ym": "2025.12",
+"set": "第2套",
+"theme": "社会",
+"title": "绿色经济",
+"cn": [
+  "中国政府十分重视绿色经济的发展。",
+  "通过加强森林资源保护、加大污染治理力度等一系列措施，许多地区的生态环境得到了显著改善。",
+  "绿水青山（lucid waters and lush mountains）促进了当地的旅游、健康等产业的发展，创造了可观的经济效益。",
+  "如今，生态环境与人类社会和谐共存的观念在中国已深入人心。",
+  "绿色经济的推进不仅能为中国可持续发展做出贡献，也为全球环境保护提供了宝贵经验。",
+],
+"en": [
+  "The Chinese government places great emphasis on the development of a green economy.",
+  "Through a series of measures, including strengthening forest conservation and intensifying pollution control efforts, the ecological environment in many regions has seen significant improvement.",
+  "Lucid waters and lush mountains have spurred the growth of local industries such as tourism and wellness, generating substantial economic benefits.",
+  "Today, the concept of harmonious coexistence between the ecological environment and human society has taken root in China.",
+  "Advancing the green economy not only contributes to China's sustainable development but also offers valuable experience for global environmental protection.",
+],
+"sk": "第2句“通过…措施”Through … measures，including 列举两个动名词；主干 environment has seen improvement。第3句“创造…”用 generating 分词结果。第5句动名词 Advancing 作主语，not only … but also … 并列。",
+"tips": [
+  "“污染治理力度”pollution control efforts，intensify 表示加大力度。",
+  "“绿水青山”lucid waters and lush mountains，给定译法直接用。",
+  "“深入人心”take root。",
+  "“可持续发展”sustainable development。",
+]
+},
+{
+"id": "walk",
+"ym": "2025.12",
+"set": "第3套",
+"theme": "生活",
+"title": "城市漫步 city walk",
+"cn": [
+  "近年来，“城市漫步（city walk）”在中国的年轻人中悄然兴起，已成为一种旅游新潮流。",
+  "与传统旅游不同，城市漫步不追求在短时间内游览尽可能多的景点，而是随意行走或按照主题路线漫步在城市的大街小巷。",
+  "漫步者品尝地道小吃，欣赏特色建筑，了解当地生活方式。",
+  "他们还用相机或手机记录城市的风景和人物。",
+  "这种旅游方式能让城市漫步者更深入了解城市的历史与文化。",
+],
+"en": [
+  "In recent years, “city walks” have quietly gained popularity among young people in China, emerging as a new trend in tourism.",
+  "Unlike traditional sightseeing, city walks do not aim to cram in as many attractions as possible in a short time. Instead, they involve wandering freely or following themed routes through the city's streets and alleys.",
+  "Walkers savor authentic street food, admire distinctive architecture, and gain insights into local lifestyles.",
+  "They also capture the city's scenery and people through cameras or smartphones.",
+  "This approach allows urban explorers to delve deeper into a city's history and culture.",
+],
+"sk": "第1句“悄然兴起，已成为…”用 gaining popularity …, emerging as … 两个分词并列。第2句“不追求…而是…”do not aim to … Instead, …；第3句三个动词 savor / admire / gain 并列。",
+"tips": [
+  "“悄然兴起”gain popularity quietly / emerge。",
+  "“大街小巷”streets and alleys。",
+  "“地道小吃”authentic street food。",
+  "“深入了解”gain insights into / delve deeper into。",
+]
+},
+{
+"id": "teacher",
+"ym": "2026.6",
+"set": "第1套",
+"theme": "教育",
+"title": "尊师重教",
+"cn": [
+  "中国有句老话：“一日为师，终身为父”。",
+  "在中国人的观念里，老师不仅传授知识，更教给学生做人的道理。",
+  "在古代，学生初次见老师时要举行隆重的仪式，足见老师地位之高。",
+  "为弘扬尊师的优良传统，中国从1985年开始将每年的9月10日定为教师节。",
+  "在这一天，学生以各种方式表达对老师的敬意。",
+  "尊师是中华民族的传统美德，在当今社会得到了发扬光大。",
+],
+"en": [
+  "There is an old Chinese saying: “A teacher for one day is a father for a lifetime.”",
+  "In the Chinese mindset, teachers not only impart knowledge but also teach students the principles of life.",
+  "In ancient times, students held a solemn ceremony when they first met their teacher, which shows how highly teachers were respected.",
+  "To promote the fine tradition of respecting teachers, China has designated September 10th as Teachers' Day since 1985.",
+  "On this day, students express their respect for teachers in various ways.",
+  "Respecting teachers is a traditional virtue of the Chinese nation and has been carried forward in today's society.",
+],
+"sk": "第3句“足见…”用 which shows … 非限定定语从句。第4句“将…定为”designate … as …；“从1985年开始”since 1985 配现在完成时。第6句动名词 Respecting 作主语，两个谓语并列。",
+"tips": [
+  "“传授知识”impart knowledge。",
+  "“做人的道理”principles of life。",
+  "“隆重的仪式”a solemn ceremony。",
+  "“发扬光大”carry forward。",
+]
+},
+{
+"id": "dinner",
+"ym": "2026.6",
+"set": "第2套",
+"theme": "文化",
+"title": "餐桌礼仪",
+"cn": [
+  "餐桌礼仪（dining etiquette）是中华传统文化的重要组成部分，蕴含着热情有礼的待客之道。",
+  "为了招待客人，主人会根据客人的口味和喜好准备丰富精致的菜肴。",
+  "就餐座位的安排非常讲究，主人坐在正对大门的位置，在主人身边就座的是最重要的客人。",
+  "进餐时，主人会不时地为客人添酒加菜。",
+  "这种独特的餐桌礼仪已延续了数千年，对促进和谐的人际交往起到了重要作用。",
+],
+"en": [
+  "Dining etiquette is an important part of traditional Chinese culture, embodying a warm and courteous way of hospitality.",
+  "To entertain guests, the host will prepare a variety of exquisite dishes according to the guests' tastes and preferences.",
+  "The seating arrangement at the dining table is very particular — the host sits in the seat directly facing the main entrance, and the most important guest sits next to the host.",
+  "During the meal, the host will frequently offer the guests more wine and food.",
+  "This unique dining etiquette has been passed down for thousands of years and has played a significant role in promoting harmonious interpersonal communication.",
+],
+"sk": "第1句“蕴含着…”用 embodying 分词伴随。第3句破折号后两个分句并列说明座位安排。第5句“延续数千年”has been passed down，“对…起作用”play a role in doing。",
+"tips": [
+  "“待客之道”way of hospitality。",
+  "“口味和喜好”tastes and preferences。",
+  "“非常讲究”be very particular。",
+  "“添酒加菜”offer more wine and food；“人际交往”interpersonal communication。",
+]
+},
+{
+"id": "gift",
+"ym": "2026.6",
+"set": "第3套",
+"theme": "文化",
+"title": "互赠礼物",
+"cn": [
+  "在中国传统文化中，亲朋好友之间互赠礼物是人际交往的一种重要礼节（etiquette）。",
+  "赠送礼物不仅是物质的馈赠，更是情感的表达，是维系人际关系的重要纽带。",
+  "一份精心挑选、符合接受者喜好的礼物，往往能加深彼此的感情。",
+  "中国人遵循“礼尚往来（reciprocity）”的传统，接受礼物时会表达谢意，并适时回赠礼物，以增进彼此的融洽关系。",
+],
+"en": [
+  "In traditional Chinese culture, exchanging gifts among relatives and close friends is an important form of etiquette in interpersonal communication.",
+  "Giving gifts is not only a material offering, but also an expression of affection, and an important bond that maintains interpersonal relationships.",
+  "Such a carefully chosen gift that suits the recipient's preferences can often deepen mutual affection.",
+  "Chinese people follow the tradition of reciprocity: when receiving gifts, they express their gratitude and return gifts at an appropriate time, so as to enhance their harmonious relationship.",
+],
+"sk": "第2句 not only … but also … 再加 and an important bond，三层递进。第3句主干 a gift can deepen affection，that suits 定语从句。第4句 when receiving 省略 they are，so as to 表目的。",
+"tips": [
+  "“物质的馈赠”material offering。",
+  "“情感的表达”expression of affection。",
+  "“纽带”bond。",
+  "“礼尚往来”reciprocity；“回赠”return a gift。",
+]
+}
+]);
