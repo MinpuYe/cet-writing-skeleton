@@ -137,6 +137,11 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
 #view-translate .t-head h2{font-family:"SimSun",serif;font-size:29px;font-weight:600;line-height:1.35}
 #view-translate .t-enbtn{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:15px;padding:8px 15px;border-radius:8px;cursor:pointer}
 #view-translate .t-enbtn.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+#view-translate .t-enwrap{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#view-translate .t-float{position:fixed;right:26px;bottom:26px;z-index:40;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font:inherit;font-size:15px;cursor:pointer;box-shadow:0 6px 18px rgba(20,30,25,.16);font-family:var(--tt-stack)}
+#view-translate .t-float:hover{border-color:var(--teal)}
+#view-translate .t-float.on{background:var(--teal);color:#fff;border-color:var(--teal);box-shadow:0 6px 18px rgba(23,63,64,.28)}
+@media(max-width:900px){#view-translate .t-float{right:14px;bottom:16px;padding:9px 15px;font-size:14px}}
 #view-translate .chiprow{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
 #view-translate .chiprow button{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:15px;padding:7px 14px;border-radius:8px;cursor:pointer}
 #view-translate .chiprow button:hover{border-color:var(--teal)}
@@ -217,7 +222,8 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
 <section id="view-practice" class="view" hidden><div class="page-heading"><div class="eyebrow">读懂 · 遮住 · 写出 · 改错</div><h1>把熟悉变成会写</h1><p>可以先看着写，再遮住替换内容，最后试一次完整默写。</p></div><div class="practice-toolbar"><label>练习篇目<select id="practice-select"></select></label><div class="segmented" role="group" aria-label="参考显示方式"><button data-mode="read">看着练写</button><button data-mode="mask">遮住替换</button><button data-mode="hide">完整默写</button></div></div><div class="practice-grid"><article class="paper reference-paper"><div class="article-top"><h2>参考英文</h2><span id="reference-count" class="word-badge"></span></div><div id="practice-question"></div><div id="practice-reference"></div></article><article class="paper writing-paper"><div class="article-top"><h2>轮到你写</h2><span class="draft-status" id="draft-status">草稿自动保存</span></div><label for="writing" class="sr-only">在这里默写英文作文</label><textarea id="writing" spellcheck="true" placeholder="从第一句开始。卡住时可以切回“看着练写”，看懂后再写一次。"></textarea><div class="writing-meta"><span><b id="writing-count">0</b> 词</span><span id="length-hint">先写出一段，不急着凑词数</span></div><div class="practice-actions"><button class="primary" id="compare">与参考对照</button><button class="secondary" id="clear-draft">清空本篇草稿</button></div><p class="muted">词数按输入的英文统计，含称呼落款。对照只找背诵差异，不代替语法评分；正确改写也可能显示差异。</p><div id="comparison" hidden></div></article></div></section>
 <footer class="main-footer">先完成任务，再检查语法和字数。普通词也能把理由和例子写清楚。<span>四级作文 · 考前练习室</span></footer>
 <section id="view-translate" class="view" hidden>
-<div class="t-head"><div><div class="t-eyebrow">CET-4 · TRANSLATION</div><h2>汉译英 · 41 段真题</h2></div><button class="t-enbtn" id="b-en" type="button" aria-pressed="true">显示译文</button></div>
+<div class="t-head"><div><div class="t-eyebrow">CET-4 · TRANSLATION</div><h2>汉译英 · 41 段真题</h2></div><div class="t-enwrap"><button class="t-enbtn" id="b-en" data-en-toggle type="button" aria-pressed="true" title="点一下遮住所有参考译文，做自测">隐藏译文</button></div></div>
+<button class="t-float t-enbtn on" id="b-en-float" data-en-toggle type="button" aria-pressed="true" title="随时遮住/恢复参考译文">隐藏译文</button>
 <div class="chiprow"><button data-t="top">概览</button><button data-t="method">四刀法</button><button data-t="bank">题库</button><button data-t="trap">致命错</button><button data-t="sum">总结词库</button></div>
 
     <section class="t-sec" id="tt-top">
@@ -490,8 +496,12 @@ function tRender(){
   $('#view-translate').classList.toggle('test-duo',!T.en);
 }
 function tSetEn(on){
-  T.en=on; const b=$('#b-en');
-  if(b){b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));b.textContent=on?'显示译文':'隐藏译文'}
+  T.en=on;
+  $$('[data-en-toggle]').forEach(b=>{
+    b.classList.toggle('on',on);
+    b.setAttribute('aria-pressed',String(on));
+    b.textContent=on?'隐藏译文':'显示译文';
+  });
   $('#view-translate').classList.toggle('test-duo',!on);
   try{storage.set('en',on)}catch(e){}
 }
@@ -499,7 +509,7 @@ function tInit(){
   if(T.ready)return; T.ready=true;
   let en=true; try{en=storage.get('en',true)}catch(e){}
   tBuildFilters(); tRender(); tSetEn(en);
-  $('#b-en').onclick=()=>tSetEn(!T.en);
+  $$('[data-en-toggle]').forEach(b=>b.onclick=()=>tSetEn(!T.en));
   $$('#view-translate .chiprow button').forEach(b=>b.onclick=()=>{
     const el=$('#tt-'+b.dataset.t); if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
   });
