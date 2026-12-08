@@ -123,74 +123,82 @@ html.night input[type=checkbox]{accent-color:#76a294}
 html.night ::selection{background:#3c4a33;color:#f0ecdd}
 
 /* ===== translation view ===== */
-#view-translate{--soft:#eef2ee;--soft2:#fbf1e4}
+#view-translate{
+  --soft:#eef2ee;--soft2:#fbf1e4;
+  --tt-en:calc(var(--en) * .9);
+  --tt-cn:max(17px, calc(var(--en) * .78));
+  --tt-tip:max(16px, calc(var(--en) * .7));
+  --tt-stack:"Times New Roman",Times,"Microsoft YaHei","PingFang SC",sans-serif;
+  --tt-serif:"Times New Roman",Times,Georgia,serif;
+}
 html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
-#view-translate .t-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:4px 0 14px}
-#view-translate .t-eyebrow{display:block;font-size:11px;letter-spacing:.16em;color:var(--muted);margin-bottom:6px}
-#view-translate .t-head h2{font-family:"SimSun",serif;font-size:24px;font-weight:600}
-#view-translate .t-enbtn{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:13px;padding:7px 13px;border-radius:8px;cursor:pointer}
+#view-translate .t-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:6px 0 16px}
+#view-translate .t-eyebrow{display:block;font-family:var(--tt-serif);font-size:13px;letter-spacing:.16em;color:var(--muted);margin-bottom:7px}
+#view-translate .t-head h2{font-family:"SimSun",serif;font-size:29px;font-weight:600;line-height:1.35}
+#view-translate .t-enbtn{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:15px;padding:8px 15px;border-radius:8px;cursor:pointer}
 #view-translate .t-enbtn.on{background:var(--teal);color:#fff;border-color:var(--teal)}
-#view-translate .chiprow{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 18px}
-#view-translate .chiprow button{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:13px;padding:6px 12px;border-radius:8px;cursor:pointer}
+#view-translate .chiprow{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
+#view-translate .chiprow button{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:15px;padding:7px 14px;border-radius:8px;cursor:pointer}
 #view-translate .chiprow button:hover{border-color:var(--teal)}
-#view-translate .t-hero{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:16px}
-#view-translate .t-hero h1{margin:0 0 6px;font-family:"SimSun",serif;font-size:26px;letter-spacing:.02em}
-#view-translate .t-hero .sub{color:var(--muted);font-size:13.5px}
-#view-translate .t-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
-#view-translate .t-cell{border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:var(--bg)}
-#view-translate .t-cell u{text-decoration:none;display:block;font-size:11px;color:var(--muted);letter-spacing:.1em}
-#view-translate .t-cell b{display:block;font-family:"SimSun",serif;font-size:19px;color:var(--teal);margin-top:2px}
-#view-translate .t-cell s{text-decoration:none;font-size:12px;color:var(--muted)}
-#view-translate .t-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
-#view-translate .t-p{font-size:14.5px}
+#view-translate .t-hero{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:18px}
+#view-translate .t-hero h1{margin:0 0 8px;font-family:"SimSun",serif;font-size:31px;line-height:1.35;letter-spacing:.02em}
+#view-translate .t-hero .sub{color:var(--muted);font-family:var(--tt-stack);font-size:16px;line-height:1.8}
+#view-translate .t-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:18px}
+#view-translate .t-cell{border:1px solid var(--line);border-radius:10px;padding:12px 13px;background:var(--bg)}
+#view-translate .t-cell u{text-decoration:none;display:block;font-size:12.5px;color:var(--muted);letter-spacing:.1em}
+#view-translate .t-cell b{display:block;font-family:"SimSun",serif;font-size:22px;color:var(--teal);margin-top:3px}
+#view-translate .t-cell s{text-decoration:none;font-size:14px;color:var(--muted);font-family:var(--tt-stack)}
+#view-translate .t-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+#view-translate .t-p{font-family:var(--tt-stack);font-size:var(--tt-cn);line-height:1.9}
 #view-translate .t-p b{color:var(--teal)}
-#view-translate .kv{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-#view-translate .kv span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:12.5px}
+#view-translate .kv{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+#view-translate .kv span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14.5px;font-family:var(--tt-stack)}
 #view-translate .kv span b{color:var(--accent)}
-#view-translate .t-sec{margin-bottom:34px}
-#view-translate .sec-h{display:flex;align-items:baseline;gap:10px;margin:0 0 14px}
-#view-translate .sec-h h2{margin:0;font-family:"SimSun",serif;font-size:22px}
-#view-translate .sec-h i{font-style:normal;font-size:11px;color:var(--muted);letter-spacing:.16em}
-#view-translate .lead{color:var(--muted);font-size:13.5px;margin:-4px 0 14px}
-#view-translate .t-steps{display:grid;gap:12px}
-#view-translate .t-step{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:relative}
-#view-translate .t-step .num{position:absolute;left:-1px;top:16px;bottom:16px;width:3px;background:var(--accent);border-radius:3px}
-#view-translate .t-step h3{margin:0 0 8px;font-size:15.5px;font-family:"SimSun",serif}
-#view-translate .t-step p{margin:6px 0;font-size:14px}
-#view-translate .eg{background:var(--soft2);border-left:2px solid var(--accent);border-radius:0 8px 8px 0;padding:8px 12px;font-size:13.5px;margin:10px 0 2px}
-#view-translate .tnr{font-family:"Times New Roman",Georgia,serif}
-#view-translate .eg .tnr{font-size:14px}
+#view-translate .t-sec{margin-bottom:38px}
+#view-translate .sec-h{display:flex;align-items:baseline;gap:11px;margin:0 0 16px}
+#view-translate .sec-h h2{margin:0;font-family:"SimSun",serif;font-size:26px}
+#view-translate .sec-h i{font-style:normal;font-family:var(--tt-serif);font-size:13px;color:var(--muted);letter-spacing:.16em}
+#view-translate .lead{color:var(--muted);font-family:var(--tt-stack);font-size:16px;line-height:1.85;margin:-4px 0 16px}
+#view-translate .t-steps{display:grid;gap:14px}
+#view-translate .t-step{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;position:relative}
+#view-translate .t-step .num{position:absolute;left:-1px;top:18px;bottom:18px;width:3px;background:var(--accent);border-radius:3px}
+#view-translate .t-step h3{margin:0 0 9px;font-size:18.5px;line-height:1.5;font-family:"SimSun",serif}
+#view-translate .t-step p{margin:7px 0;font-family:var(--tt-stack);font-size:var(--tt-cn);line-height:1.9}
+#view-translate .eg{background:var(--soft2);border-left:2px solid var(--accent);border-radius:0 8px 8px 0;padding:10px 14px;font-family:var(--tt-stack);font-size:var(--tt-cn);line-height:1.8;margin:12px 0 2px}
+#view-translate .tnr{font-family:var(--tt-serif)}
+#view-translate .eg .tnr{font-size:var(--tt-en);line-height:1.65}
 #view-translate .arrow{color:var(--accent);font-weight:700;padding:0 4px}
-#view-translate table{width:100%;border-collapse:collapse;font-size:13.5px}
-#view-translate th,#view-translate td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-#view-translate th{background:var(--soft);font-weight:600;font-size:12.5px}
+#view-translate table{width:100%;border-collapse:collapse;font-family:var(--tt-stack);font-size:15.5px}
+#view-translate th,#view-translate td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;line-height:1.8}
+#view-translate th{background:var(--soft);font-weight:600;font-size:14px}
 #view-translate td:first-child{white-space:nowrap;color:var(--accent);font-weight:600}
 #view-translate .tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
-#view-translate .filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
-#view-translate .chip{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;cursor:pointer}
+#view-translate .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+#view-translate .chip{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:15px;padding:7px 14px;border-radius:999px;cursor:pointer}
 #view-translate .chip:hover{border-color:var(--teal)}
 #view-translate .chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
-#view-translate .chip u{text-decoration:none;opacity:.55;font-size:11px;margin-left:3px}
-#view-translate .q{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
-#view-translate .q h3{margin:0 0 10px;font-family:"SimSun",serif;font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-#view-translate .badge{font-family:"Times New Roman",serif;font-size:11.5px;color:#fff;background:var(--teal);border-radius:5px;padding:2px 7px}
-#view-translate .t-tag{font-size:11px;color:var(--accent);border:1px solid var(--accent);border-radius:5px;padding:1px 6px}
-#view-translate .duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#view-translate .chip u{text-decoration:none;opacity:.55;font-size:12.5px;margin-left:3px;font-family:var(--tt-serif)}
+#view-translate .q{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+#view-translate .q h3{margin:0 0 12px;font-family:"SimSun",serif;font-size:19px;line-height:1.45;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+#view-translate .badge{font-family:var(--tt-serif);font-size:13px;color:#fff;background:var(--teal);border-radius:5px;padding:2px 8px}
+#view-translate .t-tag{font-size:12.5px;color:var(--accent);border:1px solid var(--accent);border-radius:5px;padding:1px 7px}
+#view-translate .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 #view-translate .duo .col{min-width:0}
-#view-translate .col-h{font-size:11px;letter-spacing:.16em;color:var(--muted);margin-bottom:6px;text-transform:uppercase}
+#view-translate .col-h{font-size:12.5px;letter-spacing:.14em;color:var(--muted);margin-bottom:8px;text-transform:uppercase}
+#view-translate .col.en .col-h{font-family:var(--tt-serif)}
 #view-translate ol.s{list-style:none;margin:0;padding:0;counter-reset:n}
-#view-translate ol.s li{position:relative;padding:0 0 9px 22px;font-size:14px;line-height:1.8}
-#view-translate ol.s li:before{counter-increment:n;content:counter(n);position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:var(--soft);color:var(--teal);font-size:10.5px;line-height:16px;text-align:center;font-family:"Times New Roman",serif}
-#view-translate ol.s.en li{font-family:"Times New Roman",Georgia,serif;font-size:15px;line-height:1.7}
+#view-translate ol.s li{position:relative;padding:0 0 11px 27px;font-family:var(--tt-stack);font-size:var(--tt-cn);line-height:1.9}
+#view-translate ol.s li:before{counter-increment:n;content:counter(n);position:absolute;left:0;top:3px;width:19px;height:19px;border-radius:50%;background:var(--soft);color:var(--teal);font-size:11.5px;line-height:19px;text-align:center;font-family:var(--tt-serif)}
+#view-translate ol.s.en li{font-family:var(--tt-serif);font-size:var(--tt-en);line-height:1.72}
 #view-translate ol.s.en li:before{background:var(--soft2);color:var(--accent)}
-#view-translate .sk{margin-top:14px;background:var(--soft);border-radius:9px;padding:10px 13px;font-size:13.5px;line-height:1.85}
-#view-translate .sk s{text-decoration:none;color:var(--teal);font-weight:600;letter-spacing:.06em;font-size:12px}
-#view-translate .tips{margin:10px 0 0;padding:0 0 0 2px;list-style:none;font-size:13px;line-height:1.85;color:var(--muted)}
-#view-translate .tips li{padding-left:16px;position:relative}
-#view-translate .tips li:before{content:"×";position:absolute;left:0;top:0;color:var(--accent);font-size:12px}
+#view-translate .sk{margin-top:16px;background:var(--soft);border-radius:9px;padding:12px 15px;font-family:var(--tt-stack);font-size:var(--tt-cn);line-height:1.9}
+#view-translate .sk s{text-decoration:none;color:var(--teal);font-weight:600;letter-spacing:.06em;font-size:13px}
+#view-translate .tips{margin:12px 0 0;padding:0 0 0 2px;list-style:none;font-family:var(--tt-stack);font-size:var(--tt-tip);line-height:1.9;color:var(--muted)}
+#view-translate .tips li{padding-left:19px;position:relative}
+#view-translate .tips li:before{content:"×";position:absolute;left:0;top:0;color:var(--accent);font-size:14px}
 #view-translate.test-duo .duo .col.en{display:none}
 #view-translate.test-duo .duo{grid-template-columns:1fr}
-@media (max-width:900px){#view-translate .t-grid{grid-template-columns:1fr 1fr}#view-translate .duo{grid-template-columns:1fr;gap:10px}}
+@media (max-width:900px){#view-translate .t-grid{grid-template-columns:1fr 1fr}#view-translate .duo{grid-template-columns:1fr;gap:12px}#view-translate .t-hero h1{font-size:26px}#view-translate .sec-h h2{font-size:23px}#view-translate .t-head h2{font-size:25px}}
 </style></head>
 <body>
 <header class="topbar"><a class="brand" href="#today" aria-label="四级作文练习室首页"><span class="brand-mark" aria-hidden="true">W</span><span>四级作文<span class="brand-sub">考前练习室</span></span></a><div class="top-tools"><button id="cn-toggle" aria-pressed="true">中英对照</button><button id="color-toggle" aria-pressed="true">替换标色</button><button id="night-toggle" aria-pressed="false" title="夜间护眼：深色底，夜里改稿不刺眼">夜间</button><div class="size-tools"><button id="font-smaller" aria-label="缩小字号">A−</button><button id="font-larger" aria-label="放大字号">A＋</button></div></div></header>
@@ -260,7 +268,7 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
 
       </div>
 
-      <div class="sec-h" style="margin-top:22px"><h2 style="font-size:18px">必背 14 个结构（中文触发词 → 英文句型）</h2></div>
+      <div class="sec-h" style="margin-top:22px"><h2 style="font-size:21px">必背 14 个结构（中文触发词 → 英文句型）</h2></div>
       <div class="tw"><table>
         <tr><th style="width:34%">中文看到这个</th><th>英文就写这个</th></tr>
         <tr><td>位于 / 坐落在</td><td class="tnr">be located in / sit on / lie in</td></tr>
@@ -286,7 +294,7 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
       <div class="filters" id="filters"></div>
       <div id="banklist"></div>
       <div class="t-card" style="margin-top:4px;border-style:dashed;box-shadow:none">
-        <div class="t-p" style="font-size:13.5px;color:var(--muted)">
+        <div class="t-p" style="color:var(--muted)">
           <b>关于“全部试卷”的说明：</b>这里收的是能取出文字的 41 段，覆盖 2016.6–2026.6 共 15 次考试。2016.12、2017.6、2019.12、2020 年三次、2021.6、2022.12 的本地真题文件是扫描件或字体加密，抽不出干净文字，暂缺。缺口年份的题目仍然跳不出“文化地理 / 社会现象 / 生活教育”这三类，用下面 41 段练熟的骨架与词库足以应付；需要的话可以再做一次 OCR 补全。
         </div>
       </div>
@@ -354,7 +362,7 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
           <li>12/10：社会科技 + 生活教育 21 段，重点练“随着…”与“高度重视…”两套开头。</li>
           <li>12/11：3 段寓言 + 三套骨架默写一遍 + 九条致命错过一遍，然后早睡。</li>
         </ol>
-        <div class="t-p" style="margin-top:10px;color:var(--muted);font-size:13px">考场 90 秒自查：① 每句都有谓语吗 ② 主谓一致吗 ③ 时态统一吗 ④ 名词有冠词/复数吗 ⑤ 专有名词大写吗 ⑥ 两个谓语同句吗 ⑦ although 与 but 并存吗 ⑧ 数字写对了吗 ⑨ 有没有整句没译。</div>
+        <div class="t-p" style="margin-top:12px;color:var(--muted)">考场 90 秒自查：① 每句都有谓语吗 ② 主谓一致吗 ③ 时态统一吗 ④ 名词有冠词/复数吗 ⑤ 专有名词大写吗 ⑥ 两个谓语同句吗 ⑦ although 与 but 并存吗 ⑧ 数字写对了吗 ⑨ 有没有整句没译。</div>
       </div>
     </section>
 
