@@ -294,7 +294,7 @@ html.night #view-reading .rd-tbtn.ghost{background:transparent;color:#a3b0a4;bor
 #view-reading .rd-wg{font-style:normal;font-weight:400;font-size:12px;color:#6d7a6a;margin-left:3px}
 #view-reading .rd-done.hide-cn .rd-wg{display:none}
 #view-reading .rd-wrong{display:inline;font-style:normal;font-size:11.5px;font-weight:400;color:#a8382c;margin-left:4px;opacity:.85}
-#view-reading .rd-done.hide-cn .rd-wrong{display:none}
+#view-reading .rd-done.hide-cn .rd-wrong{color:#a8382c}
 #view-reading .rd-done-words{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px;padding-top:12px;border-top:1px dashed #ccd7c4}
 #view-reading .rd-wchip{display:inline-flex;align-items:baseline;gap:5px;font-size:12.5px;color:#3f5148;background:#fff;border:1px solid #d5ddcd;border-radius:5px;padding:4px 9px}
 #view-reading .rd-wchip b{font-family:Georgia,serif;font-size:12px;color:var(--teal)}
@@ -312,6 +312,11 @@ html.night #view-reading .rd-wchip.ok{background:#1e2c20;border-color:#3f6b47}
 html.night #view-reading .rd-wchip.no{background:#2c1d1b;border-color:#6d3c36}
 html.night #view-reading .rd-mini{color:#b9c6b6;border-color:#3a463b}
 @media(max-width:550px){#view-reading .rd-done{padding:14px 13px 12px}#view-reading .rd-done-pass p{font-size:16px;line-height:1.95}}
+#view-reading .rd-cn-btn{border:1px solid #cfd8c7;background:transparent;color:#6d7a6a;border-radius:6px;padding:8px 12px;font-size:13px;min-height:38px;letter-spacing:.02em;margin-left:4px}
+#view-reading .rd-cn-btn:hover{background:#f1f4ec}
+#view-reading .rd-cn-btn.on,[aria-pressed="true"]#rd-cn{background:#e8f0e2;border-color:#a9bfa0;color:#3d5a41}
+html.night #view-reading .rd-cn-btn{background:transparent;border-color:#39463c;color:#a3b0a4}
+html.night #view-reading .rd-cn-btn.on{background:#26332c;border-color:#4a5f45;color:#b7cdae}
 @media(max-width:550px){#view-reading .rd-score{grid-template-columns:repeat(2,1fr)}#view-reading .rd-qrow{grid-template-columns:38px minmax(0,1fr) 84px}#view-reading .rd-main{padding:21px 18px}}
 </style></head>
 <body>
@@ -492,7 +497,7 @@ html.night #view-reading .rd-mini{color:#b9c6b6;border-color:#3a463b}
 <div class="segmented" id="rd-type"><button data-t="cloze" class="active" type="button">选词填空</button><button data-t="match" type="button">段落匹配</button></div>
 <button class="primary" id="rd-grade" type="button">批改</button>
 <button class="secondary" id="rd-reset" type="button">重做</button>
-<div class="rd-timer" id="rd-timer"><button class="rd-tbtn" id="rd-timer-btn" type="button">计时</button><span class="rd-clock" id="rd-timer-time">00:00</span><span class="rd-sug" id="rd-timer-sug">建议 8 分钟</span><button class="rd-tbtn ghost" id="rd-timer-clear" type="button" title="归零" aria-label="计时归零">↺</button></div>
+<button class="rd-cn-btn" id="rd-cn" type="button" aria-pressed="false" title="显示或隐藏中文释义">中文释义</button><div class="rd-timer" id="rd-timer"><button class="rd-tbtn" id="rd-timer-btn" type="button">计时</button><span class="rd-clock" id="rd-timer-time">00:00</span><span class="rd-sug" id="rd-timer-sug">建议 8 分钟</span><button class="rd-tbtn ghost" id="rd-timer-clear" type="button" title="归零" aria-label="计时归零">↺</button></div>
 </div>
 <div id="rd-score" class="rd-score" hidden></div>
 <div class="paper rd-main" id="rd-main"></div>
@@ -737,8 +742,10 @@ settings();progress();renderTopic();renderLibraryList();renderPractice();updateC
 if(!window.READ_BANK||!READ_BANK.length)return;
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-var R={ready:false,set:0,type:'cloze',ans:{},graded:false,hideCn:false};
+var R={ready:false,set:0,type:'cloze',ans:{},graded:false,showCn:false};
 var TM={run:false,base:0,t0:0,tick:null},LST=0;
+try{R.showCn=localStorage.getItem('rd_cn')==='1'}catch(e){}
+function cnBtn(){var b=document.getElementById('rd-cn');if(!b)return;b.setAttribute('aria-pressed',R.showCn?'true':'false');b.classList.toggle('on',R.showCn)}
 function fmt(ms){var t=Math.max(0,Math.round(ms/1000)),m=Math.floor(t/60),r=t%60;return (m<10?'0':'')+m+':'+(r<10?'0':'')+r}
 function tmMs(){return TM.base+(TM.run?Date.now()-TM.t0:0)}
 function tmSug(){return R.type==='cloze'?8*60000:15*60000}
@@ -773,25 +780,24 @@ function filledCloze(c){
    var your=R.ans[p]||'',ok=your===it.key;
    return '<b class="rd-fw '+(ok?'ok':'no')+'">'+esc(it.word)+'</b>'+
      (it.cn?'<i class="rd-wg">'+esc(it.cn)+'</i>':'')+
-     (ok?'':' <em class="rd-wrong">（你选 '+esc(your||'空')+'）</em> ')
+     (ok?'':' <em class="rd-wrong">'+esc(R.showCn?('（你选 '+(your||'空')+'）'):('('+(your||'-')+')'))+'</em> ')
   }).join('');
   return '<p>'+inner+'</p>'
  }).join('');
  var words=c.items.map(function(it){
   var ok=(R.ans[it.n]||'')===it.key;
   return '<span class="rd-wchip '+(ok?'ok':'no')+'"><b>'+it.n+'</b>'+esc(it.word)+
-   '<i>'+esc(it.pos||'')+'</i>'+esc(it.cn||'')+'</span>'
+   '<i>'+esc(it.pos||'')+'</i>'+(R.showCn?esc(it.cn||''):'')+'</span>'
  }).join('');
- return '<div class="rd-done'+(R.hideCn?' hide-cn':'')+'" id="rd-done">'+
+ return '<div class="rd-done'+(R.showCn?'':' hide-cn')+'" id="rd-done">'+
   '<div class="rd-done-top"><span class="rd-eyebrow">全文对照 · 答案已代入</span>'+
-  '<span class="rd-done-tip">绿色＝你选对了，红色＝这空选错（下方标出你的选项）</span>'+
-  '<button type="button" class="rd-mini" id="rd-cn-toggle">'+(R.hideCn?'显示中文释义':'隐藏中文释义')+'</button></div>'+
+  '<span class="rd-done-tip">绿色＝选对，红色＝选错；中文释义在右上角开关</span></div>'+
   '<div class="rd-done-pass">'+paras+'</div>'+
   '<div class="rd-done-words">'+words+'</div></div>'
 }
 function renderCloze(b,host){
  var c=b.cloze,letters=c.bank.map(function(x){return x[0]});
- var bank=c.bank.map(function(x){return '<span><b>'+x[0]+'</b>'+esc(x[1])+' <i>'+esc(x[2])+'</i> '+esc(x[3])+'</span>'}).join('');
+ var bank=c.bank.map(function(x){return '<span><b>'+x[0]+'</b>'+esc(x[1])+' <i>'+esc(x[2])+'</i>'+(R.showCn?' '+esc(x[3]):'')+'</span>'}).join('');
  var paras=c.paras.map(function(parts){
   var inner=parts.map(function(p){
    if(typeof p==='number'){return ' <select class="rd-sel" data-n="'+p+'" aria-label="填空 '+p+'">'+opts(letters,R.ans[p]||'')+'</select> '}
@@ -832,7 +838,7 @@ function saveState(){
 }
 function loadState(){
  var o=null;try{o=JSON.parse(localStorage.getItem(stKey())||'null')}catch(e){}
- R.ans={};R.graded=false;R.hideCn=false;LST=0;TM.base=0;TM.run=false;
+ R.ans={};R.graded=false;LST=0;TM.base=0;TM.run=false;
  if(TM.tick){clearInterval(TM.tick);TM.tick=null}
  if(o&&o.a){R.ans=o.a;R.graded=!!o.g;TM.base=o.t||0;LST=TM.base}
 }
@@ -863,7 +869,8 @@ window.rInit=function(){
  $('#rd-timer-btn').onclick=function(){TM.run?tmPause():tmStart()};
  $('#rd-timer-clear').onclick=function(){LST=0;tmReset()};
  $('#rd-main').addEventListener('change',function(e){if(!e.target.classList||!e.target.classList.contains('rd-sel'))return;if(R.graded)return;if(!TM.run&&TM.base===0)tmStart();collect();saveState()});
- $('#rd-main').addEventListener('click',function(e){var b=e.target.closest?e.target.closest('#rd-cn-toggle'):null;if(!b)return;R.hideCn=!R.hideCn;render()});
+ $('#rd-cn').onclick=function(){R.showCn=!R.showCn;try{localStorage.setItem('rd_cn',R.showCn?'1':'0')}catch(e){}cnBtn();render()};
+ cnBtn();
  tmPaint();
  loadState();
  render();
