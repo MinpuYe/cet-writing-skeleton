@@ -226,7 +226,7 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
 #view-reading .rd-toolbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 22px}
 #view-reading .rd-toolbar label{display:flex;align-items:center;gap:9px;font-size:14px;color:#6e7b6e}
 #view-reading .rd-toolbar select{appearance:none;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Cpath d='m2 2 5 5 5-5' fill='none' stroke='%235d6d63' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;background-size:14px;border:1px solid #d3dacf;border-radius:6px;min-height:46px;padding:9px 35px 9px 12px;color:#52675c;font-size:14px;max-width:300px}
-#view-reading .rd-score{display:grid;grid-template-columns:repeat(4,minmax(120px,1fr));gap:13px;margin:0 0 20px}
+#view-reading .rd-score{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:13px;margin:0 0 20px}
 #view-reading .rd-card{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:15px 17px}
 #view-reading .rd-card u{text-decoration:none;display:block;font-size:12.5px;color:var(--muted);letter-spacing:.08em}
 #view-reading .rd-card b{font-family:Georgia,serif;font-size:24px;color:var(--teal);display:block;margin-top:4px}
@@ -261,6 +261,24 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
 #view-reading .rd-ans{font-family:Georgia,serif}
 html.night #view-reading .rd-tag.ok{background:#22351f;color:#9cc79a}
 html.night #view-reading .rd-tag.no{background:#3d2220;color:#e59a90}
+/* ===== 阅读计时 ===== */
+#view-reading .rd-timer{display:flex;align-items:center;gap:9px;margin-left:4px;padding:5px 9px 5px 6px;border:1px solid #d3dacf;border-radius:8px;background:var(--paper)}
+#view-reading .rd-timer .rd-clock{font-family:Georgia,serif;font-size:19px;letter-spacing:.05em;min-width:64px;text-align:center;color:var(--teal);font-variant-numeric:tabular-nums}
+#view-reading .rd-timer.on{border-color:#c08b52;box-shadow:0 0 0 3px #c08b5214}
+#view-reading .rd-timer.on .rd-clock{color:var(--swap)}
+#view-reading .rd-timer .rd-sug{font-size:11.5px;color:var(--muted);white-space:nowrap}
+#view-reading .rd-tbtn{border-radius:6px;padding:8px 12px;font-size:13.5px;min-height:34px;background:var(--teal);color:#fff;border:1px solid var(--teal)}
+#view-reading .rd-tbtn[disabled]{opacity:.45;cursor:not-allowed}
+#view-reading .rd-tbtn.ghost{background:transparent;color:#6e7b6e;border:1px solid #d3dacf;padding:8px 9px;font-size:15px;line-height:1}
+#view-reading .rd-card .rd-hint{display:block;font-size:11.5px;color:var(--muted);margin-top:5px;letter-spacing:0}
+#view-reading .rd-card .rd-hint.warn{color:var(--swap)}
+html.night #view-reading .rd-timer{background:#191b16;border-color:#3a4238}
+html.night #view-reading .rd-timer .rd-clock{color:#e6ece4}
+html.night #view-reading .rd-timer.on{border-color:#e6ab63;box-shadow:0 0 0 3px #e6ab6318}
+html.night #view-reading .rd-tbtn{background:#2b4a45;border-color:#3f5040;color:#e9e6d8}
+html.night #view-reading .rd-tbtn.ghost{background:transparent;color:#a3b0a4;border-color:#39463c}
+@media(min-width:1500px){#view-reading .rd-timer{margin-left:auto}}
+@media(max-width:550px){#view-reading .rd-timer{margin-left:0;width:100%;justify-content:space-between}}
 @media(max-width:550px){#view-reading .rd-score{grid-template-columns:repeat(2,1fr)}#view-reading .rd-qrow{grid-template-columns:38px minmax(0,1fr) 84px}#view-reading .rd-main{padding:21px 18px}}
 </style></head>
 <body>
@@ -441,6 +459,7 @@ html.night #view-reading .rd-tag.no{background:#3d2220;color:#e59a90}
 <div class="segmented" id="rd-type"><button data-t="cloze" class="active" type="button">选词填空</button><button data-t="match" type="button">段落匹配</button></div>
 <button class="primary" id="rd-grade" type="button">批改</button>
 <button class="secondary" id="rd-reset" type="button">重做</button>
+<div class="rd-timer" id="rd-timer"><button class="rd-tbtn" id="rd-timer-btn" type="button">计时</button><span class="rd-clock" id="rd-timer-time">00:00</span><span class="rd-sug" id="rd-timer-sug">建议 8 分钟</span><button class="rd-tbtn ghost" id="rd-timer-clear" type="button" title="归零" aria-label="计时归零">↺</button></div>
 </div>
 <div id="rd-score" class="rd-score" hidden></div>
 <div class="paper rd-main" id="rd-main"></div>
@@ -686,6 +705,22 @@ if(!window.READ_BANK||!READ_BANK.length)return;
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 var R={ready:false,set:0,type:'cloze',ans:{},graded:false};
+var TM={run:false,base:0,t0:0,tick:null},LST=0;
+function fmt(ms){var t=Math.max(0,Math.round(ms/1000)),m=Math.floor(t/60),r=t%60;return (m<10?'0':'')+m+':'+(r<10?'0':'')+r}
+function tmMs(){return TM.base+(TM.run?Date.now()-TM.t0:0)}
+function tmSug(){return R.type==='cloze'?8*60000:15*60000}
+function tmKey(){var b=cur();return 'rd_tm_'+b.id+'_'+R.type}
+function tmLast(){try{return +(localStorage.getItem(tmKey())||0)}catch(e){return 0}}
+function tmPaint(){
+ var c=document.getElementById('rd-timer-time'); if(c)c.textContent=fmt(tmMs());
+ var w=document.getElementById('rd-timer'); if(w){w.classList.toggle('on',TM.run);w.classList.toggle('done',!TM.run&&TM.base>0)}
+ var btn=document.getElementById('rd-timer-btn'); if(btn){btn.textContent=TM.run?'暂停':'计时';btn.disabled=!!R.graded}
+ var sg=document.getElementById('rd-timer-sug');
+ if(sg){var last=tmLast(); sg.textContent=(!TM.run&&TM.base===0&&last)?('上次 '+fmt(last)):('建议 '+Math.round(tmSug()/60000)+' 分钟')}
+}
+function tmStart(){ if(R.graded||TM.run)return; TM.run=true; TM.t0=Date.now(); TM.tick=setInterval(tmPaint,250); tmPaint() }
+function tmPause(){ if(!TM.run)return; TM.base+=Date.now()-TM.t0; TM.run=false; if(TM.tick){clearInterval(TM.tick);TM.tick=null} tmPaint() }
+function tmReset(){ tmPause(); TM.base=0; tmPaint() }
 function cur(){return READ_BANK[R.set]}
 function opts(letters,val){var h='<option value="">—</option>';letters.forEach(function(L){h+='<option'+(val===L?' selected':'')+'>'+L+'</option>'});return h}
 function detail(it,ok,v,type){
@@ -730,9 +765,10 @@ function render(){
  var b=cur(),host=$('#rd-main');
  if(R.type==='cloze')renderCloze(b,host);else renderMatch(b,host);
  if(R.graded)showScore();else $('#rd-score').hidden=true;
+ if(typeof tmPaint==='function')tmPaint();
 }
 function collect(){$$('#rd-main select.rd-sel').forEach(function(s){R.ans[s.dataset.n]=s.value})}
-function grade(){collect();R.graded=true;render();var t=$('#rd-score');if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}
+function grade(){collect();var ms=tmMs();tmPause();TM.base=ms;LST=ms;try{localStorage.setItem('rd_tm_'+cur().id+'_'+R.type,String(ms))}catch(e){}R.graded=true;render();tmPaint();var t=$('#rd-score');if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}
 function showScore(){
  var b=cur(),items=R.type==='cloze'?b.cloze.items:b.match.items;
  var right=items.filter(function(it){return (R.ans[it.n]||'')===it.key}).length;
@@ -742,16 +778,22 @@ function showScore(){
  $('#rd-score').innerHTML='<div class="rd-card"><u>答对</u><b>'+right+' / '+items.length+'</b></div>'+
  '<div class="rd-card"><u>折算分（每题 '+per+'）</u><b>'+score+'</b></div>'+
  '<div class="rd-card"><u>本部分满分</u><b>'+full+'</b></div>'+
- '<div class="rd-card"><u>正确率</u><b>'+pct+'%</b></div>';
+ '<div class="rd-card"><u>正确率</u><b>'+pct+'%</b></div>'+
+ '<div class="rd-card"><u>本次用时</u><b>'+fmt(LST)+'</b><span class="rd-hint'+((LST>tmSug())?' warn':'')+'">'+
+ (LST>tmSug()?('建议 '+Math.round(tmSug()/60000)+' 分钟，超时 '+fmt(LST-tmSug())):('建议 '+Math.round(tmSug()/60000)+' 分钟，节奏达标'))+'</span></div>';
 }
 window.rInit=function(){
  if(R.ready)return;R.ready=true;
  var sel=$('#rd-set');
  sel.innerHTML=READ_BANK.map(function(b,i){return '<option value="'+i+'">'+esc(b.ym)+' · '+esc(b.set)+' · '+esc(b.theme)+'</option>'}).join('');
- sel.onchange=function(){R.set=+sel.value;R.ans={};R.graded=false;render()};
- $$('#rd-type button').forEach(function(b){b.onclick=function(){R.type=b.dataset.t;R.ans={};R.graded=false;$$('#rd-type button').forEach(function(x){x.classList.toggle('active',x===b)});render()}});
+ sel.onchange=function(){R.set=+sel.value;R.ans={};R.graded=false;LST=0;tmReset();render()};
+ $$('#rd-type button').forEach(function(b){b.onclick=function(){R.type=b.dataset.t;R.ans={};R.graded=false;LST=0;tmReset();$$('#rd-type button').forEach(function(x){x.classList.toggle('active',x===b)});render()}});
  $('#rd-grade').onclick=grade;
- $('#rd-reset').onclick=function(){R.ans={};R.graded=false;render()};
+ $('#rd-reset').onclick=function(){R.ans={};R.graded=false;LST=0;tmReset();render()};
+ $('#rd-timer-btn').onclick=function(){TM.run?tmPause():tmStart()};
+ $('#rd-timer-clear').onclick=function(){LST=0;tmReset()};
+ $('#rd-main').addEventListener('change',function(e){if(!e.target.classList||!e.target.classList.contains('rd-sel'))return;if(R.graded)return;if(!TM.run&&TM.base===0)tmStart()});
+ tmPaint();
  render();
 };
 if((location.hash||'').slice(1)==='reading')window.rInit();
