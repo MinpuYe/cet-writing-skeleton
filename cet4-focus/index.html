@@ -279,6 +279,39 @@ html.night #view-reading .rd-tbtn{background:#2b4a45;border-color:#3f5040;color:
 html.night #view-reading .rd-tbtn.ghost{background:transparent;color:#a3b0a4;border-color:#39463c}
 @media(min-width:1500px){#view-reading .rd-timer{margin-left:auto}}
 @media(max-width:550px){#view-reading .rd-timer{margin-left:0;width:100%;justify-content:space-between}}
+/* ===== 阅读：批改后全文对照 ===== */
+#view-reading .rd-done{margin:18px 0 26px;padding:18px 20px 16px;border:1px solid #cdd8c6;border-radius:10px;background:#f6f8f1}
+#view-reading .rd-done-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+#view-reading .rd-eyebrow{font-size:11.5px;letter-spacing:.12em;color:var(--swap);text-transform:uppercase}
+#view-reading .rd-done-tip{font-size:12px;color:var(--muted);flex:1 1 200px}
+#view-reading .rd-mini{border:1px solid #c3cfba;background:transparent;color:#5c6b57;border-radius:6px;padding:6px 11px;font-size:12.5px;min-height:32px}
+#view-reading .rd-mini:hover{background:#eef2e7}
+#view-reading .rd-done-pass p{line-height:2.1;margin:0 0 12px;font-size:calc(var(--en) - 4px);font-family:Georgia,"Times New Roman",serif;color:#243a38}
+#view-reading .rd-fw{font-weight:600;padding:1px 3px;border-radius:4px;text-decoration:none;border-bottom:2px solid}
+#view-reading .rd-fw.ok{color:#1d6b3a;border-color:#7fb98c;background:#e7f2e4}
+#view-reading .rd-fw.no{color:#a8382c;border-color:#dda49b;background:#f8e7e2}
+#view-reading .rd-done.hide-cn .rd-fw{background:transparent;color:#243a38;border-color:#c8d2c0}
+#view-reading .rd-wg{font-style:normal;font-weight:400;font-size:12px;color:#6d7a6a;margin-left:3px}
+#view-reading .rd-done.hide-cn .rd-wg{display:none}
+#view-reading .rd-wrong{display:inline;font-style:normal;font-size:11.5px;font-weight:400;color:#a8382c;margin-left:4px;opacity:.85}
+#view-reading .rd-done.hide-cn .rd-wrong{display:none}
+#view-reading .rd-done-words{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px;padding-top:12px;border-top:1px dashed #ccd7c4}
+#view-reading .rd-wchip{display:inline-flex;align-items:baseline;gap:5px;font-size:12.5px;color:#3f5148;background:#fff;border:1px solid #d5ddcd;border-radius:5px;padding:4px 9px}
+#view-reading .rd-wchip b{font-family:Georgia,serif;font-size:12px;color:var(--teal)}
+#view-reading .rd-wchip i{font-style:normal;color:#8d9a88;font-size:11px}
+#view-reading .rd-wchip.ok{border-color:#a9c9a6;background:#f2f8ef}
+#view-reading .rd-wchip.no{border-color:#dfb4aa;background:#fdf1ee}
+html.night #view-reading .rd-done{background:#1a201c;border-color:#2f3a31}
+html.night #view-reading .rd-done-pass p{color:#d6dbd0}
+html.night #view-reading .rd-fw.ok{color:#9ed0a8;border-color:#3f6b47;background:#1e2c20}
+html.night #view-reading .rd-fw.no{color:#e8a79c;border-color:#6d3c36;background:#2c1d1b}
+html.night #view-reading .rd-done.hide-cn .rd-fw{background:transparent;color:#d6dbd0;border-color:#3c4a3e}
+html.night #view-reading .rd-wg{color:#97a394}
+html.night #view-reading .rd-wchip{background:#1d241f;border-color:#364036;color:#cdd3c8}
+html.night #view-reading .rd-wchip.ok{background:#1e2c20;border-color:#3f6b47}
+html.night #view-reading .rd-wchip.no{background:#2c1d1b;border-color:#6d3c36}
+html.night #view-reading .rd-mini{color:#b9c6b6;border-color:#3a463b}
+@media(max-width:550px){#view-reading .rd-done{padding:14px 13px 12px}#view-reading .rd-done-pass p{font-size:16px;line-height:1.95}}
 @media(max-width:550px){#view-reading .rd-score{grid-template-columns:repeat(2,1fr)}#view-reading .rd-qrow{grid-template-columns:38px minmax(0,1fr) 84px}#view-reading .rd-main{padding:21px 18px}}
 </style></head>
 <body>
@@ -704,7 +737,7 @@ settings();progress();renderTopic();renderLibraryList();renderPractice();updateC
 if(!window.READ_BANK||!READ_BANK.length)return;
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-var R={ready:false,set:0,type:'cloze',ans:{},graded:false};
+var R={ready:false,set:0,type:'cloze',ans:{},graded:false,hideCn:false};
 var TM={run:false,base:0,t0:0,tick:null},LST=0;
 function fmt(ms){var t=Math.max(0,Math.round(ms/1000)),m=Math.floor(t/60),r=t%60;return (m<10?'0':'')+m+':'+(r<10?'0':'')+r}
 function tmMs(){return TM.base+(TM.run?Date.now()-TM.t0:0)}
@@ -731,6 +764,31 @@ function detail(it,ok,v,type){
  '<div class="rd-line"><span class="rd-lab">做法</span>'+esc(it.method)+'</div>'+
  '<div class="rd-words">'+it.words.map(function(w){return '<span><b>'+esc(w[0])+'</b>'+esc(w[1])+'</span>'}).join('')+'</div></div>';
 }
+function filledCloze(c){
+ var map={};c.items.forEach(function(it){map[it.n]=it});
+ var paras=c.paras.map(function(parts){
+  var inner=parts.map(function(p){
+   if(typeof p!=='number'){return esc(p)}
+   var it=map[p];if(!it){return ' ___ '}
+   var your=R.ans[p]||'',ok=your===it.key;
+   return '<b class="rd-fw '+(ok?'ok':'no')+'">'+esc(it.word)+'</b>'+
+     (it.cn?'<i class="rd-wg">'+esc(it.cn)+'</i>':'')+
+     (ok?'':' <em class="rd-wrong">（你选 '+esc(your||'空')+'）</em> ')
+  }).join('');
+  return '<p>'+inner+'</p>'
+ }).join('');
+ var words=c.items.map(function(it){
+  var ok=(R.ans[it.n]||'')===it.key;
+  return '<span class="rd-wchip '+(ok?'ok':'no')+'"><b>'+it.n+'</b>'+esc(it.word)+
+   '<i>'+esc(it.pos||'')+'</i>'+esc(it.cn||'')+'</span>'
+ }).join('');
+ return '<div class="rd-done'+(R.hideCn?' hide-cn':'')+'" id="rd-done">'+
+  '<div class="rd-done-top"><span class="rd-eyebrow">全文对照 · 答案已代入</span>'+
+  '<span class="rd-done-tip">绿色＝你选对了，红色＝这空选错（下方标出你的选项）</span>'+
+  '<button type="button" class="rd-mini" id="rd-cn-toggle">'+(R.hideCn?'显示中文释义':'隐藏中文释义')+'</button></div>'+
+  '<div class="rd-done-pass">'+paras+'</div>'+
+  '<div class="rd-done-words">'+words+'</div></div>'
+}
 function renderCloze(b,host){
  var c=b.cloze,letters=c.bank.map(function(x){return x[0]});
  var bank=c.bank.map(function(x){return '<span><b>'+x[0]+'</b>'+esc(x[1])+' <i>'+esc(x[2])+'</i> '+esc(x[3])+'</span>'}).join('');
@@ -745,9 +803,10 @@ function renderCloze(b,host){
   var v=R.ans[it.n]||'';if(!R.graded)return '';
   return detail(it,v===it.key,v,'cloze')
  }).join('');
+ var done=R.graded?filledCloze(c):'';
  host.innerHTML='<div class="rd-head"><span class="eyebrow">Section A · Banked Cloze</span><h2>'+esc(c.title)+'</h2><div class="rd-source">来源：'+esc(c.source)+'</div></div>'+
  '<p class="rd-dir">从词库中选一个词填入空格，每个词只能用一次。先通读全文，再按词性和搭配填空。</p>'+
- '<div class="rd-bank">'+bank+'</div><div class="rd-pass">'+paras+'</div><div class="rd-list">'+det+'</div>';
+ '<div class="rd-bank">'+bank+'</div><div class="rd-pass">'+paras+'</div>'+done+'<div class="rd-list">'+det+'</div>';
 }
 function renderMatch(b,host){
  var m=b.match,letters=m.paras.map(function(x){return x[0]});
@@ -767,8 +826,19 @@ function render(){
  if(R.graded)showScore();else $('#rd-score').hidden=true;
  if(typeof tmPaint==='function')tmPaint();
 }
+function stKey(){var b=cur();return 'rd_st_'+b.id+'_'+R.type}
+function saveState(){
+ try{localStorage.setItem(stKey(),JSON.stringify({a:R.ans,g:R.graded?1:0,t:Math.round(TM.base)}))}catch(e){}
+}
+function loadState(){
+ var o=null;try{o=JSON.parse(localStorage.getItem(stKey())||'null')}catch(e){}
+ R.ans={};R.graded=false;R.hideCn=false;LST=0;TM.base=0;TM.run=false;
+ if(TM.tick){clearInterval(TM.tick);TM.tick=null}
+ if(o&&o.a){R.ans=o.a;R.graded=!!o.g;TM.base=o.t||0;LST=TM.base}
+}
+function clearState(){try{localStorage.removeItem(stKey())}catch(e){}}
 function collect(){$$('#rd-main select.rd-sel').forEach(function(s){R.ans[s.dataset.n]=s.value})}
-function grade(){collect();var ms=tmMs();tmPause();TM.base=ms;LST=ms;try{localStorage.setItem('rd_tm_'+cur().id+'_'+R.type,String(ms))}catch(e){}R.graded=true;render();tmPaint();var t=$('#rd-score');if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}
+function grade(){collect();var ms=tmMs();tmPause();TM.base=ms;LST=ms;try{localStorage.setItem('rd_tm_'+cur().id+'_'+R.type,String(ms))}catch(e){}R.graded=true;saveState();render();tmPaint();var t=$('#rd-score');if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}
 function showScore(){
  var b=cur(),items=R.type==='cloze'?b.cloze.items:b.match.items;
  var right=items.filter(function(it){return (R.ans[it.n]||'')===it.key}).length;
@@ -786,14 +856,16 @@ window.rInit=function(){
  if(R.ready)return;R.ready=true;
  var sel=$('#rd-set');
  sel.innerHTML=READ_BANK.map(function(b,i){return '<option value="'+i+'">'+esc(b.ym)+' · '+esc(b.set)+' · '+esc(b.theme)+'</option>'}).join('');
- sel.onchange=function(){R.set=+sel.value;R.ans={};R.graded=false;LST=0;tmReset();render()};
- $$('#rd-type button').forEach(function(b){b.onclick=function(){R.type=b.dataset.t;R.ans={};R.graded=false;LST=0;tmReset();$$('#rd-type button').forEach(function(x){x.classList.toggle('active',x===b)});render()}});
+ sel.onchange=function(){R.set=+sel.value;tmReset();loadState();render()};
+ $$('#rd-type button').forEach(function(b){b.onclick=function(){R.type=b.dataset.t;tmReset();loadState();$$('#rd-type button').forEach(function(x){x.classList.toggle('active',x===b)});render()}});
  $('#rd-grade').onclick=grade;
- $('#rd-reset').onclick=function(){R.ans={};R.graded=false;LST=0;tmReset();render()};
+ $('#rd-reset').onclick=function(){R.ans={};R.graded=false;LST=0;TM.base=0;tmReset();clearState();render()};
  $('#rd-timer-btn').onclick=function(){TM.run?tmPause():tmStart()};
  $('#rd-timer-clear').onclick=function(){LST=0;tmReset()};
- $('#rd-main').addEventListener('change',function(e){if(!e.target.classList||!e.target.classList.contains('rd-sel'))return;if(R.graded)return;if(!TM.run&&TM.base===0)tmStart()});
+ $('#rd-main').addEventListener('change',function(e){if(!e.target.classList||!e.target.classList.contains('rd-sel'))return;if(R.graded)return;if(!TM.run&&TM.base===0)tmStart();collect();saveState()});
+ $('#rd-main').addEventListener('click',function(e){var b=e.target.closest?e.target.closest('#rd-cn-toggle'):null;if(!b)return;R.hideCn=!R.hideCn;render()});
  tmPaint();
+ loadState();
  render();
 };
 if((location.hash||'').slice(1)==='reading')window.rInit();
