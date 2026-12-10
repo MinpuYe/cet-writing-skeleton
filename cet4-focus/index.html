@@ -497,7 +497,7 @@ html.night #view-reading .rd-cn-btn.on{background:#26332c;border-color:#4a5f45;c
 <div class="segmented" id="rd-type"><button data-t="cloze" class="active" type="button">选词填空</button><button data-t="match" type="button">段落匹配</button></div>
 <button class="primary" id="rd-grade" type="button">批改</button>
 <button class="secondary" id="rd-reset" type="button">重做</button>
-<button class="rd-cn-btn" id="rd-cn" type="button" aria-pressed="false" title="显示或隐藏中文释义">中文释义</button><div class="rd-timer" id="rd-timer"><button class="rd-tbtn" id="rd-timer-btn" type="button">计时</button><span class="rd-clock" id="rd-timer-time">00:00</span><span class="rd-sug" id="rd-timer-sug">建议 8 分钟</span><button class="rd-tbtn ghost" id="rd-timer-clear" type="button" title="归零" aria-label="计时归零">↺</button></div>
+<button class="rd-cn-btn" id="rd-cn" type="button" aria-pressed="false" title="展开或收起词性与中文释义">释义·词性</button><div class="rd-timer" id="rd-timer"><button class="rd-tbtn" id="rd-timer-btn" type="button">计时</button><span class="rd-clock" id="rd-timer-time">00:00</span><span class="rd-sug" id="rd-timer-sug">建议 8 分钟</span><button class="rd-tbtn ghost" id="rd-timer-clear" type="button" title="归零" aria-label="计时归零">↺</button></div>
 </div>
 <div id="rd-score" class="rd-score" hidden></div>
 <div class="paper rd-main" id="rd-main"></div>
@@ -787,7 +787,7 @@ function filledCloze(c){
  var words=c.items.map(function(it){
   var ok=(R.ans[it.n]||'')===it.key;
   return '<span class="rd-wchip '+(ok?'ok':'no')+'"><b>'+it.n+'</b>'+esc(it.word)+
-   '<i>'+esc(it.pos||'')+'</i>'+(R.showCn?esc(it.cn||''):'')+'</span>'
+   (R.showCn?'<i>'+esc(it.pos||'')+'</i>'+esc(it.cn||''):'')+'</span>'
  }).join('');
  return '<div class="rd-done'+(R.showCn?'':' hide-cn')+'" id="rd-done">'+
   '<div class="rd-done-top"><span class="rd-eyebrow">全文对照 · 答案已代入</span>'+
@@ -797,7 +797,7 @@ function filledCloze(c){
 }
 function renderCloze(b,host){
  var c=b.cloze,letters=c.bank.map(function(x){return x[0]});
- var bank=c.bank.map(function(x){return '<span><b>'+x[0]+'</b>'+esc(x[1])+' <i>'+esc(x[2])+'</i>'+(R.showCn?' '+esc(x[3]):'')+'</span>'}).join('');
+ var bank=c.bank.map(function(x){return '<span><b>'+x[0]+'</b>'+esc(x[1])+(R.showCn?' <i>'+esc(x[2])+'</i> '+esc(x[3]):'')+'</span>'}).join('');
  var paras=c.paras.map(function(parts){
   var inner=parts.map(function(p){
    if(typeof p==='number'){return ' <select class="rd-sel" data-n="'+p+'" aria-label="填空 '+p+'">'+opts(letters,R.ans[p]||'')+'</select> '}
