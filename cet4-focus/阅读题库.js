@@ -798,6 +798,786 @@ var READ_BANK =  [
    }
   },
   {
+   "id": "2016-06-3",
+   "ym": "2016年6月",
+   "set": "第3套",
+   "theme": "For many years I have studied global agricultural, populatio",
+   "cloze": {
+    "title": "2016年6月英语四级（第3套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "abandoned",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "advanced",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "biased",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "chances",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "commitment",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "dampens",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "dependent",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "distant",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "frequent",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "fulfillment",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "grant",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "merely",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "provide",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "understandably",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "unrealistically",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "Contrary to popular belief, older people generally do not want to live with their children. Moreover, most adult children",
+      26,
+      "every bit as much care and support to their aging parents as was the case in the \"good old days\", and most older people do not feel",
+      27,
+      "."
+     ],
+     [
+      "About 80％ of people 65 years and older have living children, and about 90％ of them have",
+      28,
+      "contact with their children. About 75％ of elderly parents who don't go to nursing homes live within 30 minutes of at least one of their children."
+     ],
+     [
+      "However,",
+      29,
+      "having contact with children does not guarantee happiness in old age. In fact, some research has found that people who are most involved with their families have the lowest spirits. This research may be",
+      30,
+      ", however, as ill health often makes older people more",
+      31,
+      "and thereby increases contact with family members. So it is more likely that poor health, not just family involvement,",
+      32,
+      "spirits."
+     ],
+     [
+      "Increasingly, researchers have begun to look at the quality of relationships, rather than at the frequency of contact, between the elderly and their children. If parents and children share interests and values and agree on childrearing practices and religious",
+      33,
+      ", they are likely to enjoy each other's company. Disagreements on such matters can",
+      34,
+      "cause problems. If parents are angered by their daughter's divorce, dislike her new husband, and disapprove of how she is raising their grandchildren,",
+      35,
+      "are that they are not going to enjoy her visits."
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "M",
+      "word": "provide",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语 most adult children 后缺谓语动词。provide care and support to their aging parents 是固定搭配——\"向年迈父母提供照料 与支持\"，与上下文 most adult children __(26)__ every bit as much care and support to their aging parents as was the case in the \"good old days\" 的语义（驳斥子女不孝 的偏见）严丝合缝。 33 34 35 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "provide sth. to sb. 与 care and support 天然搭配",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "A",
+      "word": "abandoned",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：feel + ___：系表结构里的表语。上句刚强调 most adult children __(26)__ every bit as much care and support to their aging parents as was the case in the \"good old days\"，紧接说 \"老人也并不感到 ___\"， 最自然且与 \"子女尽心照料\" 对位的，就是 abandoned（被遗弃、被冷落）；这正是文章开 头 Contrary to popular belief 要驳斥的偏见本身。。竞争词：B) advanced advanced 修饰人时多指年龄 feel advanced 不构成自然搭配；advanced 多搭配 age/technology，无法表达老人的主观 感受。 C) biased feel biased 语义指向不对 feel biased 意为 \"觉得自己有偏见\"，是说主体自身有偏见，与 \"老人感觉被冷落\" 这一被动语义 不符。 G) dependent 形容词义对但与上文反驳逻辑对不上 feel dependent 可成立（\"感觉依赖他人\"），但与上句 \"子女悉心照料\" 没有逻辑反差——子女 照料反而会让父母依赖；而本句句首 Moreover 是承接，最终需要的是 \"也不觉得（被冷落 / 没 人管）\" 的反偏见词，dependent 切不进这条主线。 H) distant feel distant 主体指向反向 feel distant 通常指 \"主体自己感到疏远（他人）\"，主动疏远的语气强；本段在驳斥 \"老人被亲 人冷落（被动）\"，abandoned 的被动遗弃义更贴。",
+      "evidence": "驳斥 \"被遗弃\" 的偏见——abandoned 直接对位 \"good old days\" 的对照",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "I",
+      "word": "frequent",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：have ___ contact with：定语位。frequent contact = 频繁联系，是英语里固定的高频搭配；与 about 80％ of people 65 years and older have living children, and about 90％ of them have __(28)__ contact with their children 中 \"九成老人与子女有联系\" 的统计语义吻合，也呼应 P1 的反向反驳 ——子女并未疏远父母。。竞争词：B) advanced 搭配不成立 advanced 多义但都不修饰 contact——advanced age（高龄）/advanced technology（先进 技术）才常见，advanced contact 在英语里不构成自然搭配。 C) biased 感情色彩反向、与上下文矛盾 biased contact = 有偏见的联系，带负面色彩，与该段在罗列正面统计、说明子女并不疏远父母 的语境相悖。 G) dependent 义不对：依赖的不是 contact dependent 通常修饰人或国家，意为 \"依赖他人的\"，dependent contact 不通顺；此处也并非 要说联系本身依赖什么。 H) distant 语义反向 distant contact 意为 \"疏远的联系\"，与 P1 全段在反驳 \"老人被冷落\" 的论点正好相反，明显反 向陷阱。",
+      "evidence": "frequent contact 是固定搭配，呼应 80% 多老人有子女在世",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "L",
+      "word": "merely",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：空修饰整个动名词短语 having contact。上文 P2 刚说大多数老人和子女联系频繁，本段以 However 转折，下半句 does not guarantee happiness in old age 进一步明确：\"仅仅有联系\" 并不能保证幸福。merely = 仅仅，正好搭起这层 \"频次≠幸福\" 的转折逻辑，也为后文 researchers have begun to look at the quality of relationships, rather than at the frequency of contact 埋下 伏笔。。竞争词：N) understandably 句子并非在解释 \"情有可原\" understandably 用于评论某事 \"可以理解地（发生了）\"，但此处主句要表达的不是 \"有联系是 可以理解的\"，而是 \"光有联系不够\"，逻辑对不上。 O) unrealistically 立场太强且不符语义 unrealistically having contact = \"不切实际地保持联系\"，语义说不通——老人与子女保持联系 并不是 \"不切实际\" 的行为；作者也并未否定联系本身。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "However 提示转折——\"仅仅\" 有联系并不够",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "C",
+      "word": "biased",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：may be + ___：系表结构里的表语。下文 as ill health often makes older people more __(31)__ and thereby increases contact with family members 解释了为何这项研究有问题——把因果搞颠倒了：实际上是 身体不好导致老人情绪低落，而非家庭联系本身。指出研究 biased（存在偏差），与 however 转折、下文因果澄清三者完全合拍。。竞争词：B) advanced advanced research 是正向评价，反向 advanced 意为 \"先进的\"，是正面词，与 however 引出的质疑语气矛盾。 G) dependent research dependent 搭配不通 dependent 必带 on 才有 \"依赖于\" 的义项，单独作表语去评价研究站不住脚；此处也并未说研 究依赖什么。 H) distant distant research 不构成评价 distant 与研究无搭配关系，无法表达 \"研究方法/结论存在问题\" 这层意思。",
+      "evidence": "biased = 有偏差的，正是对研究质疑的标准词",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "G",
+      "word": "dependent",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：more + ___：比较级里的形容词。ill health makes older people more dependent = 身体不好让老人更依赖他人，自然 thereby increases contact with family members（因此增加与家人的接触）——因果链 顺滑。与全段在为研究的 biased（30）作解释的论证路径完全一致。。竞争词：B) advanced more advanced 与 ill health 不构成因果 advanced 不论解作 \"先进\" 还是 \"高龄\"，都难以由 \"健康状况差\" 直接推出，也不能引出 \"增加 与家人接触\" 的结果。 H) distant 因果方向反了 more distant = 更疏远，会减少接触而非 increase contact，与 thereby 后的结果矛盾。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "依赖 → 必然增加与家人接触",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "F",
+      "word": "dampens",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语 poor health 后缺谓语，且为第三人称单数。dampen one's spirits = 使……情绪低落，是英语里描述 \"打击情绪\" 的固定动宾搭配。结合 上下文 ill health often makes older people more __(31)__ and thereby increases contact with family members. So it is more likely that poor health, not just family involvement, __(32)__ spirits，整段是在论证 \"真正让老人情绪低落的是身体不好，不是家 人陪伴\"，dampens 与这条因果链完美吻合。",
+      "evidence": "dampen spirits 是固定搭配——使情绪低落",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "E",
+      "word": "commitment",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：religious ___：形容词后跟名词。religious commitment 在英语里指 \"宗教皈依/虔诚度\"，是父母子女之间常被列为 \"价值观 差异\" 的典型对象，与并列项 childrearing practices（育儿做法）属于同一类 \"家庭价值\" 议题；上下文 If parents and children share interests and values and agree on childrearing practices and religious __(33)__, they are likely to enjoy each other's company 强调价值观一致，commitment 完美贴合。。竞争词：J) fulfillment 搭配少见、语义偏个人成就 religious fulfillment 偶有 \"宗教满足感\" 之说，但更多指个人内心的体验，并不是父母与子女之 间能 \"agree on\" 的对象；此处需要的是双方可达成共识的客体——\"信仰\"，而非个人感受。",
+      "evidence": "religious commitment = 宗教信仰/虔诚度，是固定表达",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "N",
+      "word": "understandably",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：Disagreements … ___ cause problems：副词修饰动词 cause。前句刚说 If parents and children share interests and values and agree on childrearing practices and religious __(33)__, they are likely to enjoy each other's company，本句 承接 \"在这些事情上有分歧自然就会闹矛盾\"——understandably 表 \"可以理解地\" 正是作 者的中立同情立场；下文又以三连负面假设 If parents are angered by their daughter's divorce, dislike her new husband, and disapprove of how she is raising their grandchildren 例证之，与 \"情有可原\" 的论调贴合。。竞争词：O) unrealistically 感情色彩负面、与作者立场冲突 unrealistically cause problems = 不切实际地引起问题，等于说作者认为 \"这种问题是无中生 有/不该出现的\"，但全段恰恰承认 quality of relationships 真的会因此恶化，态度不对。",
+      "evidence": "作者对 \"分歧引发问题\" 持理解/同情态度",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "D",
+      "word": "chances",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：句首 ___ are that … 句型固定。上文 If parents are angered by their daughter's divorce, dislike her new husband, and disapprove of how she is raising their grandchildren 罗列了一串负面前提，自然推 出 \"很可能他们不会享受她的来访\"，chances are that … 这一固定口语化句型正好承接。 W O R D B A N K · 词库分类表 15 个候选词 · 词性与词义 选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。 下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干 扰词。 A) abandoned 动词 形容词 v. 抛弃、遗弃（过去式/过去分词）；adj. 被遗 弃的 用于第 27 空 B) advanced 动词 形容词 v. 推进（过去式/过去分词）；adj. 先进的、高 龄的 干扰词 · 未选用 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） C) biased 动词 形容词 v. 使有偏见（过去式/过去分词）；adj. 有偏差 的、片面的 用于第 30 空 D) chances 名词 动词 n. 机会、可能性（复数）；v. 碰巧（第三人称 单数）。短语 chances are that … = 很可能… 用于第 35 空 E) commitment 名词 n. 承诺、信奉、忠诚；（宗教/价值上的）皈 依、虔诚 用于第 33 空 F) dampens 动词 v.（第三人称单数）使潮湿；使（情绪/热情） 低落、打击 用于第 32 空 G) dependent 形容词 adj. 依赖的、依靠他人的（be dependent on …） 用于第 31 空 H) distant 形容词 adj. 远的、疏远的、冷淡的 干扰词 · 未选用 I) frequent 形容词 动词 adj. 频繁的、经常的；v. 常去（某地） 用于第 28 空 J) fulfillment 名词 n. 满足感、成就感；（愿望/责任的）实现、 履行 干扰词 · 未选用 K) grant 动词 名词 v. 授予、给予、承认；n. 拨款、补助金 干扰词 · 未选用 L) merely 副词 adv. 仅仅、只不过 用于第 29 空 M) provide 动词 v. 提供、供给（provide sb. with sth. / provide sth. to sb.） 用于第 26 空 N) understandably 副词 adv. 可以理解地、情有可原地 用于第 34 空 O) unrealistically 副词 adv. 不切实际地 干扰词 · 未选用 全文主旨 老人与成年子女的关系：联系频次 vs 关系质量 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 全文围绕一个常见误解展开——美国老人与成年子女并未疏离，most adult children __(26)__ every bit as much care and support to their aging parents as was the case in the \"good old days\" 点出主旨；后半段进一步推进到 researchers have begun to look at the quality of relationships, rather than at the frequency of contact，即真正决定老年幸福感的不是见面多 少，而是关系是否融洽。 D I S T R A C T O R S · 干扰词复盘 这 5 个词始终没被任何空选用 词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该 填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。 B) advanced 最像 30 题 \"对 research 的评价\" advanced research（先进的研究）看着也通，但 This research may be __(30)__, however 的 however 决定了要找贬义词，advanced 方向反；考生若忽略 however 就极易误填。识破口诀：be + 空 + however → 找否定/质疑词。 H) distant 最像 27 题 \"老人感觉……\" distant 似乎也能形容 \"被疏远的老人\"，但 feel distant 主体指向是 \"自己主动疏远他人\"，而本段在 反驳 \"老人被遗弃\" 的偏见——被动语态由 abandoned 承担；识破口诀：分清 \"feel + 形容词\" 是描 述自身主动感受还是被外界对待的状态。 J) fulfillment 最像 33 题 \"religious + 名词\" religious fulfillment（宗教满足感）也是个看得过去的搭配，但句中 agree on 需要 \"双方能共享的 对象\"，commitment（信仰）才是共识对象，fulfillment 是个人内心体验，难以 \"agree on\"；识破 口诀：从骨架动词 agree on 反推宾语必须是可被双方达成共识的客体。 K) grant 最像 26 题 \"提供照料\" 的动词位 grant 也有 \"给予\" 义，grant care and support 看起来也能成立，但 grant 更偏 \"正式地授予（权利/ 许可）\"，与日常照料语境不合；且 26 题需要的是与 \"to sb.\" 的 provide 搭配最契合的词；识破口 诀：日常照料/支持选 provide，正式授权选 grant。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） O) unrealistically 最像 34 题 \"分歧 ___ 引发问题\" unrealistically 也是副词，套进 \"can ___ cause problems\" 句型形式没问题，但作者立场是 \"分歧引 发问题情有可原\"，而非 \"问题不切实际\"；识破口诀：评论副词必须与作者立场同色。 S E N T E N C E I N S I G H T S · 句子精讲 4 句真题句逐层精讲 下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲 解与真题高频词。点击句子进入完整解析。 Contrary to popular belief, older people generally do not want to live with their children. 第1段，第1句 Moreover, most adult children provide every bit as much care and support to their aging parents as was the case in the \"good old days\", and most older people do not feel abandoned. 第1段，第2句 This research may be biased, however, as ill health often makes older people more dependent and thereby increases contact with family members. 第3段，第3句 If parents are angered by their daughter's divorce, dislike her new husband, and disapprove of how she is raising their grandchildren, chances are that they are not going to enjoy her visits. 第4段，第4句 H I G H - F R E Q U E N C Y · 真题高频词 本篇出现的 27 个英语四级真题高频词 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 下列单词既在本篇英文短文中出现，又是 英语四级 历年真题的高频词（在该考试真题中 出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看 该词的释义、音标、词形与真题例句。 contact B1 n. 联系 本篇4 次 · 真题 43 句 likely A2 adj. 很可能的 本篇2 次 · 真题 224 句 elderly B2 adj. 年老的 本篇2 次 · 真题 19 句 researcher B2 n. 研究人员 本篇1 次 · 真题 239 句 support A2 v. 支持 本篇1 次 · 真题 118 句 relationship B1 n. 关系 本篇1 次 · 真题 109 句 quality A2 n. 质量 本篇1 次 · 真题 100 句 case A2 n. 情况 本篇1 次 · 真题 89 句 least A2 det. 最少的 本篇1 次 · 真题 84 句 generally B1 adv. 通常，一般地 本篇1 次 · 真题 53 句 increasingly B2 adv. 越来越;日益;不断增加地 本篇1 次 · 真题 53 句 belief B1 n. 相信 本篇1 次 · 真题 41 句 aging B2 n. 变老;老化 本篇1 次 · 真题 37 句 nursing B1 n. 护理工作 本篇1 次 · 真题 27 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） happiness A2 n. 幸福 本篇1 次 · 真题 23 句 commitment B2 n. 承诺 本篇1 次 · 真题 18 句 abandon B2 v. 离弃 本篇1 次 · 真题 16 句 frequent B1 adj. 频繁的 本篇1 次 · 真题 16 句 involved B1 adj. 参与的 本篇1 次 · 真题 16 句 divorce B2 n. 离婚 本篇1 次 · 真题 15 句 guarantee B2 n. 保证 本篇1 次 · 真题 14 句 dependent B2 adj. 依靠的 本篇1 次 · 真题 11 句 contrary B2 adj. 相反的 本篇1 次 · 真题 10 句 dislike A2 v. 不喜欢 本篇1 次 · 真题 9 句 frequency B2 n. 频率 本篇1 次 · 真题 9 句 anger B1 n. 愤怒 本篇1 次 · 真题 8 句 merely B2 adv. 仅仅，只不过 本篇1 次 · 真题 8 句 V O C A B U L A R Y · 词汇难度分布 全文 107 词按 CEFR 难度累积覆盖 带空短文去重后共 107 个单词，按欧框 CEFR 等级统计。每根柱表示「该等级及以下」 的累积占比（CDF），最右一柱为 100%。B2 以上（C1/C2）为高阶词，本篇共 1 个 · 约 1%。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 48% A1 及以下 66% A2 及以下 84% B1 及以下 99% B2 及以下 100% C1 及以下 100% C2 及以下 每柱为「按 CEFR 等级及以下」的累积覆盖率（CDF）· 数据为全文去重词 107 个 · 末柱为 100% 去重总词数 107 B2 以上难词 1% B1 及以下覆盖 84% 英语四级 2016年6月·第3套 · 全卷构成 Part I 写作 题目解析 → Part II 听力 与2016年6月第1套共用 · 题目解析 → Part III Section A 完形填空（选词填空） 本题 Part III Section B 长篇阅读（信息匹配） 题目解析 → Part III Section C (1) 阅读理解（四选一） 题目解析 → Part III Section C (2) 阅读理解（四选一） 题目解析 → Part IV 汉译英（段落翻译） 题目解析 → 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "Chances are that … = 很可能……",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2016年6月英语四级（第3套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "For many years I have studied global agricultural, population, environmental and economic trends and their interactions. The combined effects of those trends and the political tensions they generate point to the breakdown of governments and societies. Yet I, too, have resisted the idea that food shortages could bring down not only individual governments but also our global civilization."
+     ],
+     [
+      "B",
+      "I can no longer ignore that risk. Our continuing failure to deal with the environmental declines that are undermining the world food economy forces me to conclude that such a collapse is possible."
+     ],
+     [
+      "C",
+      "As demand for food rises faster than supplies are growing, the resulting food-price inflation puts severe stress on the governments of many countries. Unable to buy grain or grow their own, hungry people take to the streets. Indeed, even before the steep climb in grain prices in 2008, the number of failing states was expanding. If the food situation continues to worsen, entire nations will break down at an ever increasing rate. In the 20th century the main threat to international security was superpower conflict; today it is failing states."
+     ],
+     [
+      "D",
+      "States fail when national governments can no longer provide personal security, food security and basic social services such as education and health care. When governments lose their control of power, law and order begins to disintegrate. After a point, countries can become so dangerous that food relief workers are no longer safe and their programs are halted. Failing states are of international concern because they are a source of terrorists, drugs, weapons and refugees(难民) threatening political stability everywhere."
+     ],
+     [
+      "E",
+      "The surge in world grain prices in 2007 and 2008—and the threat they pose to food security—has a different, more troubling quality than the increases of the past. During the second half of the 20th century, grain prices rose dramatically several times. In 1972, for instance, the Soviets, recognizing their poor harvest early, quietly cornered the world wheat market. As a result, wheat prices elsewhere more than doubled, pulling rice and corn prices up with them. But this and other price shocks were event-driven—drought in the Soviet Union, crop-shrinking heat in the U.S. Corn Belt. And the rises were short-lived: prices typically returned to normal with the next harvest."
+     ],
+     [
+      "F",
+      "In contrast, the recent surge in world grain prices is trend-driven, making it unlikely to reverse without a reversal in the trends themselves. On the demand side, those trends include the ongoing addition of more than 70 million people a year, a growing number of people wanting to move up the food chain to consume highly grain-intensive meat products, and the massive diversion(转向) of U.S. grain to the production of bio-fuel."
+     ],
+     [
+      "G",
+      "As incomes rise among low-income consumers, the potential for further grain consumption is huge. But that potential pales beside the never-ending demand for crop-based fuels. A fourth of this year's U.S. grain harvest will go to fuel cars."
+     ],
+     [
+      "H",
+      "What about supply? The three environmental trends-the shortage of fresh water, the loss of topsoil and the rising temperatures-are making it increasingly hard to expand the world's grain supply fast enough to keep up with demand. Of all those trends, however, the spread of water shortages poses the most immediate threat. The biggest challenge here is in irrigation, which consumes 70％ of the world's fresh water. Millions of irrigation wells in many countries are now pumping water out of underground sources faster than rainfall can refill them. The result is falling water tables(地下水位) in countries with half the world's people, including the three big grain producers—China, India and the U.S."
+     ],
+     [
+      "I",
+      "As water tables have fallen and irrigation wells have gone dry, China's wheat crop, the world's largest, has declined by 8％ since it peaked at 123 million tons in 1997. But water shortages are even more worrying in India. Millions of irrigation wells have significantly lowered water tables in almost every state."
+     ],
+     [
+      "J",
+      "As the world's food security falls to pieces, individual countries acting in their own self-interest are actually worsening the troubles of many. The trend began in 2007, when leading wheat-exporting countries such as Russia and Argentina limited or banned their exports, in hopes of increasing local food supplies and thereby bringing down domestic food prices. Vietnam banned its exports for several months for the same reason. Such moves may eliminate the fears of those living in the exporting countries, but they are creating panic in importing countries that must rely on what is then left for export."
+     ],
+     [
+      "K",
+      "In response to those restrictions, grain-importing countries are trying to nail down long-term trade agreements that would lock up future grain supplies. Food-import anxiety is even leading to new efforts by food-importing countries to buy or lease farmland in other countries. In spite of such temporary measures, soaring food prices and spreading hunger in many other countries are beginning to break down the social order."
+     ],
+     [
+      "L",
+      "Since the current world food shortage is trend-driven, the environmental trends that cause it must be reversed. We must cut carbon emissions by 80% from their 2006 levels by 2020, stabilize the world's population at eight billion by 2040, completely remove poverty, and restore forests and soils. There is nothing new about the four objectives. Indeed, we have made substantial progress in some parts of the world on at least one of these—the distribution of family-planning services and the associated shift to smaller families."
+     ],
+     [
+      "M",
+      "For many in the development community, the four objectives were seen as positive, promoting development as long as they did not cost too much. Others saw them as politically correct and morally appropriate. Now a third and far more significant motivation presents itself: meeting these goals may be necessary to prevent the collapse of our civilization. Yet the cost we project for saving civilization would amount to less than $200 billion a year, 1/6 of current global military spending. In effect, our plan is the new security budget."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "F",
+      "stmt": "The more recent steep climb in grain prices partly results from the fact that more and more people want to consume meat products.",
+      "evidence": "On the demand side, those trends include the ongoing addition of more than 70 million people",
+      "method": "锚点：肉类消费推升粮价；同义改写：more and more people want to consume meat products ↔ a growing number of people wanting to move up the food chain to consume highly grain- intensive meat products 同义概括 The more recent steep climb in grain prices partly results from the fact ↔ the recent surge in world grain prices is trend-driven 因果方向同向改写 nothing new about the four objectives. Indeed, we have made substantial progress in some parts of the world on at least one of these—the distribution of family-planning services and the associated shift to smaller families. 由于当前的世界粮食短缺是由趋势驱动的,因此必须扭转导致它的环境趋势。我们必须在2020年前将碳 排放量从2006年的水平削减80%,在2040年前将世界人口稳定在80亿,彻底消除贫困,并恢复森林和土 壤。这四个目标并不新鲜。事实上,我们在世界某些地区至少在其中一个目标上取得了实质性进展—— 计划生育服务的普及以及相关的向小家庭的转变。 M) For many in the development community, the four objectives were seen as positive, promoting development as long as they did not cost too much. Others saw them as politically correct and morally appropriate. Now a third and far more significant motivation presents itself: meeting these goals may be necessary to prevent the collapse of our civilization. Yet the cost we project for saving civilization would amount to less than $200 billion a year, 1/6 of current global military spending. In effect, our plan is the new security budget. 对于发展界的许多人来说,只要这四个目标成本不太高,它们就被视为积极的、促进发展的。其他人则 认为它们在政治上正确、在道德上合适。现在出现了第三个也是更重要的动机:实现这些目标可能是防 止我们文明崩溃的必要条件。然而,我们预计拯救文明的成本每年不到2000亿美元,仅为当前全球军费 开支的六分之一。实际上,我们的计划就是新的安全预算。 36. The more recent steep climb in grain prices partly results from the fact that more and more people want to consume meat products. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "K",
+      "stmt": "Social order is breaking down in many countries because of food shortages.",
+      "evidence": "In spite of such temporary measures, soaring food prices and spreading hunger in many other",
+      "method": "锚点：粮食短缺击碎社会秩序；同义改写：Social order is breaking down ↔are beginning to break down the social order 主被动转换 because of food shortages ↔ soaring food prices and spreading hunger in many other countries 上位概括",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "C",
+      "stmt": "Rather than superpower conflict, countries unable to cope with food shortages now constitute the main threat to world security.",
+      "evidence": "In the 20th century the main threat to international security was superpower conflict; today it",
+      "method": "锚点：超级大国冲突对比失败国家；同义改写：Rather than superpower conflict ↔ In the 20th century the main threat to international security was superpower conflict 时间状语改写为否定让步 countries unable to cope with food shortages now constitute the main threat to world security ↔ today it is failing states 失败国家的范化解释",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "L",
+      "stmt": "Some parts of the world have seen successful implementation of family planning.",
+      "evidence": "Indeed, we have made substantial progress in some parts of the world on at least one of these",
+      "method": "锚点：计划生育已被成功推行；同义改写：Some parts of the world ↔in some parts of the world 原样复现 successful implementation of family planning ↔ we have made substantial progress in some parts of the world on at least one of these—the distribution of family-planning services 实质进展等于成功推行 作者已经开始认同食物短缺最终可能导致世界文明的崩溃。",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "B",
+      "stmt": "The author has come to agree that food shortages could ultimately lead to the collapse of world civilization.",
+      "evidence": "Our continuing failure to deal with the environmental declines that are undermining the world",
+      "method": "锚点：作者本人态度的转变；同义改写：The author has come to agree ↔I can no longer ignore that risk 双重否定等于肯定 food shortages could ultimately lead to the collapse of world civilization ↔ such a collapse is possible 指代回填的等值",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "H",
+      "stmt": "Increasing water shortages prove to be the biggest obstacle to boosting the world's grain production.",
+      "evidence": "Of all those trends, however, the spread of water shortages poses the most immediate threat.",
+      "method": "锚点：水短缺是最大障碍；同义改写：Increasing water shortages prove to be the biggest obstacle ↔ the spread of water shortages poses the most immediate threat 最大障碍与最紧迫威胁同义 boosting the world's grain production ↔ to expand the world's grain supply fast enough to keep up with demand 提升产量等于扩大供应",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "M",
+      "stmt": "The cost for saving our civilization would be considerably less than the world's current military spending.",
+      "evidence": "Yet the cost we project for saving civilization would amount to less than $200 billion a year,",
+      "method": "锚点：拯救文明成本远低于军费；同义改写：The cost for saving our civilization ↔the cost we project for saving civilization 原样复现 considerably less than the world's current military spending ↔ 1/6 of current global military spending 具体比例支撑比较级",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "J",
+      "stmt": "To lower domestic food prices, some countries limited or stopped their grain exports.",
+      "evidence": "The trend began in 2007, when leading wheat-exporting countries such as Russia and",
+      "method": "锚点：限制或停止粮食出口压国内粮价；同义改写：limited or stopped their grain exports ↔limited or banned their exports 同义动词替换 To lower domestic food prices ↔bringing down domestic food prices 动词短语同义",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "L",
+      "stmt": "Environmental problems must be solved to ease the current global food shortage.",
+      "evidence": "Since the current world food shortage is trend-driven, the environmental trends that cause it",
+      "method": "锚点：解决环境问题以缓解粮食短缺；同义改写：Environmental problems must be solved ↔ the environmental trends that cause it must be reversed 解决与逆转同义 ease the current global food shortage ↔the current world food shortage is trend-driven 目的指向同一对象",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "G",
+      "stmt": "A quarter of this year's American grain harvest will be used to produce bio-fuel for cars.",
+      "evidence": "A fourth of this year's U.S. grain harvest will go to fuel cars.",
+      "method": "锚点：四分之一美国粮食用于生物燃料；同义改写：A quarter of this year's American grain harvest ↔A fourth of this year's U.S. grain harvest 分数与国名的同义替换 be used to produce bio-fuel for cars ↔will go to fuel cars 用途短语的等值改写 45. A quarter of this year's American grain harvest will be used to produce bio-fuel for cars. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-06-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "2016-12-1",
+   "ym": "2016年12月",
+   "set": "第1套",
+   "theme": "Any product that promises to protect your home deserves care",
+   "cloze": {
+    "title": "2016年12月英语四级（第1套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "abnormal",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "applied",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "briefly",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "categorizing",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "challenges",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "figure",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "percentage",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "proving",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "regardless",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "searched",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "similarities",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "slightly",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "suggests",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "tastes",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "traditional",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "Many men and women have long bought into the idea that there are \"male\" and \"female\" brains, believing that explains just about every difference between the sexes. A new study",
+      26,
+      "that belief, questioning whether brains really can be distinguished by gender."
+     ],
+     [
+      "In the study, Tel Aviv University researchers",
+      27,
+      "for sex differences throughout the entire human brain."
+     ],
+     [
+      "And what did they find? Not much. Rather than offer evidence for",
+      28,
+      "brains as \"male\" or \"female,\" research shows that brains fall into a wide range, with most people falling right in the middle."
+     ],
+     [
+      "Daphna Joel, who led the study, said her research found that while there are some gender-based",
+      29,
+      ", many different types of brain can't always be distinguished by gender."
+     ],
+     [
+      "While the \"average\" male and \"average\" female brains were",
+      30,
+      "different, you couldn't tell it by looking at individual brain scans. Only a small",
+      31,
+      "of people had \"all-male\" or \"all-female\" characteristics."
+     ],
+     [
+      "Larry Cahill, an American neuroscientist(神经科学家), said the study is an important addition to a growing body of research questioning",
+      32,
+      "beliefs about gender and brain function. But he cautioned against concluding from this study that all brains are the same,",
+      33,
+      "of gender."
+     ],
+     [
+      "\"There's a mountain of evidence",
+      34,
+      "the importance of sex influences at all levels of brain function,\" he told The Seattle Times."
+     ],
+     [
+      "If anything, he said, the study",
+      35,
+      "that gender plays a very important role in the brain—\"even when we are not clear exactly how.\""
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "E",
+      "word": "challenges",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：A new study ___ that belief 中谓语动词第三人称单数。A new study __(26)__ that belief, questioning whether brains really can be distinguished by gender. 中 questioning（质疑）做伴随状语，必与谓语同方向；而\"挑 战 + 质疑\"是同向递进——故选 challenges。。竞争词：M) suggests suggests 表\"暗示、表明\"，与\"挑战\"语气方向不同，留给 35 题 suggests 表\"暗示、表明\"，若代入则\"A new study suggests that belief\"=新研究支持这一观 念，与紧随其后的 questioning 自相矛盾；且第 35 空 the study __(35)__ that gender plays a very important role in the brain 需要\"表明\"义，更适合 suggests。",
+      "evidence": "challenges that belief = 挑战这一观念，与后置非谓语 questioning 同向",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "J",
+      "word": "searched",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：researchers ___ for sex differences 中需谓语动词过去式。researchers __(27)__ for sex differences throughout the entire human brain 中 search for 是高频固定搭配，意为\"在……中搜寻性别差异\"，与下段 And what did they find? Not much. 形成\"搜寻—未找到\"的衔接。。竞争词：B) applied apply for 表\"申请\"，语义不沾边 apply for 多用于\"申请职位/许可\"，与\"研究者搜寻脑部性别差异\"语义不符；apply 若表\"应 用\"通常用 apply ... to ...，也不对。",
+      "evidence": "search for = 寻找/搜寻，与\"研究人员搜寻性别差异\"完美吻合",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "D",
+      "word": "categorizing",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：介词 for 后需动名词作宾语。Rather than offer evidence for __(28)__ brains as \"male\" or \"female,\" 代入 categorizing 后表\"为把大脑归类为男/女提供证据\"，与紧接其后 research shows that brains fall into a wide range 形成\"归类 vs 谱系\"的对照，主旨契合。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "categorize brains as \"male\" or \"female\" = 把大脑归类为\"男性\"或\"女性\"",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "K",
+      "word": "similarities",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：some gender-based ___ 中需复数名词。while there are some gender-based __(29)__, many different types of brain can't always be distinguished by gender. while 让步 + 主句\"无法按性别区分\"，从句应给 出\"虽有……但难区分\"——填\"相似性\"正合：\"虽然存在一些基于性别的相似性\"。但要小 心：选词填空里 K 也有可能解作\"差异\"的反义……再核语境：紧接其后说\"many types of brain can't be distinguished by gender\"，强调\"难以区分\"——表明研究者意识到既有共 性也有差异，本句用 similarities 与主句的\"无法区分\"形成同向支持（既然多有相似，自然 难以区分）。。竞争词：N) tastes tastes 与\"基于性别的脑\"无关 tastes 指品味/口味，与脑结构无关；且 gender-based tastes 虽语法成立，与全文话题完全 脱节。",
+      "evidence": "while 让步逻辑 + \"性别差异\"主题双重锁定",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "L",
+      "word": "slightly",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：were ___ different 中副词修饰形容词。While the \"average\" male and \"average\" female brains were __(30)__ different, you couldn't tell it by looking at individual brain scans. 中 while 引导让步：平均脑虽\"略 有差异\"，但单看个体看不出来；只有 slightly 才能让让步成立——若是\"明显不同\"则前后 矛盾。。竞争词：C) briefly briefly 表\"短暂/简短\"，与时间无关的 different 不搭 briefly different 在英语中无此搭配，briefly 多修饰动作的持续时间或叙述的简短，与脑结 构\"差异程度\"无关，纯干扰。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "slightly different = 略有不同，呼应让步逻辑",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "G",
+      "word": "percentage",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：a small ___ of people 结构里需名词作中心词。Only a small __(31)__ of people had \"all-male\" or \"all-female\" characteristics. 中要表 达\"只有一小部分人具备全男性/全女性特征\"，percentage 与 a small ... of people 是高频 地道搭配。。竞争词：F) figure figure 表\"数字\"但不与 a small ... of people 搭配 figure 虽是名词，但 \"a small figure of people\" 不是英语习惯说法，且 figure 常指具体数字/ 人物身材，逻辑不顺。 K) similarities similarities 留给第 29 空 把 similarities 放进 a small ... of people 里意为\"一小部分相似之处\"，搭配勉强且与下文 had \"all-male\" or \"all-female\" characteristics 衔接不上；该词更适合第 29 空 gender- based ___。 N) tastes tastes 语义不沾边 tastes 指品味/口味，与脑结构话题完全无关，纯干扰。",
+      "evidence": "a small percentage of people = 一小部分人，地道搭配",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "O",
+      "word": "traditional",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：questioning ___ beliefs 中空在名词前作定语。Many men and women have long bought into the idea that there are \"male\" and \"female\" brains 已说明这是\"长久以来的旧观念\"；第 6 段说新研究\"质疑\"的正是这种 traditional beliefs，前后照应。。竞争词：A) abnormal abnormal beliefs 语义反方向 abnormal 表\"反常的\"，文中被质疑的是\"主流、传统\"的观念，不是\"反常\"观念；与首段\"long bought into\"明显矛盾。",
+      "evidence": "traditional beliefs = 传统观念，与首段\"long bought into\"呼应",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "I",
+      "word": "regardless",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：空后紧跟 of gender，构成 \"___ of\" 固定搭配。原文要表达\"不能因此就断言所有大脑都一样、不论性别\"，all brains are the same, __(33)__ of gender 填入 regardless 后即 regardless of gender，意义和搭配双双成立。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "regardless of = 不论……，完美吻合\"不论性别\"语义",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "H",
+      "word": "proving",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：a mountain of evidence 后缺现在分词修饰。There's a mountain of evidence __(34)__ the importance of sex influences 代入 proving 后为\"有大量证据证明性别影响在大脑各层面的重要性\"，符合 Cahill 给出反方观点 的语境。。竞争词：D) categorizing categorizing 留给第 28 空 categorizing the importance 在语义上说不通；且 categorizing brains as \"male\" or \"female\" 是第 28 空更地道的搭配，应留给第 28 空。",
+      "evidence": "evidence proving the importance = 证明……重要性的证据",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "M",
+      "word": "suggests",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：the study ___ that ... 单数主语谓语。If anything, he said, the study __(35)__ that gender plays a very important role in the brain—\"even when we are not clear exactly how.\" 末尾用 \"even when we are not clear exactly how\" 表明结论尚有保留，谓语用 suggests（暗示/表明）比 proves（证 明）更贴。 W O R D B A N K · 词库分类表 15 个候选词 · 词性与词义 选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。 下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干 扰词。 A) abnormal 形容词 反常的、不正常的 干扰词 · 未选用 B) applied 动词 形容词 应用；申请；应用型的（apply 的过去式/过去 分词） 干扰词 · 未选用 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） C) briefly 副词 简短地、短暂地 干扰词 · 未选用 D) categorizing 动词 名词 把……归类（categorize 的现在分词/动名词） 用于第 28 空 E) challenges 动词 名词 挑战、质疑（动词第三人称单数）；挑战（名 词复数） 用于第 26 空 F) figure 名词 动词 数字、人物、身材；认为、计算 干扰词 · 未选用 G) percentage 名词 百分比、比例 用于第 31 空 H) proving 动词 形容词 证明（prove 的现在分词/动名词） 用于第 34 空 I) regardless 副词 形容词 不管、不顾（常与 of 连用：regardless of = 不论……） 用于第 33 空 J) searched 动词 搜索、寻找（search 的过去式/过去分词； search for = 寻找） 用于第 27 空 K) similarities 名词 相似之处、相似性（复数） 用于第 29 空 L) slightly 副词 稍微、略微 用于第 30 空 M) suggests 动词 表明、暗示；建议（第三人称单数） 用于第 35 空 N) tastes 名词 动词 品味、口味（名词复数）；尝起来（动词第三 人称单数） 干扰词 · 未选用 O) traditional 形容词 传统的、惯有的 用于第 32 空 全文主旨 新研究质疑\"男女大脑有别\"的传统观念 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 全文围绕一项 Tel Aviv 大学研究展开：传统上人们相信存在\"male\" 与 \"female\" 大脑，但新研究 发现绝大多数人的脑部特征落在中间区域，并不能简单按性别区分。开篇 Many men and women have long bought into the idea that there are \"male\" and \"female\" brains 给出旧观 念，A new study __(26)__ that belief, questioning whether brains really can be distinguished by gender. 立刻引出\"挑战\"这一全文定调。 D I S T R A C T O R S · 干扰词复盘 这 5 个词始终没被任何空选用 词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该 填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。 A) abnormal 最像第 32 空的形容词干扰 abnormal 与 traditional 同为形容词，凭空看 questioning __(32)__ beliefs about gender and brain function 容易误选\"反常的观念\"；识破靠回文：首段 Many men and women have long bought into the idea 已点明是\"主流传统\"观念，不是\"反常\"观念。 B) applied 最像第 27 空的动词干扰 applied 同为过去时动词，researchers __(27)__ for sex differences 若不熟搭配可能误选\"应用\"；识 破靠搭配：apply for 多表\"申请\"，与\"搜寻脑部差异\"语义不符，正确搭配是 search for。 C) briefly 最像第 30 空的副词干扰 briefly 与 slightly 同为副词，位置 were __(30)__ different 都满足语法槽；识破靠义项：briefly 修 饰\"时间短/叙述简短\"，不能修饰差异程度，slightly different 才地道。 F) figure 最像第 31 空的名词干扰 figure 含\"数字\"义，Only a small __(31)__ of people 易被误选；识破靠习语：英语固定说 a small percentage of people / a small number of people，不说 a small figure of people。 N) tastes 几乎不沾边的填充干扰 tastes 与脑科学话题完全无关，主要靠词性\"名词复数\"骗考生在第 29、31 空乱蒙；识破靠主旨：全 文谈 gender 与 brain function，与品味无关。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） S E N T E N C E I N S I G H T S · 句子精讲 2 句真题句逐层精讲 下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲 解与真题高频词。点击句子进入完整解析。 Rather than offer evidence for categorizing brains as \"male\" or \"female,\" research shows that brains fall into a wide range, with most people falling right in the middle. 第3段，第3句 If anything, he said, the study suggests that gender plays a very important role in the brain—\"even when we are not clear exactly how.\" 第8段，第1句 H I G H - F R E Q U E N C Y · 真题高频词 本篇出现的 25 个英语四级真题高频词 下列单词既在本篇英文短文中出现，又是 英语四级 历年真题的高频词（在该考试真题中 出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看 该词的释义、音标、词形与真题例句。 gender B1 n. 性别（社会与文化层面） 本篇5 次 · 真题 71 句 male A2 adj. 男性的 本篇3 次 · 真题 54 句 female A2 adj. 女性的 本篇3 次 · 真题 37 句 sex A2 n. 性别 本篇3 次 · 真题 8 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） average A2 adj. 平均的 本篇2 次 · 真题 89 句 evidence B1 n. 证据 本篇2 次 · 真题 52 句 function B1 n. 功能 本篇2 次 · 真题 46 句 belief B1 n. 相信 本篇2 次 · 真题 41 句 distinguish B2 v. 区分 本篇2 次 · 真题 15 句 researcher B2 n. 研究人员 本篇1 次 · 真题 239 句 type A2 n. 类型 本篇1 次 · 真题 97 句 challenge B1 n. 挑战 本篇1 次 · 真题 80 句 individual B2 adj. 单独的 本篇1 次 · 真题 79 句 traditional B1 adj. 传统的 本篇1 次 · 真题 79 句 range B1 n. 范围 本篇1 次 · 真题 41 句 importance B1 n. 重要性 本篇1 次 · 真题 40 句 conclude B2 v. 断定;推断出 本篇1 次 · 真题 36 句 exactly B1 adv. 精确地 本篇1 次 · 真题 36 句 characteristic B2 n. 特征 本篇1 次 · 真题 30 句 growing A2 adj. 增长的 本篇1 次 · 真题 29 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） addition A2 n. 增加 本篇1 次 · 真题 25 句 slightly B1 adv. 稍微，略微，轻微地 本篇1 次 · 真题 21 句 entire B1 adj. 整个的 本篇1 次 · 真题 19 句 regardless B2 adv. 不管 本篇1 次 · 真题 17 句 percentage B1 n. 百分比，百分率 本篇1 次 · 真题 15 句 V O C A B U L A R Y · 词汇难度分布 全文 95 词按 CEFR 难度累积覆盖 带空短文去重后共 95 个单词，按欧框 CEFR 等级统计。每根柱表示「该等级及以下」 的累积占比（CDF），最右一柱为 100%。B2 以上（C1/C2）为高阶词，本篇共 1 个 · 约 1%。 54% A1 及以下 72% A2 及以下 87% B1 及以下 99% B2 及以下 100% C1 及以下 100% C2 及以下 每柱为「按 CEFR 等级及以下」的累积覆盖率（CDF）· 数据为全文去重词 95 个 · 末柱为 100% 去重总词数 95 B2 以上难词 1% B1 及以下覆盖 87% 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 英语四级 2016年12月·第1套 · 全卷构成 Part I 写作 题目解析 → Part II 听力 题目解析 → Part III Section A 完形填空（选词填空） 本题 Part III Section B 长篇阅读（信息匹配） 题目解析 → Part III Section C (1) 阅读理解（四选一） 题目解析 → Part III Section C (2) 阅读理解（四选一） 题目解析 → Part IV 汉译英（段落翻译） 题目解析 → 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "suggests that ... = 表明……，与作者收尾的克制表达吻合",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2016年12月英语四级（第1套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "Any product that promises to protect your home deserves careful examination. So it isn't surprising that you'll find plenty of strong opinions about the potential vulnerabilities of popular home-security systems."
+     ],
+     [
+      "B",
+      "The most likely type of burglary(入室盗窃) by far is the unsophisticated crime of opportunity, usually involving a broken window or some forced entry. According to the FBI, crimes like these accounted for roughly two-thirds of all household burglaries in the US in 2013. The wide majority of the rest were illegal, unforced entries that resulted from something like a window being left open. The odds of a criminal using technical means to bypass a security system are so small that the FBI doesn't even track those statistics."
+     ],
+     [
+      "C",
+      "One of the main theoretical home-security concerns is whether or not a given system is vulnerable to being blocked from working altogether. With wired setups, the fear is that a burglar(入室盗贼) might be able to shut your system down simply by cutting the right cable. With a wireless setup, you stick battery-powered sensors up around your home that keep an eye on windows, doors, motion, and more. If they detect something wrong while the system is armed, they'll transmit a wireless alert signal to a base station that will then raise the alarm. That approach will eliminate most cord-cutting concerns—but what about their wireless equivalent, jamming? With the right device tuned to the right frequency, what's to stop a thief from jamming your setup and blocking that alert signal from ever reaching the base station?"
+     ],
+     [
+      "D",
+      "Jamming concerns are nothing new, and they're not unique to security systems. Any device that's built to receive a wireless signal at a specific frequency can be overwhelmed by a stronger signal coming in on the same frequency. For comparison, let's say you wanted to \"jam\" a conversation between two people—all you'd need to do is yell in the listener's ear."
+     ],
+     [
+      "E",
+      "Security devices are required to list the frequencies they broadcast on—that means that a potential thief can find what they need to know with minimal Googling. They will, however, need to know what system they're looking for. If you have a sign in your yard declaring what setup you use, that'd point them in the right direction, though at that point, we're talking about a highly targeted, semi-sophisticated attack, and not the sort of forced-entry attack that makes up the majority of burglaries. It's easier to find and acquire jamming equipment for some frequencies than it is for others."
+     ],
+     [
+      "F",
+      "Wireless security providers will often take steps to help combat the threat of jamming attacks. SimpliSafe, winner of our Editors' Choice distinction, utilizes a special system that's capable of separating incidental RF interference from targeted jamming attacks. When the system thinks it's being jammed, it'll notify you via push alert(推送警报). From there, it's up to you to sound the alarm manually."
+     ],
+     [
+      "G",
+      "SimpliSafe was singled out in one recent article on jamming, complete with a video showing the entire system being effectively bypassed with hand-held jamming equipment. After taking appropriate measures to contain the RF interference to our test lab, we tested the attack out for ourselves, and were able to verify that it's possible with the right equipment. However, we also verified that SimpliSafe's anti-jamming system works. It caught us in the act, sent an alert to my smart phone, and also listed our RF interference on the system's event log. The team behind the article and video in question makes no mention of the system, or whether or not it detected them."
+     ],
+     [
+      "H",
+      "We like the unique nature of that software. It means that a thief likely wouldn't be able to Google how the system works, then figure out a way around it. Even if they could, SimpliSafe claims that its system is always evolving, and that it varies slightly from system to system, which means there wouldn't be a universal magic formula for cracking it. Other systems also seem confident on the subject of jamming. The team at Frontpoint addresses the issue in a blog on its site, citing their own jam protection software and claiming that there aren't any documented cases of a successful jam attack since the company began offering wireless security sensors in the 1980s."
+     ],
+     [
+      "I",
+      "Jamming attacks are absolutely possible. As said before, with the right equipment and the right know-how, it's possible to jam any wireless transmission. But how probable is it that someone will successfully jam their way into your home and steal your stuff?"
+     ],
+     [
+      "J",
+      "Let's imagine that you live in a small home with a wireless security setup that offers a functional anti-jamming system. First, a thief is going to need to target your home, specifically. Then, he's going to need to know the technical details of your system and acquire the specific equipment necessary for jamming your specific setup. Presumably, you keep your doors locked at night and while you're away, so the thief will still need to break in. That means defeating the lock somehow, or breaking a window. He'll need to be jamming you at this point, as a broken window or opened door would normally release the alarm. So, too, would the motion detectors in your home, so the thief will need to continue jamming once he's inside and searching for things to steal. However, he'll need to do so without tripping the anti-jamming system, the details of which he almost certainly does not have access to."
+     ],
+     [
+      "K",
+      "At the end of the day, these kinds of systems are primarily designed to protect against the sort of opportunistic smash-and-grab attack that makes up the majority of burglaries. They're also only a single layer in what should ideally be a many-sided approach to securing your home, one that includes commonsense things like sound locks and proper exterior lighting at night. No system is impenetrable, and none can promise to eliminate the worst case completely. Every one of them has vulnerabilities that a knowledgeable thief could theoretically exploit. A good system is one that keeps that worst-case setting as improbable as possible while also offering strong protection in the event of a less extraordinary attack."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "I",
+      "stmt": "It is possible for burglars to make jamming attacks with the necessary equipment and skill.",
+      "evidence": "Jamming attacks are absolutely possible. As said before, with the right equipment and the",
+      "method": "锚点：必要装备+技能才能干扰；同义改写：It is possible for burglars to make jamming attacks ↔Jamming attacks are absolutely possible possible 原样复现 with the necessary equipment and skill ↔with the right equipment and the right know-how necessary↔right、skill↔know-how 双重同义替换",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "D",
+      "stmt": "Interfering with a wireless security system is similar to interfering with a conversation.",
+      "evidence": "For comparison, let's say you wanted to \"jam\" a conversation between two people—all you'd",
+      "method": "锚点：类比对话干扰；同义改写：Interfering with a wireless security system ↔ Any device that's built to receive a wireless signal at a specific frequency can be overwhelmed by a stronger signal interfere↔jam 同义、wireless security system↔接收无线信号的设备 is similar to interfering with a conversation ↔ let's say you wanted to \"jam\" a conversation between two people—all you'd need to do is yell in the listener's ear similar to 对应 For comparison/let's say",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "J",
+      "stmt": "A burglar has to continuously jam the wireless security device to avoid triggering the alarm, both inside and outside the house.",
+      "evidence": "He'll need to be jamming you at this point, as a broken window or opened door would",
+      "method": "锚点：屋内屋外持续干扰；同义改写：continuously jam the wireless security device ↔ continue jamming once he's inside and searching for things to steal continuously↔continue 同根同义 to avoid triggering the alarm ↔ a broken window or opened door would normally release the alarm avoid triggering↔为了不让 release both inside and outside the house ↔He'll need to be jamming you at this point 上下文构成「屋外（破门时）+屋内（搜寻时）」二元结构 38. A burglar has to continuously jam the wireless security device to avoid triggering the alarm, both inside and outside the house. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2016-12-1/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "F",
+      "stmt": "SimpliSafe provides devices that are able to distinguish incidental radio interference from targeted jamming attacks.",
+      "evidence": "SimpliSafe, winner of our Editors' Choice distinction, utilizes a special system that's capable",
+      "method": "锚点：SimpliSafe 区分偶发与针对性干扰；同义改写：SimpliSafe provides devices ↔SimpliSafe…utilizes a special system provides devices↔utilizes a special system distinguish incidental radio interference from targeted jamming attacks ↔ separating incidental RF interference from targeted jamming attacks distinguish↔separating 同义；RF↔radio 缩写还原",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "B",
+      "stmt": "Only a very small proportion of burglaries are committed by technical means.",
+      "evidence": "The odds of a criminal using technical means to bypass a security system are so small that the",
+      "method": "锚点：技术手段作案的比例极低；同义改写：Only a very small proportion of burglaries ↔ The odds of a criminal using technical means to bypass a security system are so small small proportion↔odds…so small committed by technical means ↔using technical means to bypass a security system technical means 原样复现",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "H",
+      "stmt": "It is difficult to crack SimpliSafe as its system keeps changing.",
+      "evidence": "Even if they could, SimpliSafe claims that its system is always evolving, and that it varies",
+      "method": "锚点：SimpliSafe 系统持续在变所以难破解；同义改写：difficult to crack SimpliSafe ↔there wouldn't be a universal magic formula for cracking it 难破解↔没有万能破解公式 its system keeps changing ↔its system is always evolving keeps changing↔always evolving",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "C",
+      "stmt": "Wireless devices will transmit signals so as to activate the alarm once something wrong is detected.",
+      "evidence": "If they detect something wrong while the system is armed, they'll transmit a wireless alert",
+      "method": "锚点：无线设备探测异常→发信号→报警；同义改写：once something wrong is detected ↔If they detect something wrong while the system is armed once↔if、wrong↔wrong 原样 Wireless devices will transmit signals ↔they'll transmit a wireless alert signal to a base station transmit signals↔transmit a wireless alert signal so as to activate the alarm ↔that will then raise the alarm activate↔raise 同义动词",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "K",
+      "stmt": "Different measures should be taken to protect one's home from burglary in addition to the wireless security system.",
+      "evidence": "They're also only a single layer in what should ideally be a many-sided approach to securing",
+      "method": "锚点：除无线安防外还应采取别的防盗措施；同义改写：Different measures should be taken to protect one's home from burglary ↔ a many-sided approach to securing your home, one that includes commonsense things like sound locks and proper exterior lighting at night different measures↔many-sided approach + 列举具体措施 in addition to the wireless security system ↔ They're also only a single layer in what should ideally be a many-sided approach to securing your home in addition to↔only a single layer in a many-sided approach",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "G",
+      "stmt": "SimpliSafe's device can send a warning to the house owner's cellphone.",
+      "evidence": "It caught us in the act, sent an alert to my smart phone, and also listed our RF interference on",
+      "method": "锚点：向房主手机发警告；同义改写：SimpliSafe's device can send a warning ↔sent an alert to my smart phone warning↔alert 同义 to the house owner's cellphone ↔to my smart phone house owner's cellphone↔my smart phone",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "E",
+      "stmt": "Burglars can easily get a security device's frequency by Internet search.",
+      "evidence": "Security devices are required to list the frequencies they broadcast on—that means that a",
+      "method": "锚点：网上轻易查到设备频率；同义改写：Burglars can easily get a security device's frequency ↔ a potential thief can find what they need to know burglars↔potential thief、easily↔minimal、get↔find by Internet search ↔with minimal Googling Internet search↔Googling 上下位等值 a security device's frequency ↔the frequencies they broadcast on frequency↔frequencies 原样复现",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
    "id": "2016-12-2",
    "ym": "2016年12月",
    "set": "第2套",
@@ -5972,6 +6752,784 @@ var READ_BANK =  [
    }
   },
   {
+   "id": "2018-12-3",
+   "ym": "2018年12月",
+   "set": "第3套",
+   "theme": "When you drop a piece of food on the floor, is it really OK ",
+   "cloze": {
+    "title": "2018年12月英语四级（第3套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "deepen",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "experiences",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "hesitant",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "inconvenience",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "lessen",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "licenses",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "pressured",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "recommended",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "remedies",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "scared",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "sensitive",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "sink",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "temporary",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "tremble",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "worse",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "A few months ago, I was down with a terrible cold which ended in a persistent bad cough. No matter how many different",
+      26,
+      "I tried, I still couldn't get rid of the cough. Not only did it",
+      27,
+      "my teaching but also my life as a whole. Then one day after class, a student came up to me and",
+      28,
+      "traditional Chinese medicine. From her description, Chinese medicine sounded as if it had magic power that worked wonders. I was",
+      29,
+      "because I knew so little about it and have never tried it before. Eventually, my cough got so much",
+      30,
+      "that I couldn't sleep at night, so I decided to give it a try. The Chinese doctor took my pulse and asked to see my tongue, both of which were new",
+      31,
+      "to me because they are both non-existent in Western medicine. Then the doctor gave me a scraping(刮) treatment known as \"Gua Sha\". I was a little",
+      32,
+      "at first because he used a smooth edged tool to scrape the skin on my neck and shoulders. A few minutes later, the",
+      33,
+      "strokes started to produce a relieving effect and my body and mind began to",
+      34,
+      "deeper into relaxation. I didn't feel any improvement in my condition in the first couple of days, but after a few more regular visits to the doctor, my cough started to",
+      35,
+      ". Then, within a matter of weeks, it was completely gone!"
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "I",
+      "word": "remedies",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：different + 名词复数。上文 I was down with a terrible cold which ended in a persistent bad cough.，作者要 「尝试」很多东西去摆脱咳嗽——remedies 正是「治病的疗法/药」，与 get rid of the cough 完美对接。。竞争词：B) experiences 「经历」与「治咳嗽」不搭 experiences 指经验/经历，「尝试过多少不同的经历」与下文 I still couldn't get rid of the cough 的因果不通；后文第 31 空真正的「新体验」才是 experiences 的归宿。 D) inconvenience 不可数、且词义反向 inconvenience 多作不可数名词，不能用 many different 直接修饰；语义上「尝试不同的不 便」也讲不通。 F) licenses 「执照」与治咳无关 licenses 指执照、许可证，和「治咳嗽」毫无逻辑关联，纯形近干扰。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "对应「治咳嗽的疗法」",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "D",
+      "word": "inconvenience",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：Not only did it __ 倒装结构里的实义动词。上文 I was down with a terrible cold which ended in a persistent bad cough. 说咳嗽顽 固，本句要表达咳嗽「不仅 ___ 我的教学，也 ___ 我的整个生活」——inconvenience 作及 物动词，意为「给……带来不便/影响」，正是负面影响主语 it（指 cough）会做的事。。竞争词：A) deepen 「加深教学」不通 deepen my teaching 字面是「加深我的教学」，与「咳嗽干扰生活」的负面语境冲突。 E) lessen 「减轻教学」不通 lessen 意为减少、减轻，常搭配 pain/risk 等抽象名词；「减少我的教学」搭配怪异且不符合 「咳嗽害我」的语义指向。 L) sink 及物搭配不成立 sink 多作不及物动词「下沉」，「使我的教学下沉」不是自然搭配。 N) tremble 不及物动词 tremble 是不及物动词，不能直接带宾语 my teaching。",
+      "evidence": "「给教学带来不便」",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "H",
+      "word": "recommended",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：and + 动词过去式（与 came up 并列）。下文 From her description, Chinese medicine sounded as if it had magic power that worked wonders. 说学生描述中医如何神奇——前因正是「学生向我**推荐**了中医」； recommend sth. to sb. 是高频搭配。。竞争词：G) pressured 学生不会强迫老师 pressure sb. into doing 是「逼迫某人做某事」，但这里 pressured traditional Chinese medicine 宾语是「中医」而非人，搭配不成立；且学生「向老师施压让她接受中医」与下文 「我犹豫」的温和氛围相悖。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "「学生推荐中医」",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "C",
+      "word": "hesitant",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：be 动词后 + 表语形容词。下文 Eventually, my cough got so much __(30)__ that I couldn't sleep at night, so I decided to give it a try. 的 Eventually... decided to give it a try 暗示作者之前一直在 「犹豫要不要试」；hesitant 恰好刻画「对不熟悉的事物犹豫」的心理。。竞争词：J) scared 「害怕」程度过重 scared 是「害怕、恐惧」，对「没了解过的中医」一般不至于到害怕的程度；下文「最终决定 试一试」是犹豫后下定决心的节奏，不是克服恐惧的节奏。scared 真正的归宿在第 32 空（医生 用工具刮皮肤时的「有点害怕」）。 K) sensitive 「敏感」与原因从句不搭 sensitive 指敏感的，because I knew so little 给出的是「不了解」的原因，不是「敏感体质」 的原因，逻辑不通。 M) temporary 「暂时的」不修饰人 temporary 通常修饰事物（job/solution/relief），不修饰人的状态；I was temporary 不 成立。",
+      "evidence": "「不了解又没用过 → 犹豫」",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "O",
+      "word": "worse",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：got + 形容词比较级。下文 that I couldn't sleep at night, so I decided to give it a try——咳嗽严重到晚上睡不 着，逻辑上正是「越来越糟」；worse 与 so that 引导的恶果完美呼应。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "咳嗽恶化到失眠",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "B",
+      "word": "experiences",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：new + 名词复数 + to me。上文 The Chinese doctor took my pulse and asked to see my tongue 是两件作者第一 次经历的事——it/they were new experiences to me（这对我来说都是新体验），是英语 里的高频自然搭配。。竞争词：D) inconvenience 语义不符 inconvenience 是「不便」；中医诊断方法对作者来说是新鲜的体验、不是「不便」，且形态多 为不可数，无法配 both of which。 F) licenses 「执照」毫不沾边 把脉、看舌头不是「执照」，licenses 在此处纯属形近干扰。",
+      "evidence": "对应「新体验」",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "J",
+      "word": "scared",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：was a little + 形容词。原因从句 because he used a smooth edged tool to scrape the skin on my neck and shoulders 明确：陌生医生拿工具刮自己脖子和肩膀，第一反应就是 scared（有点害怕）； at first 也暗示后来不怕了，是典型的「初始恐惧→后续放松」叙事弧。。竞争词：K) sensitive 「敏感」与场景错位 sensitive 是性格/皮肤特质，不是对突发场景的瞬时反应；a little sensitive at first 表达不出 「刚开始被刮有点慌」的语感。 M) temporary 「暂时的」不修饰人 同 29 空，temporary 不用于修饰人的状态，I was a little temporary 不通。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "「陌生工具刮皮肤 → 害怕」",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "G",
+      "word": "pressured",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：the + ___ + 名词（strokes）。刮痧本身就是「按压 + 刮拭」皮肤的动作（参照前句 a smooth edged tool to scrape the skin）；pressured strokes 即「带压力的刮拭动作」，恰好描述刮痧时工具按压皮肤的手 法，且下文 started to produce a relieving effect 说明这种按压才能产生「舒缓」效果。。竞争词：K) sensitive 「敏感的刮拭」语义不通 sensitive 修饰人或部位（敏感的皮肤），不修饰「动作（strokes）」本身；sensitive strokes 搭配不成立。 M) temporary 「暂时的刮拭」与效果矛盾 temporary 强调短暂；但下文说这些动作产生了「舒缓效果，进而身心放松」，效果是持续而非 短暂的，逻辑不符。",
+      "evidence": "「按压式的刮拭动作」",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "L",
+      "word": "sink",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：began to + 动词原形。sink into 是固定搭配，意为「陷入、沉入（某种状态）」，常配 sleep / relaxation / despair，如 sink (deeper) into relaxation 即「（更深地）沉入放松状态」；与前文 produce a relieving effect 的舒缓效果一脉相承。。竞争词：A) deepen 及物 + 与 deeper 重复 deepen 本身已含「加深」义，再加副词 deeper 在语义上是重复（deepen deeper），而且 deepen 通常带宾语而非 into 短语。 E) lessen 「减轻」与 into relaxation 矛盾 lessen 意为「减少」，与「陷入更深的放松」语义相反；且 lessen 不与 into 搭配。 N) tremble 「颤抖」与放松场景反向 tremble 指因恐惧/寒冷而颤抖，与「身心放松」语义彻底冲突。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "sink (deeper) into 固定搭配",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "E",
+      "word": "lessen",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：started to + 动词原形。下文 Then, within a matter of weeks, it was completely gone! 说几周后咳嗽完全消失； 本句作为「完全消失」的前奏，正是「开始减轻」——lessen 意为「减轻、减少」，与 「最终消失」构成自然的渐变过程。。竞争词：A) deepen 「加深咳嗽」与痊愈矛盾 deepen 意为加深，咳嗽加深与下文「完全消失」的痊愈结局直接冲突。 N) tremble 「咳嗽颤抖」不通 tremble 主语通常是人或物体，「咳嗽颤抖」搭配不合理；语义上也与痊愈无关。 W O R D B A N K · 词库分类表 15 个候选词 · 词性与词义 选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。 下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干 扰词。 A) deepen 动词 （使）加深 干扰词 · 未选用 B) experiences 名词 动词 经历、体验（名词复数）；体验（动词第三人 称单数） 用于第 31 空 C) hesitant 形容词 犹豫的、迟疑的 用于第 29 空 D) inconvenience 名词 动词 不便、麻烦（名词）；给……带来不便 （动词） 用于第 27 空 E) lessen 动词 减轻、减少 用于第 35 空 F) licenses 名词 动词 执照、许可证（名词复数）；许可（动词第三 人称单数） 干扰词 · 未选用 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） G) pressured 形容词 动词 施加压力的、按压式的（形容词/过去分词）； 施压（动词过去式） 用于第 33 空 H) recommended 动词 推荐、建议（动词过去式/过去分词） 用于第 28 空 I) remedies 名词 动词 疗法、药物（名词复数）；补救（动词第三人 称单数） 用于第 26 空 J) scared 形容词 动词 害怕的、惊恐的（形容词/过去分词） 用于第 32 空 K) sensitive 形容词 敏感的 干扰词 · 未选用 L) sink 动词 名词 下沉、陷入（动词）；水槽（名词） 用于第 34 空 M) temporary 形容词 暂时的、临时的 干扰词 · 未选用 N) tremble 动词 名词 颤抖、发抖 干扰词 · 未选用 O) worse 形容词 副词 更糟的（bad 的比较级） 用于第 30 空 全文主旨 亲历中医治好顽固咳嗽 作者一场重感冒后留下久治不愈的咳嗽，经学生推荐尝试中医（含刮痧），最终咳嗽痊愈。开 篇 A few months ago, I was down with a terrible cold which ended in a persistent bad cough. 直接定调全文是一段「西药无效 → 求助中医 → 见效痊愈」的亲身经历叙事。 D I S T R A C T O R S · 干扰词复盘 这 5 个词始终没被任何空选用 词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该 填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） A) deepen 最像 34/35 空的反向陷阱 deepen 是动词原形，34、35 空的「began to / started to + 动词原形」都吻合；识破法：34 空已 有副词 deeper，再用 deepen 语义重复，且 deepen 不与 into 搭配；35 空的「加深咳嗽」与结局 「完全消失」直接矛盾——遇到反向干扰先用结局/搭配排除。 F) licenses 最像 26 空的诱饵 licenses 与 remedies 都是 -s 结尾的可数名词复数，词性吻合 26 空 how many different __(26)__ I tried 的语法槽，单纯看词性容易被骗；识破法：licenses（执照）与「治咳嗽」毫无逻辑关联，凡 是义无关的词性匹配都不该选。 K) sensitive 最像 29/32/33 空的诱饵 sensitive 是形容词，词性能对上 29（I was __(29)__）、32（I was a little __(32)__）、33（the __(33)__ strokes）任一个空；识破法：a) 29 空的 because 给的是「不了解」原因，对应「犹豫」 hesitant 而非「敏感」；b) 32 空是临时情绪反应，sensitive 是性格特质不是瞬时情绪；c) 33 空修 饰动作 strokes，sensitive 修饰人不修饰动作。 M) temporary 形容词类的甜蜜陷阱 temporary 是形容词，在 29/32/33 三个形容词空里词性都对得上；识破法：temporary 不修饰人 （I was temporary 不通），且与下文「持续舒缓 + 最终痊愈」的长效结果矛盾，从「修饰对象」 与「时长指向」两个维度都该被剔除。 N) tremble 动词类的语义反向干扰 tremble 也是动词原形，词性能对上 27/34/35 任一空；识破法：tremble 是不及物动词不能带宾语 （排除 27 空），主语是人/物而非「咳嗽」（排除 35 空），且与「放松/痊愈」的全文基调相反 ——一个语义方向反的词，无论词性多对都该警惕。 S E N T E N C E I N S I G H T S · 句子精讲 7 句真题句逐层精讲 下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲 解与真题高频词。点击句子进入完整解析。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） No matter how many different remedies I tried, I still couldn't get rid of the cough. 第1段，第2句 Not only did it inconvenience my teaching but also my life as a whole. 第1段，第3句 Then one day after class, a student came up to me and recommended traditional Chinese medicine. 第1段，第4句 From her description, Chinese medicine sounded as if it had magic power that worked wonders. 第1段，第5句 Eventually, my cough got so much worse that I couldn't sleep at night, so I decided to give it a try. 第1段，第7句 The Chinese doctor took my pulse and asked to see my tongue, both of which were new experiences to me because they are both non-existent in Western medicine. 第1段，第8句 Then, within a matter of weeks, it was completely gone! 第1段，第13句 H I G H - F R E Q U E N C Y · 真题高频词 本篇出现的 19 个英语四级真题高频词 下列单词既在本篇英文短文中出现，又是 英语四级 历年真题的高频词（在该考试真题中 出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看 该词的释义、音标、词形与真题例句。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） effect A2 n. 影响 本篇1 次 · 真题 156 句 traditional B1 adj. 传统的 本篇1 次 · 真题 79 句 later A1 adv. 以后，later 本篇1 次 · 真题 70 句 pressure B1 n. 心理压力 本篇1 次 · 真题 63 句 power A2 n. 权力 本篇1 次 · 真题 59 句 regular B1 adj. 经常的 本篇1 次 · 真题 38 句 teaching A2 n. 教学工作;教书 本篇1 次 · 真题 38 句 completely B1 adv. 完全地 本篇1 次 · 真题 34 句 recommend B1 v. 推荐 本篇1 次 · 真题 34 句 eventually B1 adv. 最终 本篇1 次 · 真题 29 句 improvement B1 n. 改进 本篇1 次 · 真题 29 句 skin A2 n. 皮肤 本篇1 次 · 真题 25 句 deeply B1 adv. 深深地 本篇1 次 · 真题 20 句 sink A2 v. 下沉 本篇1 次 · 真题 20 句 rid B2 v. 使摆脱 本篇1 次 · 真题 16 句 description B1 n. 描述 本篇1 次 · 真题 11 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） persistent B2 adj. 坚持不懈的 本篇1 次 · 真题 8 句 remedy B2 n. 治疗方法 本篇1 次 · 真题 8 句 stroke B1 n. 中风 本篇1 次 · 真题 8 句 V O C A B U L A R Y · 词汇难度分布 全文 103 词按 CEFR 难度累积覆盖 带空短文去重后共 103 个单词，按欧框 CEFR 等级统计。每根柱表示「该等级及以下」 的累积占比（CDF），最右一柱为 100%。B2 以上（C1/C2）为高阶词，本篇共 0 个 · 约 0%。 60% A1 及以下 78% A2 及以下 94% B1 及以下 100% B2 及以下 100% C1 及以下 100% C2 及以下 每柱为「按 CEFR 等级及以下」的累积覆盖率（CDF）· 数据为全文去重词 103 个 · 末柱为 100% 去重总词数 103 B2 以上难词 0% B1 及以下覆盖 94% 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 英语四级 2018年12月·第3套 · 全卷构成 Part I 写作 题目解析 → Part II 听力 与2018年12月第1套共用 · 题目解析 → Part III Section A 完形填空（选词填空） 本题 Part III Section B 长篇阅读（信息匹配） 题目解析 → Part III Section C (1) 阅读理解（四选一） 题目解析 → Part III Section C (2) 阅读理解（四选一） 题目解析 → Part IV 汉译英（段落翻译） 题目解析 → 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "「咳嗽开始减轻」",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2018年12月英语四级（第3套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "When you drop a piece of food on the floor, is it really OK to eat if you pick it up within five seconds? An urban food myth contends that if food spends just a few seconds on the floor, dirt and germs won't have much of a chance to contaminate it. Research in my lab has focused on how food becomes contaminated, and we've done some work on this particular piece of wisdom."
+     ],
+     [
+      "B",
+      "While the \"five-second rule\" might not seem like the most pressing issue for food scientists to get to the bottom of, it's still worth investigating food myths like this one because they shape our beliefs about when food is safe to eat."
+     ],
+     [
+      "C",
+      "So is five seconds on the floor the critical threshold(门槛) that separates a piece of eatable food from a case of food poisoning? It's a bit more complicated than that. It depends on just how many bacteria can make it from floor to food in a few seconds and just how dirty the floor is."
+     ],
+     [
+      "D",
+      "Wondering if food is still OK to eat after it's dropped on the floor is a pretty common experience. And it's probably not a new one either. A well-known, but inaccurate, story about Julia Child may have contributed to this food myth. Some viewers of her cooking show, The French Chef, insist they saw Child drop lamb on the floor and pick it up, with the advice that if they were alone in the kitchen, their guests would never know."
+     ],
+     [
+      "E",
+      "In fact it was a potato pancake, and it fell on the stovetop, not on the floor. Child put it back in the pan, saying, \"But you can always pick it up and if you're alone in the kitchen, who's going to see it?\" But the misremembered story persists. It's harder to pin down the origins of the oft-quoted five-second rule, but a 2003 study reported that 70% of women and 56% of men surveyed were familiar with the five-second rule and that women were more likely than men to eat food that had dropped on the floor."
+     ],
+     [
+      "F",
+      "So what does science tell us about what a few moments on the floor means for the safety of your food? The earliest research report on the five-second rule is attributed to Jillian Clarke, a high school student participating in a research project at the University of Illinois. Clarke and her colleagues introduced bacteria to floor tiles(瓷砖) and then placed cookies on the tiles for varying times. They reported bacteria were transferred from the tiles to the cookies within five seconds, but didn't report the specific amount of bacteria that made it from the tiles to the food."
+     ],
+     [
+      "G",
+      "But how many bacteria actually transfer in five seconds? In 2007, my lab at Clemson University published a study in the Journal of Applied Microbiology. We wanted to know if the length of time food is in contact with a contaminated surface affected the rate of transfer of bacteria to the food. To find out, we introduced bacteria to squares of tile, carpet or wood. Five minutes after that, we placed either bacon or bread on the surface for 5, 30 or 60 seconds, and then measured the number of bacteria transferred to the food. We repeated this exact procedure after the bacteria had been on the surface for 2, 4, 8 and 24 hours."
+     ],
+     [
+      "H",
+      "We found that the number of bacteria transferred to either kind of food didn't depend much on how long the food was in contact with the contaminated surface—whether for a few seconds or for a whole minute. The overall number of bacteria on the surface mattered more, and this decreased over time after the initial introduction. It looks like what's at issue is less how long your food stays on the floor and much more how contaminated with bacteria that patch of floor happens to be."
+     ],
+     [
+      "I",
+      "We also found that the kind of surface made a difference as well. Carpets, for instance, seem to be slightly better places to drop your food than wood or tile. When a carpet was contaminated, less than 1% of the bacteria were transferred. But when the food was in contact with tile or wood, 48-70% of bacteria were."
+     ],
+     [
+      "J",
+      "Last year, a study from Aston University in the UK used nearly identical parameters(参数) to our study and found similar results. They also reported that 87% of people asked either would eat or had eaten food that had fallen on the floor."
+     ],
+     [
+      "K",
+      "Should you eat food fallen on the floor then? From a food safety standpoint, if you have millions or more bacteria on a surface, 0.1% is still enough to make you sick. Also, certain types of bacteria are extremely harmful, and it takes only a small number to make you sick. For example, 10 bacteria or less of an especially deadly strain of bacteria can cause severe illness and death in people with compromised immune systems. But the chance of these bacteria being on most surfaces is very low."
+     ],
+     [
+      "L",
+      "And it's not just dropping food on the floor that can lead to bacterial contamination. Bacteria are carried by various \"media\", which can include raw food, moist surfaces where bacteria have been left, our hands or skin and from coughing or sneezing(打喷嚏). Hands, foods and utensils(器皿) can carry individual bacteria living in communities contained within a protective film. These microscopic layers of deposits containing bacteria are known as biofilms and they are found on most surfaces and objects. Biofilm communities can harbor bacteria longer and are very difficult to clean. Bacteria in these communities also have an enhanced resistance to sanitizers(清洁剂) and antibiotics compared to bacteria living on their own."
+     ],
+     [
+      "M",
+      "So the next time you consider eating fallen food, the odds are in your favor that you can eat it without getting sick. But in the rare chance that there is a micro-organism that can make you sick on the exact spot where the food dropped, you can be fairly sure that the bug is on the food you are about to put in your mouth."
+     ],
+     [
+      "N",
+      "Research or common sense tells us that the best thing to do is keep your hands, utensils and other surfaces clean."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "F",
+      "stmt": "A research project found bacteria made their way to the food on the floor in five seconds.",
+      "evidence": "Clarke and her colleagues introduced bacteria to floor tiles(瓷砖) and then placed cookies on",
+      "method": "锚点：强：五秒内细菌就上食物的研究；同义改写：A research project ↔ The earliest research report on the five-second rule is attributed to Jillian Clarke research report ≈ research project bacteria made their way to the food on the floor in five seconds ↔ bacteria were transferred from the tiles to the cookies within five seconds transferred 与 made their way 等值",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "C",
+      "stmt": "Whether food is contaminated depends much on the number of bacteria that get onto it.",
+      "evidence": "It depends on just how many bacteria can make it from floor to food in a few seconds and just",
+      "method": "锚点：弱：污染取决于细菌数量；同义改写：Whether food is contaminated ↔ is five seconds on the floor the critical threshold(门槛) that separates a piece of eatable food from a case of food poisoning 能不能吃 ↔ 是否被污染 depends much on the number of bacteria that get onto it ↔ It depends on just how many bacteria can make it from floor to food in a few seconds depends on + 数量+ 跑到食物上=同义重写",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "L",
+      "stmt": "Food contamination may result from various factors other than food dropping on the floor.",
+      "evidence": "And it's not just dropping food on the floor that can lead to bacterial contamination. Bacteria",
+      "method": "锚点：强：除掉地之外的其它污染因素；同义改写：Food contamination may result from various factors ↔ Bacteria are carried by various \"media\", which can include raw food, moist surfaces where bacteria have been left, our hands or skin and from coughing or sneezing various factors ↔ various media 列举 other than food dropping on the floor ↔ it's not just dropping food on the floor that can lead to bacterial contamination not just X ↔ other than X",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "E",
+      "stmt": "Males are less likely than females to eat food that may have been contaminated.",
+      "evidence": "a 2003 study reported that 70% of women and 56% of men surveyed were familiar with the",
+      "method": "锚点：强：男女对比；同义改写：Males are less likely than females to eat food that may have been contaminated ↔ women were more likely than men to eat food that had dropped on the floor less likely ↔ more likely 反向比较等值 作者的研究围绕食物如何被污染展开。",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "A",
+      "stmt": "The author's research centers around how food gets contaminated.",
+      "evidence": "Research in my lab has focused on how food becomes contaminated, and we've done some",
+      "method": "锚点：强：作者自己的研究方向；同义改写：The author's research ↔Research in my lab my lab ↔ the author 第一人称转第三人称 centers around how food gets contaminated ↔has focused on how food becomes contaminated centers around ↔ has focused on；gets ↔ becomes",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "N",
+      "stmt": "Keeping everything clean is the best way to stay healthy.",
+      "evidence": "Research or common sense tells us that the best thing to do is keep your hands, utensils and",
+      "method": "锚点：强：保持清洁是最佳办法；同义改写：Keeping everything clean ↔keep your hands, utensils and other surfaces clean everything ↔ hands/utensils/other surfaces 上位概括 the best way to stay healthy ↔ the best thing to do is keep your hands, utensils and other surfaces clean the best way ↔ the best thing to do 你很可能不会因为吃了从地板上捡起的食物而生病。",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "M",
+      "stmt": "Chances are you will not fall sick because of eating food picked up from the floor.",
+      "evidence": "So the next time you consider eating fallen food, the odds are in your favor that you can eat it",
+      "method": "锚点：弱：吃掉地食物大概率不生病；同义改写：Chances are you will not fall sick ↔ the odds are in your favor that you can eat it without getting sick chances are ↔ the odds are in one's favor eating food picked up from the floor ↔eating fallen food picked up from the floor ↔ fallen food 41. Keeping everything clean is the best way to stay healthy. 42. Chances are you will not fall sick because of eating food picked up from the floor. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2018-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "D",
+      "stmt": "For a long time people have had the experience of deciding whether or not to eat food picked up from the floor.",
+      "evidence": "Wondering if food is still OK to eat after it's dropped on the floor is a pretty common",
+      "method": "锚点：强：长期以来的普遍经验；同义改写：For a long time people have had the experience ↔ Wondering if food is still OK to eat after it's dropped on the floor is a pretty common experience. And it's probably not a new one either common experience + not a new one ↔ for a long time people have had the experience deciding whether or not to eat food picked up from the floor ↔ Wondering if food is still OK to eat after it's dropped on the floor deciding whether or not ↔ Wondering if",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "K",
+      "stmt": "Some strains of bacteria are so harmful that a tiny few can have deadly consequences.",
+      "evidence": "certain types of bacteria are extremely harmful, and it takes only a small number to make you",
+      "method": "锚点：强：极少量却致命的菌种；同义改写：Some strains of bacteria are so harmful that a tiny few can have deadly consequences ↔ 10 bacteria or less of an especially deadly strain of bacteria can cause severe illness and death tiny few ↔ 10 or less；deadly consequences ↔ severe illness and death",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "H",
+      "stmt": "Researchers found how many bacteria got onto the food did not have much to do with how long the food stayed on a contaminated floor.",
+      "evidence": "We found that the number of bacteria transferred to either kind of food didn't depend much on",
+      "method": "锚点：强：转移量与时长关系不大；同义改写：how many bacteria got onto the food ↔ the number of bacteria transferred to either kind of food got onto the food ↔ transferred to ... food did not have much to do with how long the food stayed on a contaminated floor ↔ didn't depend much on how long the food was in contact with the contaminated surface have much to do with ↔ depend much on",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "2019-06-1",
+   "ym": "2019年6月",
+   "set": "第1套",
+   "theme": "Today in the United States there are 72,000 centenarians(百岁老",
+   "cloze": {
+    "title": "2019年6月英语四级（第1套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "bid",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "contrast",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "deputy",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "dominance",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "fleets",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "knots",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "legislation",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "migrated",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "replace",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "represent",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "restrictive",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "reward",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "significant",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "sponsor",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "transmitted",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "The center of American automobile innovation has in the past decade moved 2,000 miles away. It has",
+      26,
+      "from Detroit to Silicon Valley, where self-driving vehicles are coming into life."
+     ],
+     [
+      "In a",
+      27,
+      "to take production back to Detroit, Michigan lawmakers have introduced",
+      28,
+      "that could make their state the best place in the country, if not the world, to develop self-driving vehicles and put them on the road."
+     ],
+     [
+      "\"Michigan's",
+      29,
+      "in auto research and development is under attack from several states and countries which desire to",
+      30,
+      "our leadership in transportation. We can't let that happen,\" says Senator Mike Kowall, the lead",
+      31,
+      "of four bills recently introduced."
+     ],
+     [
+      "If all four bills pass as written, they would",
+      32,
+      "a substantial update of Michigan's 2013 law that allowed the testing of self-driving vehicles in limited conditions. Manufacturers would have nearly total freedom to test their self-driving technology on public roads. They would be allowed to send groups of self-driving cars on cross-state road trips, and even set up on-demand",
+      33,
+      "of self-driving cars, like the one General Motors and Lyft are building."
+     ],
+     [
+      "Lawmakers in Michigan clearly want to make the state ready for the commercial application of self-driving technology. In",
+      34,
+      ", California, home of Silicon Valley, recently proposed far more",
+      35,
+      "rules that would require human drivers to be ready to take the wheel, and ban commercial use of self-driving technology."
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "H",
+      "word": "migrated",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：has ___ from ... to ... 现在完成时缺过去分词。前句 The center of American automobile innovation has in the past decade moved 2,000 miles away. 已说创新中心搬走了 2000 英里，本句正是用 migrated from Detroit to Silicon Valley 把 moved 的方向具体化——migrate from ... to ... 就是迁移的常用 搭配。。竞争词：O) transmitted transmit 表传递信号/疾病/信息，主语不能是中心 transmit 常带宾语，表传输信号、信息、疾病等（has transmitted a message），不能搭 from a place to a place 表中心地理位置的搬迁，主语是抽象的 center 也不通。 33 34 35 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-06-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "migrate from A to B 表地理迁移，正合语义",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "A",
+      "word": "bid",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：In a ___ to do sth 介词+冠词+空+不定式，必填名词。in a bid to take production back to Detroit 即「为了把生产带回底特律而努力」，正切 密歇根议员推动立法的动机。这是英语新闻里高频固定搭配。",
+      "evidence": "in a bid to do 是固定短语，表为…努力",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "G",
+      "word": "legislation",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：introduced 的宾语，需要名词。lawmakers introduce legislation 是英文新闻里几乎每天可见的固定表达，意为议员提出 法案/立法。下文 If all four bills pass as written 进一步证实——bills（议案）正是 legislation 的具体形式。。竞争词：A) bid bid 是企图/出价，不能由 lawmakers introduce bid 多用作 in a bid to do（努力做某事），introduce a bid 不是常用搭配，也无法被 that 从 句细化成法律条文。 D) dominance dominance 是主导地位，不能被议员引入 introduce dominance 不通；主导地位是结果，不是被提出的对象。 E) fleets fleets 指车队，与 lawmakers 工作不沾边 议员不会提出车队，fleets 属于运营层面而非立法层面。 F) knots knots 是绳结，词义完全无关 knots 与立法话题毫无交集。 N) sponsor sponsor 指发起人，不是被引入的对象 sponsor 是人，可作 lead sponsor 但不能被 introduce 作宾语；且本词另有 31 题更贴的 位置。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-06-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "lawmakers 推出 legislation 是固定搭配",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "D",
+      "word": "dominance",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：Michigan's ___ in 名词所有格+介词，定名词。空后 our leadership in transportation 是定语从句里出现的同位概念，dominance（主导 地位）与 leadership 互为近义复现，且 under attack 与下文 desire to replace（想取 代）形成统一逻辑——别人要取代密歇根的主导地位。。竞争词：A) bid bid 是企图，不能 in auto research and development bid 指一次性的努力或出价，不与 in 某领域搭配表长期地位，下文也无法用 leadership 复现。 E) fleets fleets 是车队，与 leadership 复现不上 车队不是研发领域的地位，与下文 leadership 完全脱节。 F) knots knots 是绳结，词义无关 knots 与研发地位话题无关。",
+      "evidence": "dominance 是 leadership 的同义复现",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "I",
+      "word": "replace",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：desire to ___ 名词宾语，必填动词原形。前文 Michigan's __(29)__ in auto research and development is under attack，别国别州 对密歇根发起冲击的目标，正是 replace（取代）其 leadership——这是被攻击者的逻辑指 向；再呼应 We can't let that happen，密歇根不允许的就是被取代。。竞争词：J) represent represent 表代表，与 attack 逻辑反向 若 represent our leadership（代表我们的领导地位），那是友好支持，与上文 is under attack （被攻击）冲突，逻辑反了。",
+      "evidence": "想取代领导地位才能呼应 under attack",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "N",
+      "word": "sponsor",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：the lead ___ of 名词作 Kowall 同位语。美国议会里 the lead sponsor of a bill 指法案的首席发起人——议员提案的固定身份。 Senator Kowall 正是 Michigan lawmakers have introduced __(28)__ 中那个 introduced （提出）的核心人物，故为 lead sponsor。。竞争词：C) deputy deputy 是副手，与 lead 冲突 lead 表首席/主要，deputy 表副职，两者语义直接矛盾；lead deputy 不是地道表达。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-06-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "lead sponsor of bills 是议会固定表达",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "J",
+      "word": "represent",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：they would ___ a substantial update，情态动词后接动词原形。represent 除了表「代表」，还有「构成、相当于」之义（represent a major change=构 成一次重大变化）；这里说四项法案若通过，将构成对 2013 年法律的重大更新，意为相当 于一次大幅修订，是地道英语。",
+      "evidence": "represent 此处表构成/相当于，搭 update 自然",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "E",
+      "word": "fleets",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：set up on-demand ___ of self-driving cars 必填名词。fleet of cars 就是车队的英文表达；后文 like the one General Motors and Lyft are building 指 GM 和 Lyft 正在打造的网约车车队，是典型的 on-demand fleets of self- driving cars（按需调度的自动驾驶车队）。。竞争词：F) knots knots 是绳结/簇，不指车的集合 knots 虽有「一簇」的引申义，但不与 cars 搭配表车队；on-demand knots of cars 不是英语 表达。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-06-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "fleets of cars 表车队，正合 GM 与 Lyft 业务",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "B",
+      "word": "contrast",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：句首介词 In 后接名词宾语，且需独立成短语。In contrast 是英语里表对比转折的高频固定短语；上一段说密歇根给无人驾驶 Manufacturers would have nearly total freedom to test their self-driving technology on public roads.，本段说加州 proposed far more __(35)__ rules，两州态度针锋相对， 正好用 In contrast 衔接。这也是四级常考的逻辑过渡词。。竞争词：A) bid 无 In bid 固定短语 bid 常用搭配是 in a bid to do（带不定冠词与不定式），不能裸用 In bid, 表对比，逻辑也 不沾。 D) dominance 无 In dominance 固定短语，且语义不对 dominance 指主导地位，不能成为表对比的话语标记。 E) fleets fleets 是车队，无 In fleets 表对比 fleets 不是逻辑词，与 In ___, 的段间衔接结构不搭。 F) knots 无 In knots 这一固定搭配，语义不通 knots 意为结、绳结，没有 In knots 表对比的用法。 G) legislation legislation 是抽象专业名词，不作话语标记 In legislation 表在立法领域，与上文密歇根、本段加州的两州对比无关。 N) sponsor sponsor 是人/赞助人，不能裸入 In ___, 框架 sponsor 是表人名词，不与段首话语标记位置兼容。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-06-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "固定短语 In contrast 直接锁死",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "K",
+      "word": "restrictive",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：far more 后 + rules 前，定形容词比较级。空后定语从句 that would require human drivers to be ready to take the wheel, and ban commercial use of self-driving technology 给出限制性内容（要求人类司机随时接 管、禁止商用）；这正是 restrictive（限制性的）的具体表现。再看 In __(34)__, California, ... proposed far more __(35)__ rules，与上一段密歇根 Manufacturers would have nearly total freedom to test their self-driving technology on public roads. 构成 反差，加州更 restrictive 才符合 contrast。。竞争词：M) significant 义为重要/重大，与 require、ban 的限制性内容无对应 significant rules（重要的规则）听上去通顺，但下文具体说的是 require human drivers to be ready to take the wheel, and ban commercial use，这是在限制无人驾驶，而不是说规则重 要不重要，语义不贴。",
+      "evidence": "与下文 require/ban 同义、与密歇根放宽形成对照",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2019年6月英语四级（第1套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "Today in the United States there are 72,000 centenarians(百岁老人). Worldwide, probably 450,000. If current trends continue, then by 2050 there will be more than a million in the US alone. According to the work of Professor James Vaupel and his co-researchers, 50% of babies born in the US in 2007 have a life expectancy of 104 or more. Broadly the same holds for the UK, Germany, France, Italy and Canada, and for Japan 50% of 2007 babies can expect to live to 107."
+     ],
+     [
+      "B",
+      "Understandably, there are concerns about what this means for public finances given the associated health and pension challenges. These challenges are real, and society urgently needs to address them. But it is also important to look at the wider picture of what happens when so many people live for 100 years. It is a mistake to simply equate longevity(长寿) with issues of old age. Longer lives have implications for all of life, not just the end of it."
+     ],
+     [
+      "C",
+      "Our view is that if many people are living for longer, and are healthier for longer, then this will result in an inevitable redesign of work and life. When people live longer, they are not only older for longer, but also younger for longer. There is some truth in the saying that \"70 is the new 60\" or \"40 the new 30.\" If you age more slowly over a longer time period, then you are in some sense younger for longer."
+     ],
+     [
+      "D",
+      "But the changes go further than that. Take, for instance, the age at which people make commitments such as buying a house, getting married, having children, or starting a career. These are all fundamental commitments that are now occurring later in life. In 1962, 50% of Americans were married by age 21. By 2014, that milestone(里程碑) had shifted to age 29."
+     ],
+     [
+      "E",
+      "While there are numerous factors behind these shifts, one factor is surely a growing realization for the young that they are going to live longer. Options are more valuable the longer they can be held. So if you believe you will live longer, then options become more valuable, and early commitment becomes less attractive. The result is that the commitments that previously characterized the beginning of adulthood are now being delayed, and new patterns of behavior and a new stage of life are emerging for those in their twenties."
+     ],
+     [
+      "F",
+      "Longevity also pushes back the age of retirement, and not only for financial reasons. Yes, unless people are prepared to save a lot more, our calculations suggest that if you are now in your mid-40s, then you are likely to work until your early 70s; and if you are in your early 20s, there is a real chance you will need to work until your late 70s or possibly even into your 80s. But even if people are able to economically support a retirement at 65, over thirty years of potential inactivity is harmful to cognitive(认知的) and emotional vitality. Many people may simply not want to do it."
+     ],
+     [
+      "G",
+      "And yet that does not mean that simply extending our careers is appealing. Just lengthening that second stage of full-time work may secure the financial assets needed for a 100-year life, but such persistent work will inevitably exhaust precious intangible assets such as productive skills, vitality, happiness, and friendship."
+     ],
+     [
+      "H",
+      "The same is true for education. It is impossible that a single shot of education, administered in childhood and early adulthood, will be able to support a sustained, 60-year career. If you factor in the projected rates of technological change, either your skills will become unnecessary, or your industry outdated. That means that everyone will, at some point in their life, have to make a number of major reinvestments in their skills."
+     ],
+     [
+      "I",
+      "It seems likely, then, that the traditional three-stage life will evolve into multiple stages containing two, three, or even more different careers. Each of these stages could potentially be different. In one the focus could be on building financial success and personal achievement, in another on creating a better work/life balance, still another on exploring and understanding options more fully, or becoming an independent producer, yet another on making a social contribution. These stages will span sectors, take people to different cities, and provide foundation for building a wide variety of skills."
+     ],
+     [
+      "J",
+      "Transitions between stages could be marked with sabbaticals(休假) as people find time to rest and recharge their health, re-invest in their relationships, or improve their skills. At times, these breaks and transitions will be self-determined, at others they will be forced as existing roles, firms, or industries cease to exist."
+     ],
+     [
+      "K",
+      "A multi-stage life will have profound changes not just in how you manage your career, but also in your approach to life. An increasingly important skill will be your ability to deal with change and even welcome it. A three-stage life has few transitions, while a multi-stage life has many. That is why being self-aware, investing in broader networks of friends, and being open to new ideas will become even more crucial skills."
+     ],
+     [
+      "L",
+      "These multi-stage lives will create extraordinary variety across groups of people simply because there are so many ways of sequencing the stages. More stages mean more possible sequences."
+     ],
+     [
+      "M",
+      "With this variety will come the end of the close association of age and stage. In a three-stage life, people leave university at the same time and the same age, they tend to start their careers and family at the same age, they proceed through middle management all roughly the same time, and then move into retirement within a few years of each other. In a multi-stage life, you could be an undergraduate at 20, 40, or 60; a manager at 30, 50, or 70; and become an independent producer at any age."
+     ],
+     [
+      "N",
+      "Current life structures, career paths, educational choices, and social norms are out of tune with the emerging reality of longer lifespans. The three-stage life of full-time education, followed by continuous work, and then complete retirement may have worked for our parents or even grandparents, but it is not relevant today. We believe that to focus on longevity as primarily an issue of aging is to miss its full implications. Longevity is not necessarily about being older for longer. It is about living longer, being older later, and being younger longer."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "I",
+      "stmt": "An extended lifespan in the future will allow people to have more careers than now.",
+      "evidence": "It seems likely, then, that the traditional three-stage life will evolve into multiple stages",
+      "method": "锚点：比现在更多的职业；同义改写：An extended lifespan in the future ↔ the traditional three-stage life will evolve into multiple stages 长寿对应人生阶段重排的前提 more careers than now ↔two, three, or even more different careers more=two/three/even more are so many ways of sequencing the stages. More stages mean more possible sequences. 这些多阶段人生将在人群中创造非凡的多样性,因为排列这些阶段的方式有很多。更多的阶段意味着更 多可能的排列。 M) With this variety will come the end of the close association of age and stage. In a three-stage life, people leave university at the same time and the same age, they tend to start their careers and family at the same age, they proceed through middle management all roughly the same time, and then move into retirement within a few years of each other. In a multi-stage life, you could be an undergraduate at 20, 40, or 60; a manager at 30, 50, or 70; and become an independent producer at any age. 随着这种多样性,年龄和阶段之间的密切关联将会终结。在三阶段人生中,人们在同一时间和同一年龄 离开大学,他们往往在同一年龄开始职业生涯和组建家庭,他们大致在同一时间晋升为中层管理者,然后 在彼此相差几年的时间内进入退休。在多阶段人生中,你可以在20岁、40岁或60岁时成为本科生;在30 岁、50岁或70岁时成为管理者;并在任何年龄成为独立生产者。 N) Current life structures, career paths, educational choices, and social norms are out of tune with the emerging reality of longer lifespans. The three-stage life of full-time education, followed by continuous work, and then complete retirement may have worked for our parents or even grandparents, but it is not relevant today. We believe that to focus on longevity as primarily an issue of aging is to miss its full implications. Longevity is not necessarily about being older for longer. It is about living longer, being older later, and being younger longer. 当前的生活结构、职业道路、教育选择和社会规范与更长寿命这一新兴现实不协调。全日制教育、持 续工作然后完全退休的三阶段人生可能适用于我们的父母甚至祖父母,但它在今天不再相关。我们认为, 将长寿主要视为衰老问题是忽视了其全部含义。长寿不一定意味着更长时间地变老。它意味着活得更 久,更晚变老,以及更长时间地保持年轻。 36. An extended lifespan in the future will allow people to have more careers than now. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-06-1/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "G",
+      "stmt": "Just extending one's career may have both positive and negative effects.",
+      "evidence": "Just lengthening that second stage of full-time work may secure the financial assets needed",
+      "method": "锚点：正反两面效应；同义改写：Just extending one's career ↔Just lengthening that second stage of full-time work extending=lengthening、career=full-time work positive ↔may secure the financial assets needed for a 100-year life 财力上的好处=积极效果 negative effects ↔ exhaust precious intangible assets such as productive skills, vitality, happiness, and friendship 耗尽无形资产=消极效果",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "D",
+      "stmt": "Nowadays, many Americans have on average delayed their marriage by some eight years.",
+      "evidence": "In 1962, 50% of Americans were married by age 21. By 2014, that milestone(里程碑) had",
+      "method": "锚点：美国结婚推迟约八年；同义改写：Nowadays, many Americans ↔By 2014, that milestone(里程碑) had shifted to age 29 Nowadays=By 2014 delayed their marriage by some eight years ↔50% of Americans were married by age 21 起点 21 与终点 29 算差 delayed their marriage ↔that milestone(里程碑) had shifted to age 29 shifted=delayed 由于寿命更长,今天的年轻人不再遵循他们父母或祖父母的生活模式。",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "N",
+      "stmt": "Because of their longer lifespan, young people today no longer follow the pattern of life of their parents or grandparents.",
+      "evidence": "The three-stage life of full-time education, followed by continuous work, and then complete",
+      "method": "锚点：不再走父辈祖辈那套；同义改写：Because of their longer lifespan ↔the emerging reality of longer lifespans longer lifespan几乎原样 young people today no longer follow the pattern of life of their parents or grandparents ↔ The three-stage life of full-time education, followed by continuous work, and then complete retirement may have worked for our parents or even grandparents, but it is not relevant today 三阶段人生=父辈祖辈的pattern",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "A",
+      "stmt": "More people will be expected to live over 100 by the mid-21st century.",
+      "evidence": "If current trends continue, then by 2050 there will be more than a million in the US alone.",
+      "method": "锚点：21世纪中叶过百岁人数；同义改写：More people will be expected to live over 100 ↔ by 2050 there will be more than a million in the US alone more than a million=more people by the mid-21st century ↔by 2050 mid-21st=2050 更长的寿命将导致人们的生活方式发生根本性变化。",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "K",
+      "stmt": "A longer life will cause radical changes in people's approach to life.",
+      "evidence": "A multi-stage life will have profound changes not just in how you manage your career, but",
+      "method": "锚点：对待生活的态度发生根本变化；同义改写：A longer life ↔A multi-stage life 长寿与多阶段人生等价 radical changes ↔profound changes radical=profound approach to life ↔your approach to life 原样复现",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "H",
+      "stmt": "Fast technological change makes it necessary for one to constantly upgrade their skills.",
+      "evidence": "If you factor in the projected rates of technological change, either your skills will become",
+      "method": "锚点：技术变化迫使持续升级技能；同义改写：Fast technological change ↔the projected rates of technological change fast=projected rates constantly upgrade their skills ↔make a number of major reinvestments in their skills constantly upgrade=a number of major reinvestments makes it necessary for one to ↔everyone will, at some point in their life, have to 必要性=have to 许多人可能不想提前退休,因为这会损害他们的精神和情感健康。",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "F",
+      "stmt": "Many people may not want to retire early because it would do harm to their mental and emotional well-being.",
+      "evidence": "But even if people are able to economically support a retirement at 65, over thirty years of",
+      "method": "锚点：早退休伤心智情感；同义改写：Many people may not want to retire early ↔Many people may simply not want to do it do it指代retire at 65 do harm to their mental and emotional well-being ↔ over thirty years of potential inactivity is harmful to cognitive(认知的) and emotional vitality harmful=do harm、cognitive=mental",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "M",
+      "stmt": "The close link between age and stage may cease to exist in a multi-stage life.",
+      "evidence": "With this variety will come the end of the close association of age and stage.",
+      "method": "锚点：年龄与阶段不再紧绑；同义改写：close link between age and stage ↔the close association of age and stage link=association cease to exist ↔the end of cease to exist=the end of in a multi-stage life ↔In a multi-stage life 原样复现",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "C",
+      "stmt": "People living a longer and healthier life will have to rearrange their work and life.",
+      "evidence": "Our view is that if many people are living for longer, and are healthier for longer, then this",
+      "method": "锚点：更长更健康的人要重排工作生活；同义改写：People living a longer and healthier life ↔ if many people are living for longer, and are healthier for longer longer+healthier原样落点 rearrange their work and life ↔an inevitable redesign of work and life rearrange=redesign",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
    "id": "2019-06-2",
    "ym": "2019年6月",
    "set": "第2套",
@@ -7168,6 +8726,380 @@ var READ_BANK =  [
    }
   },
   {
+   "id": "2019-12-2",
+   "ym": "2019年12月",
+   "set": "第2套",
+   "theme": "Along with old classics like \"carrots give you night vision\"",
+   "cloze": {
+    "title": "2019年12月英语四级（第2套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "accurate",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "conclusion",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "directly",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "either",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "evaluate",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "explorations",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "flights",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "largely",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "nearby",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "respond",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "slim",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "spread",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "summit",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "vividly",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "vulnerable",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "Finally, some good news about airplane travel. If you are on a plane with a sick passenger, you are unlikely to get sick. That is the",
+      26,
+      "of a new study that looked at how respiratory(呼吸道) viruses",
+      27,
+      "on airplanes. Researchers found that only people who were seated in the same row as a passenger with the flu, for example—or one row in front of or behind that individual—had a high risk of catching the illness. All other passengers had only a very",
+      28,
+      "chance of getting sick, according to the findings. Media reports have not necessarily presented",
+      29,
+      "information about the risk of getting infected on an airplane in the past. Therefore, these new findings should help airplane passengers to feel less",
+      30,
+      "to catching respiratory infections while traveling by air."
+     ],
+     [
+      "Prior to the new study, little was known about the risks of getting",
+      31,
+      "infected by common respiratory viruses, such as the flu or common cold, on an airplane, the researchers said. So, to",
+      32,
+      "the risks of infection, the study team flew on 10 different",
+      33,
+      "in the U.S. during the flu season. The researchers found that passengers sitting within two seats on",
+      34,
+      "side of a person infected with the flu, as well as those sitting one row in front of or behind this individual, had about an 80 percent chance of getting sick. But other passengers were",
+      35,
+      "safe from infection. They had a less than 3 percent chance of catching the flu."
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "B",
+      "word": "conclusion",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：is the ___ of 后单数可数名词。上句 If you are on a plane with a sick passenger, you are unlikely to get sick. 是研究得 出的判断，That is the conclusion of a new study 自然衔接，意为\"这是新研究的结论\"。。竞争词：F) explorations 复数且语义不当 explorations 是复数，不能搭单数 the；且\"探索\"也对不上\"That=上文那句结论\"的指代。 M) summit \"峰会/顶峰\"与研究无关 summit 与\"研究的产物\"风马牛不相及。",
+      "evidence": "That 指代上文论断，正是研究的\"结论\"",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "L",
+      "word": "spread",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语后缺谓语，need 动词原形(一般现在时)。viruses spread 是病毒\"传播/扩散\"的固定表达，与全文\"飞机上呼吸道病毒怎么传播\"主题完 全契合(见 looked at how respiratory(呼吸道) viruses __(27)__ on airplanes)。。竞争词：J) respond 回应≠传播 respond 表\"回应/反应\"，与\"研究病毒在飞机上的扩散方式\"语义错位，且 respond 通常作不及 物动词，后接 to，本句缺少 to。 35 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-12-2/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "病毒\"传播\"的标准动词",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "K",
+      "word": "slim",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：a very + ___ + chance 中前置定语。slim chance 是地道搭配，意为\"机会很小\"，与上句 had a high risk of catching the illness 对比，强调其他乘客感染概率\"非常低\"，与全文主旨\"基本不会被传染\"高度一致。。竞争词：O) vulnerable vulnerable chance 不成立 vulnerable 修饰人或群体，且为\"易受伤害的\"，与 chance 不搭配；它的位置在 30 题。",
+      "evidence": "slim chance=\"机会渺茫\"",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "A",
+      "word": "accurate",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：presented 后形容词修饰 information。have not necessarily presented + ___ information 与下一句 Therefore, these new findings should help airplane passengers to feel less __(30)__ to catching respiratory infections 形成转折：以往媒体并不一定提供\"准确(accurate)\"信息，所以新研究才更有 意义。。竞争词：K) slim 苗条/微小不修饰信息 slim 修饰 chance 表\"渺茫\"，不修饰 information；它更适合 28 题。 O) vulnerable 易受伤害不修饰信息 vulnerable 主语通常是人/系统，且固定搭配 be vulnerable to，留给 30 题。",
+      "evidence": "\"不一定准确\"对应否定语境",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "O",
+      "word": "vulnerable",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：feel less + ___ + to 后形容词。vulnerable to catching respiratory infections 表\"易感染呼吸道疾病\"；feel less vulnerable to 与上句\"以往报道未必准确\"形成转折，呼应主旨 Finally, some good news about airplane travel.——新研究让乘客\"不再那么担心感染\"。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-12-2/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "be vulnerable to=\"易受……影响\"",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "C",
+      "word": "directly",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：动词 getting + ___ + 过去分词 infected。directly\"直接地\"修饰 infected 表\"被(病毒)直接传染\"，符合 little was known about the risks of getting __(31)__ infected by common respiratory viruses 在讨论\"直接被传染的 风险\"的语境。。竞争词：N) vividly 色彩词不修饰\"被感染\" vividly 用于修饰描述/呈现类动作，与\"被感染\"这种客观事件不搭。",
+      "evidence": "\"直接被感染\"贴合方式状语",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "E",
+      "word": "evaluate",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：不定式 to 后必为动词原形。evaluate the risks 是地道搭配，意为\"评估风险\"，正好对应 to __(32)__ the risks of infection, the study team flew on 10 different __(33)__ 表达的研究目的。。竞争词：J) respond 不及物 + 语义错位 respond 通常作不及物动词，搭 respond to，不能直接接 the risks 作宾语；而且\"回应风险\"也 不符合\"研究团队搭航班调查\"的目的语境。 L) spread 传播≠评估 spread 表\"传播\"，主语通常是病毒/消息，搭 to spread the risks 既无固定搭配也不符合\"研究 团队为了 X 而搭飞机调查\"的语义；它更适合 27 题描述病毒\"传播\"。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-12-2/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "\"评估感染风险\"是研究的标准说法",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "G",
+      "word": "flights",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：数词 + 形容词后 → 名词复数。动词 flew on 与 flights 构成 fly on a flight \"乘坐航班\"的常见搭配；研究团队在流感季搭 乘 10 个不同航班做调查，与 to __(32)__ the risks of infection, the study team flew on 10 different __(33)__ 的研究情境完全吻合。。竞争词：B) conclusion 结论无法被\"乘坐\" conclusion 是研究结论，不能跟 flew on 搭配，且后面 That is the __(26)__ of a new study 用 作\"结论\"语境，留到 26 题。 F) explorations 范围过大、与航班语境错位 explorations 多指\"考察/勘探\"，搭配 flew on 10 different explorations 不成立——人是\"乘航 班\"而非\"乘考察\"。 M) summit 峰会与流感研究无关 summit 意为\"顶峰/峰会\"，与 during the flu season 的研究情境无逻辑关联。",
+      "evidence": "\"飞 10 个不同航班\"是唯一通顺解",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "D",
+      "word": "either",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：on ___ side of 固定框架。either + side 是\"两侧\"的标准说法；放回去 within two seats on __(34)__ side of a person infected with the flu 自然表达\"病人两侧两座以内\"，这恰是研究划定的高危范围。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-12-2/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "on either side of=\"两侧\"",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "H",
+      "word": "largely",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：be 与形容词之间填副词作状语。下一句给出 They had a less than 3 percent chance of catching the flu.——感染概率不 到 3%，但并非 0%，所以是\"在很大程度上(largely)安全\"而非\"完全安全\"，与开头主旨 you are unlikely to get sick 也呼应。。竞争词：C) directly \"直接安全\"语义不通 directly\"直接地\"修饰 safe 没有意义；它更适合 31 题\"被直接感染\"的语境。 N) vividly 色彩词修饰描述类动词 vividly\"生动地\"用于修饰描述/表达类动词(如 describe vividly)，修饰 safe 不搭。",
+      "evidence": "\"在很大程度上安全\"匹配数据",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2019年12月英语四级（第2套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "Along with old classics like \"carrots give you night vision\" and \"Santa doesn't bring toys to misbehaving children\", one of the most well-worn phrases of tired parents everywhere is that breakfast is the most important meal of the day. Many of us grow up believing that skipping breakfast is a serious mistake, even if only two thirds of adults in the UK eat breakfast regularly, according to the British Dietetic Association, and around three-quarters of Americans."
+     ],
+     [
+      "B",
+      "\"The body uses a lot of energy stores for growth and repair through the night,\" explains diet specialist Sarah Elder. \"Eating a balanced breakfast helps to up our energy, as well as make up for protein and calcium used throughout the night.\" But there's widespread disagreement over whether breakfast should keep its top spot in the hierarchy(等级) of meals. There have been concerns around the sugar content of cereal and the food industry's involvement in pro-breakfast research—and even one claim from an academic that breakfast is \"dangerous\"."
+     ],
+     [
+      "C",
+      "What's the reality? Is breakfast a necessary start to the day or a marketing tactic by cereal companies? The most researched aspect of breakfast (and breakfast-skipping) has been its links to obesity. Scientists have different theories as to why there's a relationship between the two. In one US study that analysed the health data of 50,000 people over seven years, researchers found that those who made breakfast the largest meal of the day were more likely to have a lower body mass index (BMI) than those who ate a large lunch or dinner. The researchers argued that breakfast helps reduce daily calorie intake and improve the quality of our diet—since breakfast foods are often higher in fibre and nutrients."
+     ],
+     [
+      "D",
+      "But as with any study of this kind, it was unclear if that was the cause—or if breakfast-skippers were just more likely to be overweight to begin with. To find out, researchers designed a study in which 52 obese women took part in a 12-week weight loss programme. All had the same number of calories over the day, but half had breakfast, while the other half did not. What they found was that it wasn't breakfast itself that caused the participants to lose weight: it was changing their normal routine."
+     ],
+     [
+      "E",
+      "If breakfast alone isn't a guarantee of weight loss, why is there a link between obesity and breakfast-skipping? Alexandra Johnstone, professor of appetite research at the University of Aberdeen, argues that it may simply be because breakfast-skippers have been found to be less knowledgeable about nutrition and health. \"There are a lot of studies on the relationship between breakfast eating and possible health outcomes, but this may be because those who eat breakfast choose to habitually have health-enhancing behaviours such as regular exercise and not smoking,\" she says."
+     ],
+     [
+      "F",
+      "A 2016 review of 10 studies looking into the relationship between breakfast and weight management concluded there is \"limited evidence\" supporting or refuting(反驳) the argument that breakfast influences weight or food intake, and more evidence is required before breakfast recommendations can be used to help prevent obesity."
+     ],
+     [
+      "G",
+      "Researchers from the University of Surrey and University of Aberdeen are halfway through research looking into the mechanisms behind how the time we eat influences body weight. Early findings suggest that a bigger breakfast is beneficial to weight control. Breakfast has been found to affect more than just weight. Skipping breakfast has been associated with a 27% increased risk of heart disease, a 21% higher risk of type 2 diabetes in men, and a 20% higher risk of type 2 diabetes in women. One reason may be breakfast's nutritional value partly because cereal is fortified(增加营养价值) with vitamins. In one study on the breakfast habits of 1,600 young people in the UK, researchers found that the fibre and micronutrient intake was better in those who had breakfast regularly. There have been similar findings in Australia, Brazil, Canada and the US."
+     ],
+     [
+      "H",
+      "Breakfast is also associated with improved brain function, including concentration and language use. A review of 54 studies found that eating breakfast can improve memory, though the effects on other brain functions were inconclusive. However, one of the review's researchers, Mary Beth Spitznagel, says there is \"reasonable\" evidence breakfast does improve concentration—there just needs to be more research. \"Looking at studies that tested concentration the number of studies showing a benefit was exactly the same as the number that found no benefit,\" she says. \"And no studies found that eating breakfast was bad for concentration.\""
+     ],
+     [
+      "I",
+      "What's most important, some argue, is what we eat for breakfast. High-protein breakfasts have been found particularly effective in reducing the longing for food and consumption later in the day, according to research by the Australian Commonwealth Scientific and Industrial Research Organisation. While cereal remains a firm favourite among breakfast consumers in the UK and US, a recent investigation into the sugar content of 'adult' breakfast cereals found that \"some cereals contain more than three-quarters of the recommended daily amount of free sugars in each portion, and sugar was the second or third highest ingredient in cereals.\""
+     ],
+     [
+      "J",
+      "But some research suggests if we're going to eat sugary foods, it's best to do it early. One study recruited 200 obese adults to take part in a 16-week-long diet, where half added dessert to their breakfast, and half didn't. Those who added dessert lost an average of 40 pounds more—however, the study was unable to show the long-term effects. A review of 54 studies found that there is no consensus yet on what type of breakfast is healthier, and concluded that the type of breakfast doesn't matter as much as simply eating something."
+     ],
+     [
+      "K",
+      "While there's no conclusive evidence on exactly what we should be eating and when, the consensus is that we should listen to our own bodies and eat when we're hungry. \"Breakfast is most important for people who are hungry when they wake up,\" Johnstone says. \"Each body starts the day differently—and those individual differences need to be researched more closely,\" Spitznagel says. \"A balanced breakfast is really helpful, but getting regular meals throughout the day is more important to leave blood sugar stable through the day, which helps control weight and hunger levels,\" says Elder. \"Breakfast isn't the only meal we should be getting right.\""
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "E",
+      "stmt": "According to one professor, obesity is related to a lack of basic awareness of nutrition and health.",
+      "evidence": "Alexandra Johnstone, professor of appetite research at the University of Aberdeen, argues that",
+      "method": "锚点：一位教授+营养健康知识不足；同义改写：According to one professor ↔ Alexandra Johnstone, professor of appetite research at the University of Aberdeen 教授身份原样复现 a lack of basic awareness of nutrition and health ↔ less knowledgeable about nutrition and health 缺失类名词化",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "I",
+      "stmt": "Some scientists claim that people should consume the right kind of food at breakfast.",
+      "evidence": "What's most important, some argue, is what we eat for breakfast.",
+      "method": "锚点：吃对种类的早餐食物；同义改写：Some scientists claim ↔some argue 言说动词同义 the right kind of food at breakfast ↔what we eat for breakfast 种类问题两种说法",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "B",
+      "stmt": "Opinions differ as to whether breakfast is the most important meal of the day.",
+      "evidence": "But there's widespread disagreement over whether breakfast should keep its top spot in the",
+      "method": "锚点：早餐是否最重要的争议；同义改写：Opinions differ ↔widespread disagreement 分歧的两种说法 the most important meal of the day ↔keep its top spot in the hierarchy(等级) of meals 等级顶端与最重要同义",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "G",
+      "stmt": "It has been found that not eating breakfast is related to the incidence of certain diseases in some countries.",
+      "evidence": "Skipping breakfast has been associated with a 27% increased risk of heart disease, a 21%",
+      "method": "锚点：不吃早餐与某些国家疾病发病率挂钩；同义改写：not eating breakfast ↔Skipping breakfast 不做某事两种说法 the incidence of certain diseases ↔ 27% increased risk of heart disease, a 21% higher risk of type 2 diabetes in men, and a 20% higher risk of type 2 diabetes in women 上位词打包具体病种 in some countries ↔similar findings in Australia, Brazil, Canada and the US 上位短语打包国名列表",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "D",
+      "stmt": "Researchers found it was a change in eating habits rather than breakfast itself that induced weight loss.",
+      "evidence": "What they found was that it wasn't breakfast itself that caused the participants to lose weight:",
+      "method": "锚点：改变进食习惯而非早餐本身致瘦；同义改写：a change in eating habits rather than breakfast itself ↔ it wasn't breakfast itself that caused the participants to lose weight: it was changing their normal routine 对比结构等值 induced weight loss ↔caused the participants to lose weight 致使类动词同义",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "J",
+      "stmt": "To keep oneself healthy, eating breakfast is more important than choosing what to eat.",
+      "evidence": "A review of 54 studies found that there is no consensus yet on what type of breakfast",
+      "method": "锚点：吃早餐比挑早餐更重要；同义改写：eating breakfast is more important than choosing what to eat ↔ the type of breakfast doesn't matter as much as simply eating something 比较句的反向同义 To keep oneself healthy ↔there is no consensus yet on what type of breakfast is healthier 健康话题的上下文呼应 41. To keep oneself healthy, eating breakfast is more important than choosing what to eat. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2019-12-2/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "A",
+      "stmt": "It is widely considered wrong not to eat breakfast.",
+      "evidence": "Many of us grow up believing that skipping breakfast is a serious mistake, even if only two",
+      "method": "锚点：普遍认为不吃早餐是错的；同义改写：widely considered ↔Many of us grow up believing 普遍认知两种说法 wrong not to eat breakfast ↔skipping breakfast is a serious mistake 错误评价的同义改写",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "F",
+      "stmt": "More research is needed to prove that breakfast is related to weight loss or food intake.",
+      "evidence": "A 2016 review of 10 studies looking into the relationship between breakfast and weight",
+      "method": "锚点：需要更多研究证明早餐与减重或进食量关系；同义改写：More research is needed ↔more evidence is required 研究证据同义改写 breakfast is related to weight loss or food intake ↔breakfast influences weight or food intake 关联与影响同义",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "C",
+      "stmt": "People who prioritise breakfasts tend to have lower calorie but higher nutritional intake.",
+      "evidence": "The researchers argued that breakfast helps reduce daily calorie intake and improve the",
+      "method": "锚点：看重早餐者热量低但营养高；同义改写：People who prioritise breakfasts ↔those who made breakfast the largest meal of the day 看重早餐的同义说法 lower calorie ↔reduce daily calorie intake 热量减少的形容词与动词对齐 higher nutritional intake ↔ improve the quality of our diet—since breakfast foods are often higher in fibre and nutrients 营养增加的形容词与动词对齐",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "H",
+      "stmt": "Many studies reveal that eating breakfast helps people memorise and concentrate.",
+      "evidence": "A review of 54 studies found that eating breakfast can improve memory, though the effects on",
+      "method": "锚点：多项研究：早餐助记忆与注意力；同义改写：Many studies reveal ↔A review of 54 studies found 上位规模词加发现动词同义 helps people memorise ↔eating breakfast can improve memory 名词到动词改写 concentrate ↔improve concentration 名词到动词改写",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
    "id": "2019-12-3",
    "ym": "2019年12月",
    "set": "第3套",
@@ -7549,6 +9481,1176 @@ var READ_BANK =  [
       "stmt": "Park Yeon Soo, who envisioned Songdo, feels a parental connection with the city.",
       "evidence": "依据 C 段 “He considers Songdo his baby.” 定位。",
       "method": "依据 C 段 “He considers Songdo his baby.” 定位。题干中 “feels a parental connection with the city” 与该句构成同义替换，“parental connection” 对应 “his baby”，表示朴渊秀将松岛视作自己的孩子。C 段还提到 “Park Yeon Soo conceived this city of the future back in 1986.”，其中 “conceived” 对应题干 “envisioned”，进一步说明他构想并孕育了这座城市。其他选项均未出现朴渊秀与松岛亲子般关系的表述，属于无中生有或张冠李戴。本题以词汇辨析为主，无特殊语法结构。",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "2020-07-1",
+   "ym": "2020年7月",
+   "set": "第1套",
+   "theme": "Why do so many Americans eat tons of processed food, the stu",
+   "cloze": {
+    "title": "2020年7月英语四级（第1套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "accessible",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "accounted",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "adaptation",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "appropriately",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "considerable",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "effective",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "ladder",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "misread",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "nomination",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "overlooked",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "promoting",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "senior",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "submission",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "suggesting",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "thankfully",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "\"Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be",
+      26,
+      "to all.\"科学与日常生活不能也不应该被分开。\"这是英国开创性科学家罗莎琳德·富兰克林说过的话，她坚信对科学的追求应该让所有人都能接触到。"
+     ],
+     [
+      "As a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DNA were sadly",
+      27,
+      "in her lifetime.作为一位在20世纪上半叶工作的女性，富兰克林对我们这个时代一些最伟大的科学发现（包括DNA结构）所做的贡献在她有生之年遗憾地被忽视了。"
+     ],
+     [
+      "More than 60 years after Franklin's death, we are",
+      28,
+      "living in a different world, where women play an important part in every echelon(阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and",
+      29,
+      "gender equality.在富兰克林去世60多年后，我们值得庆幸地生活在一个不同的世界里，女性在我们社会的各个阶层都发挥着重要作用——尤其是在科学、创新、高等教育和研究领域。在推进和促进性别平等方面，英国大学是世界领先者。"
+     ],
+     [
+      "In the past decade, we have seen a",
+      30,
+      "increase in England in the number of women accepted on to full-time undergraduate degrees in science, technology, engineering and maths (Stem subjects). And in the last academic year, women",
+      31,
+      "for more than half of all Stem postgraduates at UK universities.在过去十年里，我们看到英格兰被科学、技术、工程和数学（Stem学科）全日制本科学位录取的女性人数大幅增加。在上一学年，女性占英国大学所有Stem研究生的一半以上。"
+     ],
+     [
+      "Data shows us the",
+      32,
+      "to success gets harder for women to climb the further up they go. Although women make up the majority of undergraduates in our universities, just under half of academic staff are female. At",
+      33,
+      "levels, only a quarter of professors are women, and black women make up less than 2% of all female academic staff.数据显示，女性越往上爬，通往成功的阶梯就越难攀登。尽管女性占我们大学本科生的大多数，但只有不到一半的学术人员是女性。在高级职位上,只有四分之一的教授是女性，而黑人女性在所有女性学术人员中所占比例不到2%。"
+     ],
+     [
+      "There are also stark differences in pay across grades. The gender pay gap based on median salaries across the sector in 2016-2017 was 13.7%,",
+      34,
+      "there is still some way to go to ensure women are rising through the ranks to higher grade positions and being paid",
+      35,
+      ".不同级别之间的薪酬差异也很明显。2016-2017年该行业基于中位数工资的性别薪酬差距为13.7%，这表明要确保女性晋升到更高级别的职位并获得相应的报酬，还有一段路要走。"
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "A",
+      "word": "accessible",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：be 动词 + 空 + to all，典型表语形容词位。前句引语 \"Science and everyday life cannot and should not be separated.\" 强调科学 不该脱离日常生活，自然推出科学的探索应「人人能够参与/接触」，accessible 与 to all 构成固定搭配，意思精准。。竞争词：E) considerable 义为「相当大的」，与 to all 不搭配，逻辑也不通 considerable 修饰程度/数量，不说 considerable to all；且「科学的追求对所有人是相当大 的」根本不成句。 F) effective 义为「有效的」，不与 to all 形成自然搭配 effective 一般搭 for / against / in doing，说 the pursuit should be effective to all 既别扭也 偏题——本句要谈的不是「有效」而是「向所有人开放」。 L) senior 义为「高级的」，与「人人」相反 senior to sb 虽能搭配，但意为「比某人级别高」，与「面向所有人」语义完全相反；且 senior 留给 33 题的「senior levels」更贴。",
+      "evidence": "be accessible to all = 「人人可参与」契合 Franklin 的科学观",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "J",
+      "word": "overlooked",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：were 后缺表语，且 sadly 修饰，需要过去分词作被动。Franklin 是 DNA 结构发现的重要贡献者却长期未被承认；overlooked「被忽视」精准捕捉 这一史实，且与下文 we are __(28)__ living in a different world 的转折逻辑「过去被忽视 ——如今境况变好」环环相扣。。竞争词：H) misread 义为「误读、被错误理解」，偏离史实 misread 强调「读错、误解」，但 Franklin 的问题不是贡献被「误读」，而是根本没被承认/记 得；与 sadly 的情绪虽都偏负面，但语义指向不同。",
+      "evidence": "「贡献被忽视」与下一段「幸而我们今天活在不同世界」呼应",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "O",
+      "word": "thankfully",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：be 与现在分词之间，只能塞副词。本句对比的是 Franklin's contributions … were sadly __(27)__ in her lifetime 那种「可惜 被忽视」的旧时代，到了今天「女性已能在各阶层发挥作用」。作者对这种转变持庆幸态 度，thankfully「幸亏、值得庆幸地」正好对上这一情绪。。竞争词：D) appropriately 意思是「恰当地」，与「活在不同世界」语义不搭 appropriately 修饰动作，强调「做得合适」；说 we are appropriately living in a different world（我们恰当地活在一个不同的世界）逻辑不通。它更适合修饰「报酬/做法」，留给 35 题。",
+      "evidence": "评注性副词，与「不同于过去的世界」语义对接",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "K",
+      "word": "promoting",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：and 并列 advancing 后，要填同为现在分词形式的动词。promote「推动、促进」与 gender equality 搭配是公共议题文中的标配（promote equality），与前面的 advancing 构成同义递进，强化「英国高校在推进性别平等上是世界 领跑者」。。竞争词：N) suggesting 义为「暗示」，与「推动」语义层次不对 suggest gender equality「暗示性别平等」逻辑不通，suggest 后更常接 that 从句或 doing； 此处与 advancing 并列要求的是一个「积极促进」的动作，suggesting 偏弱、偏间接。",
+      "evidence": "promote gender equality 是英文里高频固定搭配",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "E",
+      "word": "considerable",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：冠词 a 与名词 increase 之间，是定语形容词位。本段是数据/事实段，要描写 STEM 女性本科生录取人数过去十年的「大幅」增长， considerable 修饰 increase 是固定高频搭配（a considerable increase = 相当大的增 长），与下一句「女性研究生占 STEM 半数以上」相互佐证。。竞争词：F) effective 义为「有效的」，不修饰增长的「幅度」 an effective increase 不是地道搭配；effective 强调效果是否到位，而本句要说的是增长「大不 大」，错位。effective 更适合修饰措施/政策。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "「相当大的增长」是描述数据上涨最常用的搭配",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "B",
+      "word": "accounted",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语 women 后缺谓语 + for 的搭配信号。women __(31)__ for more than half of all Stem postgraduates 表达「女性占 STEM 研 究生半数以上」，account for 是「占（比例/数量）」的固定搭配；过去时 accounted 也 匹配 in the last academic year 的时间状语。。竞争词：H) misread 义为「误读」，与「占半数」语义南辕北辙 misread for 不是固定搭配；说「女性误读了一半研究生」更是语义荒谬。 K) promoting 现在分词形态不能独立作过去时谓语 promoting 是 -ing 形式，要作谓语需 are/were promoting；这里没助动词，形态不对；且 promoting for 不是搭配。 N) suggesting 同样是 -ing 形式，无助动词无法作谓语 suggesting 形态与 promoting 同理；且 suggest 的常见结构是 suggest that / suggest doing，与 for 不构成习惯搭配。",
+      "evidence": "account for 「占（比例）」与「过半」精准匹配",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "G",
+      "word": "ladder",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：定冠词 the 后 + 后接介词短语，必填名词。句中 gets harder for women to climb the further up they go 用了 climb（爬）和 the further up（越往上）这两个动作/方位词，需要一个能被「爬」和「越往上」修饰的具体名 词；ladder「（事业晋升的）阶梯」恰好和 climb the ladder（攀登事业阶梯）构成习语搭 配，比喻女性在职业晋升中越往上越难。。竞争词：C) adaptation 义为「改编/适应」，与 climb 搭配不成立 adaptation 是抽象名词，不能被「爬、越往上」修饰，也和「通往成功」的语境没有逻辑 关联。 I) nomination 义为「提名」，不能被「攀爬」 nomination 指被推荐为候选人，是单点动作，不存在「越往上越难爬」这种动态过程。 M) submission 义为「提交/屈服」，与「通往成功」语义相反 submission 表「屈服、顺从」时带消极色彩，且不能 climb；表「提交（论文/作业）」时也与 「成功之路」对不上。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "与 climb、the further up 形成形象化搭配「爬阶梯」",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "L",
+      "word": "senior",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：介词 At 后 + 名词 levels 前，是定语形容词位。句子说 At __(33)__ levels, only a quarter of professors are women，是承接上一句「越 往上越难爬」的论据：在「高级 senior 职位」上，女性教授只占四分之一。senior levels （高级别岗位）是固定搭配，与「教授」「学术高层」呼应。。竞争词：E) considerable 义为「相当大的」，修饰 levels 语义空洞 at considerable levels 不是常见搭配，也表达不出「最高层」的语义；与「教授仅四分之一为 女性」这一具体层级数据对不上。 F) effective 义为「有效的」，与 levels 搭配偏题 at effective levels 一般指「在有效（达标）的水平上」，与本句要表达的「在高级别岗位」逻 辑完全错位。",
+      "evidence": "与 professors（教授）形成「高级 / 资深职位」语境",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "N",
+      "word": "suggesting",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：逗号后接独立成分 + there is，是现在分词作伴随状语。suggesting 「表明、暗示」连接前句「薪酬差距 13.7%」这一数据与后句「在确保女性晋 升和同酬上仍有相当长的路要走」的结论，是数据 + 推论的最佳过渡。",
+      "evidence": "用数据「表明 / 暗示」结论，是论说文标准搭桥词",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "D",
+      "word": "appropriately",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：动词被动 being paid 后，再补一个状语副词。appropriately 「恰当地、合宜地」用来修饰「报酬」时，指向「与劳动/地位相称的报酬」 ——和上文 13.7% 的性别薪酬差距正反呼应：要让女性「以恰当方式获得报酬」就是缩小 这一差距。 W O R D B A N K · 词库分类表 15 个候选词 · 词性与词义 选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。 下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干 扰词。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） A) accessible 形容词 可接近的、人人可参与的（常搭 be accessible to sb） 用于第 26 空 B) accounted 动词 account 的过去式/过去分词；account for 意 为「占（比例）/解释」 用于第 31 空 C) adaptation 名词 改编、适应 干扰词 · 未选用 D) appropriately 副词 恰当地、合宜地 用于第 35 空 E) considerable 形容词 相当大的、可观的 用于第 30 空 F) effective 形容词 有效的；生效的 干扰词 · 未选用 G) ladder 名词 梯子；（事业/晋升的）阶梯 用于第 32 空 H) misread 动词 误读、错误理解 干扰词 · 未选用 I) nomination 名词 提名、任命 干扰词 · 未选用 J) overlooked 动词 形容词 overlook 的过去式/过去分词；忽视、未被注 意到 用于第 27 空 K) promoting 动词 名词 promote 的动名词/现在分词；推动、促进 用于第 29 空 L) senior 形容词 名词 高级的、资深的；上级 用于第 33 空 M) submission 名词 提交（物）；屈服 干扰词 · 未选用 N) suggesting 动词 suggest 的现在分词；表明、暗示 用于第 34 空 O) thankfully 副词 幸亏、值得庆幸地（评注性副词） 用于第 28 空 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 全文主旨 英国高校在推进性别平等上的进展与差距 本文以英国科学家 Rosalind Franklin 的境遇切入，引出当下英国高校在 STEM 领域推动性别平 等所取得的进展（女生本科与研究生录取人数上升），但同时指出越往高层走，女性比例越 低、薪酬差距依然明显，整体定调是「有进步、仍需努力」。开篇 \"Science and everyday life cannot and should not be separated.\" 与 UK universities are world leaders when it comes to advancing and __(29)__ gender equality. 一起把话题锁死在『科学界 / 高校 / 性别平等』。 D I S T R A C T O R S · 干扰词复盘 这 5 个词始终没被任何空选用 词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该 填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。 C) adaptation 最像 32 题的答案：同为名词、与「成功」也沾点边 在 Data shows us the __(32)__ to success 中，考生若不查搭配，可能觉得「适应 → 成功」也讲得 通；但 adaptation 既不能 climb 也不会被 the further up they go 修饰；识破方法是看空附近有没 有动作画面词（climb），有就锁形象化名词 ladder。 F) effective 最像 30 题的答案：同为形容词，又是常见褒义词 在 a __(30)__ increase in England 中考生易把「有效的增长」当合理；但 a effective increase 不是 地道搭配，effective 修饰的是「举措/方法」是否到位，不是「数量」是否大。识破诀窍：描述涨 幅必从程度光谱（considerable/significant/sharp）里选。 H) misread 最像 27 题的答案：同为过去分词、感情色彩也偏负 在 were sadly __(27)__ in her lifetime 中，考生易因「Franklin 长期被误解」的常识自动联想 misread；但「贡献被误读」与下文「如今活在不同世界」的转折对不上，正确的转折面是「被忽 视 → 被记得」，所以是 overlooked 而非 misread。 I) nomination 最像 32 题或 26 题的备用名词陷阱 nomination 词义是「提名」，常出现在「奖项/院士」相关语境；考生若联想 Franklin 「被低估、 应获诺奖」的轶事可能心痒选它，但本文核心讨论的是「晋升阶梯」与「面向所有人开放」， nomination 与两者都不沾边。识破诀窍：回到本段中心句看主题。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） M) submission 最像 32 题的「成功之路」名词陷阱 submission 形似「努力 / 投稿」之意，考生看到 the __(32)__ to success 时可能联想「向成功提 交」，但 submission 主要义项是「屈服 / 提交」，与「越往上爬越难」的画面对不上；识破方法 仍是看 climb / the further up 这种动作画面词。 S E N T E N C E I N S I G H T S · 句子精讲 7 句真题句逐层精讲 下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲 解与真题高频词。点击句子进入完整解析。 More than 60 years after Franklin's death, we are thankfully living in a different world, where women play an important part in every echelon(阶层) of our society —not least in science, innovation, higher education and research. 第3段，第1句 UK universities are world leaders when it comes to advancing and promoting gender equality. 第3段，第2句 And in the last academic year, women accounted for more than half of all Stem postgraduates at UK universities. 第4段，第2句 Data shows us the ladder to success gets harder for women to climb the further up they go. 第5段，第1句 Although women make up the majority of undergraduates in our universities, just under half of academic staff are female. 第5段，第2句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） At senior levels, only a quarter of professors are women, and black women make up less than 2% of all female academic staff. 第5段，第3句 The gender pay gap based on median salaries across the sector in 2016-2017 was 13.7%, suggesting there is still some way to go to ensure women are rising through the ranks to higher grade positions and being paid appropriately. 第6段，第2句 H I G H - F R E Q U E N C Y · 真题高频词 本篇出现的 33 个英语四级真题高频词 下列单词既在本篇英文短文中出现，又是 英语四级 历年真题的高频词（在该考试真题中 出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看 该词的释义、音标、词形与真题例句。 academic B2 adj. 学术的 本篇3 次 · 真题 69 句 gender B1 n. 性别（社会与文化层面） 本篇2 次 · 真题 71 句 staff B1 n. 全体员工 本篇2 次 · 真题 43 句 female A2 adj. 女性的 本篇2 次 · 真题 37 句 undergraduate B2 n. 大学本科生 本篇2 次 · 真题 9 句 less A1 det. 较少的 本篇1 次 · 真题 224 句 professor B1 n. 教授（大学教师的最高职称） 本篇1 次 · 真题 105 句 decade B1 n. 十年 本篇1 次 · 真题 99 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） base A2 n. 基础 本篇1 次 · 真题 95 句 least A2 det. 最少的 本篇1 次 · 真题 84 句 data B1 n. 数据 本篇1 次 · 真题 73 句 account A2 n. 账户 本篇1 次 · 真题 61 句 ensure B2 v. 确保 本篇1 次 · 真题 54 句 innovation B2 n. 创新;革新(指行为或过程) 本篇1 次 · 真题 50 句 promote B2 v. 促进 本篇1 次 · 真题 47 句 scientific B1 adj. 科学的 本篇1 次 · 真题 47 句 further B1 adv. 更远地 本篇1 次 · 真题 41 句 majority B2 n. 大多数，大部分 本篇1 次 · 真题 40 句 engineering B1 n. 工程学 本篇1 次 · 真题 33 句 advance B1 v. 前进 本篇1 次 · 真题 31 句 gap B1 n. 间隙 本篇1 次 · 真题 28 句 senior B1 adj. 级别高的 本篇1 次 · 真题 25 句 salary B1 n. 薪水，工资（通常指按月发放的固定报酬） 本篇1 次 · 真题 21 句 contribution B2 n. 贡献 本篇1 次 · 真题 20 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） structure B1 n. 结构 本篇1 次 · 真题 20 句 sector B2 n. （经济或商业的）部门，行业 本篇1 次 · 真题 15 句 pursuit B2 n. 追求 本篇1 次 · 真题 14 句 rank B2 n. 等级 本篇1 次 · 真题 14 句 accessible B2 adj. 可到达的 本篇1 次 · 真题 13 句 lifetime B1 n. 一生，终生 本篇1 次 · 真题 13 句 overlook B2 v. 忽略，没注意到 本篇1 次 · 真题 12 句 equality B2 n. 平等 本篇1 次 · 真题 11 句 considerable B2 adj. 相当大的 本篇1 次 · 真题 9 句 V O C A B U L A R Y · 词汇难度分布 全文 119 词按 CEFR 难度累积覆盖 带空短文去重后共 119 个单词，按欧框 CEFR 等级统计。每根柱表示「该等级及以下」 的累积占比（CDF），最右一柱为 100%。B2 以上（C1/C2）为高阶词，本篇共 3 个 · 约 3%。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 43% A1 及以下 65% A2 及以下 80% B1 及以下 97% B2 及以下 100% C1 及以下 100% C2 及以下 每柱为「按 CEFR 等级及以下」的累积覆盖率（CDF）· 数据为全文去重词 119 个 · 末柱为 100% 去重总词数 119 B2 以上难词 3% B1 及以下覆盖 80% 英语四级 2020年7月·第1套 · 全卷构成 Part I 写作 题目解析 → Part II 听力 题目解析 → Part III Section A 完形填空（选词填空） 本题 Part III Section B 长篇阅读（信息匹配） 题目解析 → Part III Section C (1) 阅读理解（四选一） 题目解析 → Part III Section C (2) 阅读理解（四选一） 题目解析 → Part IV 汉译英（段落翻译） 题目解析 → 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "「被恰当地支付」= 同工同酬，正好对应同薪议题",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2020年7月英语四级（第1套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "Why do so many Americans eat tons of processed food, the stuff that is correctly called junk(垃圾) and should really carry warning labels?"
+     ],
+     [
+      "B",
+      "It's not because fresh ingredients are hard to come by. Supermarkets offer more variety than ever, and there are over four times as many farmers markets in the US as there were 20 years ago. Nor is it for lack of available information. There are plenty of recipes(食谱), how-to videos and cooking classes available to anyone who has a computer, smartphone or television. If anything, the information is overwhelming."
+     ],
+     [
+      "C",
+      "And yet we aren't cooking. If you eat three meals a day and behave like most Americans, you probably get at least a third of your daily calories(卡路里) outside the home. Nearly two-thirds of us grab fast food once a week, and we get almost 25% of our daily calories from snacks. So we're eating out or taking in, and we don't sit down—or we do, but we hurry."
+     ],
+     [
+      "D",
+      "Shouldn't preparing—and consuming—food be a source of comfort, pride, health, well-being, relaxation, sociability? Something that connects us to other humans? Why would we want to outsource(外包) this basic task, especially when outsourcing it is so harmful?"
+     ],
+     [
+      "E",
+      "When I talk about cooking, I'm not talking about creating elaborate dinner parties or three-day science projects. I'm talking about simple, easy, everyday meals. My mission is to encourage green hands and those lacking time or memory to feed themselves. That means we need modest, realistic expectations, and we need to teach people to cook food that's good enough to share with family and friends."
+     ],
+     [
+      "F",
+      "Perhaps a return to real cooking needn't be far off. A recent Harris poll revealed that 79% of Americans say they enjoy cooking and 30% \"love it\"; 14% admit to not enjoying kitchen work and just 7% won't go near the stove at all. But this doesn't necessarily translate to real cooking, and the result of this survey shouldn't surprise anyone: 52% of those 65 or older cook at home five or more times per week; only a third of young people do."
+     ],
+     [
+      "G",
+      "Back in the 1950s most of us grew up in households where Mom cooked virtually every night. The intention to put a home-cooked meal on the table was pretty much universal. Most people couldn't afford to do otherwise."
+     ],
+     [
+      "H",
+      "Although frozen dinners were invented in the '40s, their popularity didn't boom until televisions became popular a decade or so later. Since then, packaged, pre-prepared meals have been what's for dinner. The microwave and fast-food chains were the biggest catalysts(催化剂), but the big food companies—which want to sell anything except the raw ingredients that go into cooking—made the home cook an endangered species."
+     ],
+     [
+      "I",
+      "Still, I find it strange that only a third of young people report preparing meals at home regularly. Isn't this the same crowd that rails against processed junk and champions craft cooking? And isn't this the generation who say they're concerned about their health and the well-being of the planet? If these are truly the values of many young people, then their behavior doesn't match their beliefs."
+     ],
+     [
+      "J",
+      "There have been half-hearted but well-publicized efforts by some food companies to reduce calories in their processed foods, but the Standard American Diet is still the polar opposite of the healthy, mostly plant-based diet that just about every expert says we should be eating. Considering that the government's standards are not nearly ambitious enough, the picture is clear: by not cooking at home, we're not eating the right things, and the consequences are hard to overstate."
+     ],
+     [
+      "K",
+      "To help quantify(量化) the costs of a poor diet, I recently tried to estimate this impact in terms of a most famous food, the burger(汉堡包). I concluded that the profit from burgers is more than offset by the damage they cause in health problems and environmental harm."
+     ],
+     [
+      "L",
+      "Cooking real food is the best defense—not to mention that any meal you're likely to eat at home contains about 200 fewer calories than one you would eat in a restaurant."
+     ],
+     [
+      "M",
+      "To those Americans for whom money is a concern, my advice is simple: Buy what you can afford, and cook it yourself. The common prescription is to primarily shop the grocery store, since that's where fresh produce, meat and seafood, and dairy are. And to save money and still eat well you don't need local, organic ingredients; all you need is real food. I'm not saying local food isn't better; it is. But there is plenty of decent food in the grocery stores."
+     ],
+     [
+      "N",
+      "The other sections you should get to know are the frozen foods and the canned goods. Frozen produce is still produce; canned tomatoes are still tomatoes. Just make sure you're getting real food without tons of added salt or sugar. Ask yourself, would Grandma consider this food? Does it look like something that might occur in nature? It's pretty much common sense: you want to buy food, not unidentifiable foodlike objects."
+     ],
+     [
+      "O",
+      "You don't have to hit the grocery store daily, nor do you need an abundance of skill. Since fewer than half of Americans say they cook at an intermediate level and only 20% describe their cooking skills as advanced, the crisis is one of confidence. And the only remedy for that is practice. There's nothing mysterious about cooking the evening meal. You just have to do a little thinking ahead and redefine what qualifies as dinner. Like any skill, cooking gets easier as you do it more: every time you cook, you advance your level of skills. Someday you won't even need recipes. My advice is that you not pay attention to the number of steps and ingredients, because they can be deceiving."
+     ],
+     [
+      "P",
+      "Time, I realize, is the biggest obstacle to cooking for most people. You must adjust your priorities to find time to cook. For instance, you can move a TV to the kitchen and watch your favorite shows while you're standing at the sink. No one is asking you to give up activities you like, but if you're watching food shows on TV, try cooking instead."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "D",
+      "stmt": "Cooking benefits people in many ways and enables them to connect with one another.",
+      "evidence": "Shouldn't preparing—and consuming—food be a source of comfort, pride, health, well-being,",
+      "method": "锚点：做饭让人受益并彼此连接；同义改写：Cooking benefits people in many ways ↔ Shouldn't preparing—and consuming—food be a source of comfort, pride, health, well-being, relaxation, sociability? 列举换概括 enables them to connect with one another ↔Something that connects us to other humans 同根词替换加彼此的同义 O) You don't have to hit the grocery store daily, nor do you need an abundance of skill. Since fewer than half of Americans say they cook at an intermediate level and only 20% describe their cooking skills as advanced, the crisis is one of confidence. And the only remedy for that is practice. There's nothing mysterious about cooking the evening meal. You just have to do a little thinking ahead and redefine what qualifies as dinner. Like any skill, cooking gets easier as you do it more: every time you cook, you advance your level of skills. Someday you won't even need recipes. My advice is that you not pay attention to the number of steps and ingredients, because they can be deceiving. 你不必每天去杂货店,也不需要很高的技能。由于不到一半的美国人说他们的烹饪水平处于中级,只有 20%的人将自己的烹饪技能描述为高级,所以这场危机是信心危机。而唯一的补救办法就是练习。烹饪 晚餐没有什么神秘的。你只需要提前做一点思考,并重新定义什么是晚餐。像任何技能一样,烹饪会随着 你做得越多而变得越容易:每次你做饭,你都会提高你的技能水平。总有一天你甚至不需要食谱。我的建 议是你不要注意步骤和配料的数量,因为它们可能具有欺骗性。 P) Time, I realize, is the biggest obstacle to cooking for most people. You must adjust your priorities to find time to cook. For instance, you can move a TV to the kitchen and watch your favorite shows while you're standing at the sink. No one is asking you to give up activities you like, but if you're watching food shows on TV, try cooking instead. 我意识到,时间是大多数人做饭的最大障碍。你必须调整你的优先事项来找时间做饭。例如,你可以把电 视搬到厨房,在水槽边站着的时候观看你最喜欢的节目。没有人要求你放弃你喜欢的活动,但如果你在电 视上看美食节目,试着去做饭吧。 36. Cooking benefits people in many ways and enables them to connect with one another. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "B",
+      "stmt": "Abundant information about cooking is available either online or on TV.",
+      "evidence": "There are plenty of recipes(食谱), how-to videos and cooking classes available to anyone",
+      "method": "锚点：网上和电视上都有大量烹饪信息；同义改写：Abundant information about cooking ↔ There are plenty of recipes(食谱), how-to videos and cooking classes abundant 等于 plenty of either online or on TV ↔anyone who has a computer, smartphone or television 线上等于电脑或手机 电视原样 如今年轻人在家做饭比老年人少。",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "F",
+      "stmt": "Young people do less cooking at home than the elderly these days.",
+      "evidence": "52% of those 65 or older cook at home five or more times per week; only a third of young",
+      "method": "锚点：年轻人比老人在家做饭少；同义改写：Young people do less cooking at home than the elderly ↔ 52% of those 65 or older cook at home five or more times per week; only a third of young people do 百分比差值等于比较级 these days ↔A recent Harris poll recent 对应 these days",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "O",
+      "stmt": "Cooking skills can be improved with practice.",
+      "evidence": "Like any skill, cooking gets easier as you do it more: every time you cook, you advance your",
+      "method": "锚点：厨艺靠练习长进；同义改写：Cooking skills can be improved with practice ↔ the crisis is one of confidence. And the only remedy for that is practice practice 是 remedy 的同义替换 Cooking skills can be improved ↔every time you cook, you advance your level of skills advance 等于 improve 在20世纪中叶,大多数家庭在家吃晚餐而不是外出就餐。",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "G",
+      "stmt": "In the mid-20th century, most families ate dinner at home instead of eating out.",
+      "evidence": "Back in the 1950s most of us grew up in households where Mom cooked virtually",
+      "method": "锚点：20 世纪中叶大多数家庭在家吃晚饭；同义改写：In the mid-20th century ↔Back in the 1950s 十年是世纪中段的下位 most families ate dinner at home instead of eating out ↔Mom cooked virtually every night 妈妈每晚做饭 等于 全家在家吃",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "E",
+      "stmt": "Even those short of time or money should be encouraged to cook for themselves and their family.",
+      "evidence": "My mission is to encourage green hands and those lacking time or memory to feed",
+      "method": "锚点：也要鼓励缺时间缺钱的人自己做饭；同义改写：Even those short of time or money ↔those lacking time or memory short of 等于 lacking should be encouraged to cook for themselves and their family ↔ My mission is to encourage green hands and those lacking time or memory to feed themselves 使命转被动陈述加 feed 等于 cook for",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "J",
+      "stmt": "Eating food not cooked by ourselves can cause serious consequences.",
+      "evidence": "Considering that the government's standards are not nearly ambitious enough, the picture is",
+      "method": "锚点：不自己做饭会有严重后果；同义改写：Eating food not cooked by ourselves ↔by not cooking at home 正反同义 can cause serious consequences ↔the consequences are hard to overstate 难以高估 等于 严重 42. Eating food not cooked by ourselves can cause serious consequences. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-07-1/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "M",
+      "stmt": "To eat well and still save money, people should buy fresh food and cook it themselves.",
+      "evidence": "To those Americans for whom money is a concern, my advice is simple: Buy what you can",
+      "method": "锚点：买新鲜食物自己做才省钱又吃好；同义改写：To eat well and still save money ↔ And to save money and still eat well you don't need local, organic ingredients; all you need is real food 对仗结构直接复现 people should buy fresh food and cook it themselves ↔ Buy what you can afford, and cook it yourself 祈使转陈述加真食物等于新鲜食物",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "C",
+      "stmt": "We get a fairly large portion of calories from fast food and snacks.",
+      "evidence": "Nearly two-thirds of us grab fast food once a week, and we get almost 25% of our daily",
+      "method": "锚点：我们相当大一部分卡路里来自快餐和零食；同义改写：a fairly large portion of calories from fast food and snacks ↔ Nearly two-thirds of us grab fast food once a week, and we get almost 25% of our daily calories from snacks 三词共现加数字证比例 电视的普及导致了冷冻食品的普及。",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "H",
+      "stmt": "The popularity of TV led to the popularity of frozen food.",
+      "evidence": "Although frozen dinners were invented in the '40s, their popularity didn't boom until",
+      "method": "锚点：电视普及带动冷冻食品流行；同义改写：The popularity of TV led to the popularity of frozen food ↔ their popularity didn't boom until televisions became popular a decade or so later not until 因果与 led to 同义 frozen food ↔frozen dinners frozen 同根加 dinners 是 food 的下位",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "2020-09-1",
+   "ym": "2020年9月",
+   "set": "第1套",
+   "theme": "Imagine a drug that could enhance a child's creativity and c",
+   "cloze": {
+    "title": "2020年9月英语四级（第1套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "appearance",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "argued",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "avoid",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "considerable",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "definitely",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "extreme",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "inaction",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "incredibly",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "normal",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "possibly",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "proposition",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "repelled",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "statement",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "tend",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "traditional",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "There are three main types of financial stress people encounter. The first type is apparent in people being stressed about the",
+      26,
+      "ups and downs of investment markets—actually not so much the ups, but",
+      27,
+      "the downs. These people are usually unable or unprepared to endure the long haul."
+     ],
+     [
+      "The next common type of financial stress is that caused by debt. In a",
+      28,
+      "percentage of cases of debt-induced financial stress, credit cards and loans will be a central element. Often there will be a car loan and perhaps a mortgage, but credit cards often seem to be the gateway to debt-related financial difficulties for many."
+     ],
+     [
+      "The third type of stress and",
+      29,
+      "the least known is inherited financial stress, which is the most destructive. It is experienced by those who have grown up in households where their parents regularly",
+      30,
+      "and fought about money. Money therefore becomes a stressful topic, and so the thought of sitting down and planning is an unattractive",
+      31,
+      "."
+     ],
+     [
+      "Those suffering inherited financial anxiety",
+      32,
+      "to follow one of two patterns. Either they put their head in the sand: they would",
+      33,
+      "examining their financial statements, budgeting and discussing financial matters with those closest to them. Alternatively, they would go to the other",
+      34,
+      ", and micro-analyze everything, to the point of complete",
+      35,
+      ". They are convinced that whatever decision they make will be the wrong one."
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "I",
+      "word": "normal",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：形容词修饰名词短语 ups and downs。the __(26)__ ups and downs of investment markets = 投资市场『正常的』起起落落 ——这是为下文做铺垫：正是这种『本属正常』的波动让某些人焦虑，凸显其抗压力不足 （unable or unprepared to endure the long haul）。。竞争词：D) considerable considerable『相当大的』把锅推给市场，与下句『这些人无法忍受长期持有』的主旨方向 相反 如果填 considerable，意思变成『市场剧烈起伏让人焦虑』，那就是合理反应，与下句强调 『这些人本身不耐长期持有』的主旨矛盾——作者要说的是『连正常波动他们都受不了』。且 D considerable 留给 28 题做 a considerable percentage 才是命题人最常用的搭配（见第 28 题）。 O) traditional traditional『传统的』与 ups and downs 搭配不自然 市场的起伏一般用 normal/regular/usual 描述其常态，traditional 多用于传统做法/传统行业， 与『市场波动』搭配生硬。",
+      "evidence": "normal ups and downs = 正常的起伏",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "E",
+      "word": "definitely",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：not so much A but ___ B 平行结构里修饰名词性短语。not so much the ups, but __(27)__ the downs = 与其说是上涨让他们焦虑，不如说『肯 定就是』下跌让他们焦虑——definitely 的『肯定地』语气与 not so much 的『不那么』 形成精准对比。。竞争词：H) incredibly incredibly 多修饰形容词/副词，且语义『极其』程度过头 incredibly 常用法是 incredibly + adj./adv.（如 incredibly fast）；这里直接修饰名词短语 the downs 不自然，且『难以置信地』与『肯定地』在此对比框架下力度也不对。 J) possibly possibly『可能』削弱语气，与 but 引导的强对比相悖 but 后通常是『肯定/强调』的转折，填 possibly『可能是 the downs』反而让对比软掉，逻辑 也变成『也许是』，违背作者要强调下跌才是压力源的意图。",
+      "evidence": "definitely 强调『肯定就是 the downs』，与 not so much the ups 形成强对比",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "D",
+      "word": "considerable",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：冠词 a 与名词 percentage 之间填形容词。In a __(28)__ percentage of cases of debt-induced financial stress, credit cards and loans will be a central element. = 『相当大比例的债务诱发型财务压力案例中，信用卡和 贷款是核心要素』——considerable 用来强调比例『可观』，正好支撑作者后续把信用卡 定位为『债务困境的入口』(credit cards often seem to be the gateway to debt-related financial difficulties)。。竞争词：O) traditional traditional percentage 不是英语固定搭配，语义也不通 『传统的比例』不是常用说法，比例只有大/小、相当大/可忽略等量化形容词；traditional 在这 里完全没有量化含义。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "a considerable percentage of 是『相当大比例的』固定搭配",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "J",
+      "word": "possibly",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：句中插入语，修饰整个判断『最不为人知』。and __(29)__ the least known = 『而且可能也是最不为人知的一类』，作者用 possibly 表达留有余地的判断；与紧接其后的强判断 which is the most destructive『最具破坏性』 在语气上一软一硬，恰好搭配。。竞争词：H) incredibly incredibly『难以置信地』与 the least known 搭配不自然 『难以置信地最不为人知』语义别扭；且 incredibly 通常修饰形容词时强调程度（incredibly hard），与 the least known 这种最高级判断重叠拗口。",
+      "evidence": "possibly『也许是最不为人知的』口吻克制、合乎学术叙述",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "B",
+      "word": "argued",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：情态副词 regularly 后 + 与 and fought 并列。代入 their parents regularly __(30)__ and fought about money.，意为『父母经常为钱争 吵和打架』；与下句 Money therefore becomes a stressful topic 因果连贯——父母吵闹 → 孩子心里把钱当压力话题。。竞争词：L) repelled repel 是『击退/使厌恶』，不能描述父母之间的争吵 repel 一般用作 repel sb./sth.（带宾语），且语义偏『驱赶/令人反感』，与下句 fought about money（为钱打架）的对象一致性、语义递进都对不上。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "argue and fight 是常见搭配，描述父母为钱争吵打架",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "K",
+      "word": "proposition",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：be 动词 is 后 + 形容词 unattractive 修饰 → 表语名词。the thought of sitting down and planning is an unattractive __(31)__. = 『坐下来好好 做财务规划这件事，对他们来说是没有吸引力的提议/选项』。proposition 在这里取『事 情，提议』之意，与 the thought of sitting down and planning（坐下来规划的念头）正 好对应：作者把『规划』视作一个可接受/不接受的选项。。竞争词：A) appearance appearance『外表/出现』与『规划是一件无吸引力之事』不搭 an unattractive appearance 通常指『一个不吸引人的外表』，主语是人或物的外观，不能用来 形容『规划这个念头』。 G) inaction inaction『不作为』与『坐下来规划』语义相反 规划是『行动』，把它说成 unattractive inaction（无吸引力的不作为）逻辑直接打架。 M) statement statement『声明/报表』与『一个念头』不对应 an unattractive statement 是『一份不吸引人的声明』，话题对象错位；且 statement 留作他 用（在第 33 题里出现的 financial statements 已说明它指『财务报表』）。",
+      "evidence": "an unattractive proposition = 一件没有吸引力的事/提议",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "N",
+      "word": "tend",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语后缺谓语 + 后接 to do。代入 Those suffering inherited financial anxiety __(32)__ to follow one of two patterns. = 这些人『倾向于』遵循两种模式之一，语义贴合下文紧接的 Either ... Alternatively ... 两种模式分述。。竞争词：B) argued 过去式不合时态 + 不接 to do argued 是过去式，与全文一般现在时叙述（There are three main types）不符，且 argue to do 不是常用搭配。 C) avoid avoid 后接动名词不接不定式 avoid 的搭配是 avoid doing，不是 avoid to do；语法上直接出局。 L) repelled 过去式 + 词义不符 repelled 是过去式形态；意思是『击退/使厌恶』，与『遵循两种模式之一』语义不搭。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "tend to do 固定搭配 = 倾向于",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "C",
+      "word": "avoid",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：情态动词 would 后接动词原形 + 后接动名词宾语。上句 Either they put their head in the sand（把头埋进沙里 = 鸵鸟式回避）已经定调 『回避』，本空选 avoid 与之意思一致：他们会回避查看财务报表、做预算、讨论财务。。竞争词：L) repelled 形态不合 + 搭配不对 repelled 是过去式/过去分词形态，不能跟在 would 后（would 后应接原形 repel）；且 repel 意为『击退/排斥某人某物』，repel doing 不成立。",
+      "evidence": "avoid doing 固定搭配 + 与『put their head in the sand』呼应",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "F",
+      "word": "extreme",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：形容词 other 与介词 and 之间应为名词。Alternatively, they would go to the other __(34)__, and micro-analyze everything, to the point of complete __(35)__.：上文 Either 端是『鸵鸟式回避』，下文 Alternatively 端是『微观分析一切』——正是两个极端。把 extreme 代入空 34 后，go to the other extreme 这条固定短语正好把两端结构封住。",
+      "evidence": "go to the other extreme = 走向另一个极端，固定搭配",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "G",
+      "word": "inaction",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：形容词 complete 修饰 + 介词短语 to the point of ___ 作宾语。micro-analyze everything, to the point of complete __(35)__. = 『把一切都细到极致地 分析，以至于完全无法行动』——这正是『分析瘫痪』的经典描述，与下句 They are convinced that whatever decision they make will be the wrong one.『他们认定无论做 什么决定都是错的』完美呼应：因怕错而不动。。竞争词：A) appearance appearance『外表』与『过度分析到极致』毫无逻辑关系 complete appearance（完全的外表）不构成可懂表达，话题完全对不上。 M) statement complete statement 与上下文『分析到无法行动』脱节 『完全声明』在语境里无指向；且本段强调的是行动层面的瘫痪，不是表态层面的完整。 W O R D B A N K · 词库分类表 15 个候选词 · 词性与词义 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。 下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干 扰词。 A) appearance 名词 外表，外观；出现 干扰词 · 未选用 B) argued 动词 争吵，争辩（argue 的过去式/过去分词） 用于第 30 空 C) avoid 动词 避免，回避 用于第 33 空 D) considerable 形容词 相当大的，可观的 用于第 28 空 E) definitely 副词 肯定地，明确地 用于第 27 空 F) extreme 名词 形容词 极端；极端的 用于第 34 空 G) inaction 名词 不作为，无行动 用于第 35 空 H) incredibly 副词 难以置信地，极其 干扰词 · 未选用 I) normal 形容词 正常的，常规的 用于第 26 空 J) possibly 副词 可能地，也许 用于第 29 空 K) proposition 名词 提议，主张；事情，问题 用于第 31 空 L) repelled 动词 形容词 击退，使厌恶（repel 的过去式/过去分词） 干扰词 · 未选用 M) statement 名词 声明，陈述；财务报表 干扰词 · 未选用 N) tend 动词 倾向于，往往会 用于第 32 空 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） O) traditional 形容词 传统的 干扰词 · 未选用 全文主旨 三种财务压力，尤以原生家庭遗传型最具破坏性 文章开门见山：There are three main types of financial stress people encounter.，随后第二、 三、四段依次讲解三种类型——投资市场波动型、债务型、以及最具破坏性的「遗传型」财务 压力（the most destructive），后者使当事人要么逃避、要么过度分析。 D I S T R A C T O R S · 干扰词复盘 这 5 个词始终没被任何空选用 词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该 填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。 A) appearance 最像第 31 / 35 题答案的名词干扰 appearance 词性对（名词），看起来又是个『外表/出现』的高频词，主体考生容易在 an unattractive __(31)__ 这类位置先入为主——但 appearance 与『规划这件事』『过度分析到极致』 都不构成抽象表达。识破方式：表语名词必须回扣主语，主语是『念头/事情』就选 proposition 这 类抽象事件名词，不选 appearance 这种偏外观的具象名词。 H) incredibly 最像第 27 / 29 题答案的副词干扰 incredibly 词性对（副词）且程度强烈，可能让人误以为能匹配第 27 题 but __(27)__ the downs 的 强对比；但 incredibly 习惯修饰形容词/副词（incredibly + adj./adv.），直接修饰名词短语 the downs 不自然。识破方式：副词题先排查它『常修饰什么词性』，再看程度方向。 L) repelled 最像第 30 题答案的动词过去式干扰 repelled 形态也是过去式，乍看与 __(30)__ and fought 的过去式并列槽位匹配；但 repel 意为『击 退/排斥某人某物』，要带宾语且不与 fight 同语义场。识破方式：并列动词不仅形态要对齐，语义 场也要对齐（这里是『冲突』场），argue / fight 是孪生兄弟，repel 不属同一场。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） M) statement 在第 31 / 35 题处冒充名词答案 statement 在文中其实已经以 financial statements examining their financial statements 出现过，主 体考生看到熟词容易直接搬到 an unattractive __(31)__ 或 complete __(35)__ 处填。但作为选词填空 候选，statement 在本卷各空位都与上下文核心动作（规划/分析瘫痪）脱节。识破方式：词库词若 已在原文出现过，反而要警惕——选词填空里这种『熟词』常被设为陷阱。 O) traditional 最像第 26 / 28 题答案的形容词干扰 traditional 词性对（形容词），看着是个安全词，主体考生看到 the __(26)__ ups and downs 可能误 填『传统的起伏』；看到 a __(28)__ percentage 可能误填『传统的比例』。但 traditional 不能描述 市场波动也不能量化比例。识破方式：『传统的』指『沿袭老做法』，与市场波动/数量比例都不 搭，是典型的『词性对但语义场错』干扰。 S E N T E N C E I N S I G H T S · 句子精讲 4 句真题句逐层精讲 下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲 解与真题高频词。点击句子进入完整解析。 The first type is apparent in people being stressed about the normal ups and downs of investment markets—actually not so much the ups, but definitely the downs. 第1段，第2句 Money therefore becomes a stressful topic, and so the thought of sitting down and planning is an unattractive proposition. 第3段，第3句 Either they put their head in the sand: they would avoid examining their financial statements, budgeting and discussing financial matters with those closest to them. 第4段，第2句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） They are convinced that whatever decision they make will be the wrong one. 第4段，第4句 H I G H - F R E Q U E N C Y · 真题高频词 本篇出现的 34 个英语四级真题高频词 下列单词既在本篇英文短文中出现，又是 英语四级 历年真题的高频词（在该考试真题中 出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看 该词的释义、音标、词形与真题例句。 financial B2 adj. 财政的 本篇8 次 · 真题 101 句 stress B1 n. 压力 本篇5 次 · 真题 102 句 type A2 n. 类型 本篇4 次 · 真题 97 句 would A1 aux. （will 的过去式）将要，会 本篇2 次 · 真题 466 句 credit B1 n. 赊购，赊账 本篇2 次 · 真题 36 句 loan B1 n. 贷款 本篇2 次 · 真题 16 句 actually A2 adv. 实际上，事实上（用于纠正或补充信息） 本篇1 次 · 真题 148 句 tend B1 v. 倾向于，往往会 本篇1 次 · 真题 137 句 case A2 n. 情况 本篇1 次 · 真题 89 句 least A2 det. 最少的 本篇1 次 · 真题 84 句 suffer B1 v. 遭受（痛苦、疾病、损失等） 本篇1 次 · 真题 64 句 argue B1 v. 争论 本篇1 次 · 真题 58 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） wrong A2 adj. 错误的 本篇1 次 · 真题 54 句 budget B1 n. 预算 本篇1 次 · 真题 45 句 anxiety B2 n. 焦虑 本篇1 次 · 真题 41 句 extreme B2 adj. 极度的 本篇1 次 · 真题 39 句 pattern B1 n. 模式 本篇1 次 · 真题 37 句 household B1 n. 家庭 本篇1 次 · 真题 33 句 regularly A2 adv. 经常地 本篇1 次 · 真题 27 句 unable A2 adj. 不能的 本篇1 次 · 真题 27 句 definitely B1 adv. 肯定地 本篇1 次 · 真题 25 句 central B1 adj. 主要的 本篇1 次 · 真题 24 句 investment B1 n. 投资 本篇1 次 · 真题 20 句 therefore B1 adv. 因此，所以 本篇1 次 · 真题 16 句 debt B1 n. 欠款 本篇1 次 · 真题 15 句 percentage B1 n. 百分比，百分率 本篇1 次 · 真题 15 句 possibly B1 adv. 可能，也许 本篇1 次 · 真题 15 句 statement B1 n. 声明 本篇1 次 · 真题 15 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） encounter B2 v. 遇到 本篇1 次 · 真题 14 句 element B1 n. 要素 本篇1 次 · 真题 10 句 apparent B2 adj. 显而易见的，明显的 本篇1 次 · 真题 9 句 considerable B2 adj. 相当大的 本篇1 次 · 真题 9 句 stressed B1 adj. 焦虑不安的 本篇1 次 · 真题 9 句 stressful B1 adj. 压力大的 本篇1 次 · 真题 8 句 V O C A B U L A R Y · 词汇难度分布 全文 106 词按 CEFR 难度累积覆盖 带空短文去重后共 106 个单词，按欧框 CEFR 等级统计。每根柱表示「该等级及以下」 的累积占比（CDF），最右一柱为 100%。B2 以上（C1/C2）为高阶词，本篇共 2 个 · 约 2%。 46% A1 及以下 64% A2 及以下 89% B1 及以下 98% B2 及以下 100% C1 及以下 100% C2 及以下 每柱为「按 CEFR 等级及以下」的累积覆盖率（CDF）· 数据为全文去重词 106 个 · 末柱为 100% 去重总词数 106 B2 以上难词 2% B1 及以下覆盖 89% 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 英语四级 2020年9月·第1套 · 全卷构成 Part I 写作 题目解析 → Part II 听力 题目解析 → Part III Section A 完形填空（选词填空） 本题 Part III Section B 长篇阅读（信息匹配） 题目解析 → Part III Section C (1) 阅读理解（四选一） 题目解析 → Part III Section C (2) 阅读理解（四选一） 题目解析 → Part IV 汉译英（段落翻译） 题目解析 → 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "micro-analyze 到完全 inaction = 分析到瘫痪不作为（analysis paralysis）",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2020年9月英语四级（第1套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "Imagine a drug that could enhance a child's creativity and critical thinking. Imagine that this drug were simple to make, safe to take, and could be had for free. The nation's leading pediatricians(儿科医生) say this miracle compound exists. In a new clinical report, they are urging doctors to prescribe it liberally to the children in their care."
+     ],
+     [
+      "B",
+      "\"This may seem old-fashioned, but there are skills to be learned when kids aren't told what to do,\" said Dr. Michael Yogman, a Harvard Medical School pediatrician who led the drafting of the call to arms. Whether it's rough physical play, outdoor play or social or pretend play, kids derive important lessons from the chance to make things up as they go, he said."
+     ],
+     [
+      "C",
+      "The advice, issued Monday by the American Academy of Pediatrics, may come as a shock to some parents. After spending years fretting(烦恼) over which toys to buy, which apps to download and which skill-building programs to send their kids to after school, letting them simply play—or better yet, playing with them—could seem like a step backward. The pediatricians insist that it's not. The academy's guidance does not include specific recommendations for the dosing of play. Instead, it asks doctors to advise parents before their babies turn two that play is essential to healthy development."
+     ],
+     [
+      "D",
+      "\"Play is not silly behavior,\" the academy's report declares. It fosters children's creativity, cooperation and problem-solving skills—all of which are critical for a 21st-century workforce. When parents engage in play with their children, it builds a wall against the harmful effects of all kinds of stress, including poverty, the academy says. In the pediatricians' view, essentially every life skill that's valued in adults can be built up with play. \"Collaboration, negotiation, decision-making, creativity, leadership, and increased physical activity are just some of the skills and benefits children gain through play,\" they wrote. The pediatricians' appeal comes as kids are being squeezed by increasing academic demands at school and the constant invasion of digital media."
+     ],
+     [
+      "E",
+      "The trends have been a long time coming. Between 1981 and 1997, detailed time-use studies showed that the time children spent at play declined by 25 percent. Since the adoption of sweeping education reforms in 2001, public schools have steadily increased the amount of time devoted to preparing for standardized tests. The focus on academic \"skills and drills\" has cut deeply into recess(课间休息) and other time for free play."
+     ],
+     [
+      "F",
+      "By 2009, a study of Los Angeles kindergarten classrooms found that five-year-olds were so burdened with academic requirements that they were down to an average of just 19 minutes per day of \"choice time,\" when they were permitted to play freely with blocks, toys or other children. One in four Los Angeles teachers reported there was no time at all for \"free play.\" Increased academic pressures have left 30 percent of U.S. kindergarten classes without any recess. Such findings prompted the American Academy of Pediatrics to issue a policy statement in 2013 on the \"crucial role of recess in school.\""
+     ],
+     [
+      "G",
+      "Pediatricians aren't the only ones who have noticed. In a report titled \"Crisis in the Kindergarten,\" a group of educators, health professionals and child advocates called the loss of play in early childhood \"a tragedy, both for the children themselves and for our nation and world.\" Kids in play-based kindergartens \"end up equally good or better at reading and other intellectual skills, and they are more likely to become well-adjusted healthy people,\" the Alliance for Childhood said in 2009. Indeed, new research demonstrates why playing with blocks might have been time better spent, Yogman said. The trial assessed the effectiveness of an early mathematics intervention(干预) aimed at preschoolers. The results showed almost no gains in math achievement."
+     ],
+     [
+      "H",
+      "Another playtime thief: the growing proportion of kids' time spent in front of screens and digital devices, even among preschoolers. Last year, Common Sense Media reported that children up through age eight spent an average of two hours and 19 minutes in front of screens each day, including an average of 42 minutes a day for those under two. This increase of digital use comes with rising risks of obesity, sleep deprivation and cognitive(认知的), language and social-emotional delays, the American Academy of Pediatrics warned in 2016."
+     ],
+     [
+      "I",
+      "\"I respect that parents have busy lives and it's easy to hand a child an iPhone,\" Yogman said. \"But there's a cost to that. For young children, it's much too passive. And kids really learn better when they're actively engaged and have to really discover things.\""
+     ],
+     [
+      "J",
+      "The decline of play is a special hazard for the roughly 1 in 5 children in the United States who live in poverty. These 14 million children most urgently need to develop the resilience(韧劲) that is cultivated with play. Instead, Yogman said, they are disproportionately affected by some of the trends that are making play scarce: academic pressures at schools that need to improve test scores, outside play areas that are limited or unsafe, and parents who lack the time or energy to share in playtime."
+     ],
+     [
+      "K",
+      "Yogman also worries about the pressures that squeeze playtime for more affluent kids. \"The notion that as parents we need to schedule every minute of their time is not doing them a great service,\" he said. Even well-meaning parents may be \"robbing them of the opportunity to have that joy of discovery and curiosity—the opportunity to find things out on their own.\""
+     ],
+     [
+      "L",
+      "Play may not be a hard sell to kids. But UCLA pediatrician Carlos Lerner acknowledged that the pediatricians' new prescription may meet with skepticism(怀疑) from parents, who are anxious for advice on how to give their kids a leg up in the world. They should welcome the simplicity of the message, Lerner said. \"It's liberating to be able to offer them this advice: that your spending time with your child and letting him play is one of the most valuable things you can do,\" he said. \"It doesn't have to involve spending a lot of money or time, or joining a parenting group. It's something we can offer that's achievable. They just don't recognize it right now as particularly valuable.\""
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "H",
+      "stmt": "Increased use of digital devices steals away children's playtime.",
+      "evidence": "Another playtime thief: the growing proportion of kids' time spent in front of screens and",
+      "method": "锚点：数字设备偷走玩耍时间；同义改写：Increased use of digital devices ↔ the growing proportion of kids' time spent in front of screens and digital devices 名词短语等价转写 steals away children's playtime ↔Another playtime thief 比喻的动词化还原",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "E",
+      "stmt": "Since the beginning of this century, an increasing amount of time has been shifted in public schools from recess to academic activities.",
+      "evidence": "Since the adoption of sweeping education reforms in 2001, public schools have steadily",
+      "method": "锚点：本世纪初课间被学业挤压；同义改写：Since the beginning of this century ↔ Since the adoption of sweeping education reforms in 2001 时间范围的上位概括 an increasing amount of time has been shifted in public schools from recess to academic activities ↔ public schools have steadily increased the amount of time devoted to preparing for standardized tests 增减表达对位",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "L",
+      "stmt": "It has been acknowledged that while kids may welcome pediatricians' recommendation, their parents may doubt its feasibility.",
+      "evidence": "But UCLA pediatrician Carlos Lerner acknowledged that the pediatricians' new prescription",
+      "method": "锚点：孩子欢迎、家长怀疑可行性；同义改写：kids may welcome pediatricians' recommendation ↔Play may not be a hard sell to kids 否定加商业用语的换说 their parents may doubt its feasibility ↔ the pediatricians' new prescription may meet with skepticism(怀疑) from parents 近义词替换",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "G",
+      "stmt": "According to some professionals, deprivation of young children's playtime will do harm not only to children themselves but to the country and the world.",
+      "evidence": "In a report titled \"Crisis in the Kindergarten,\" a group of educators, health professionals and",
+      "method": "锚点：对孩子、国家与世界都有害；同义改写：According to some professionals ↔ a group of educators, health professionals and child advocates 上位词替换 deprivation of young children's playtime will do harm not only to children themselves but to the country and the world ↔ the loss of play in early childhood a tragedy, both for the children themselves and for our nation and world 三元并列的同义替换",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "D",
+      "stmt": "By playing with children, parents can prevent them from being harmed by stress.",
+      "evidence": "When parents engage in play with their children, it builds a wall against the harmful effects of",
+      "method": "锚点：家长陪玩防压力之害；同义改写：By playing with children, parents ↔When parents engage in play with their children 状语换成时间状语从句 can prevent them from being harmed by stress ↔ builds a wall against the harmful effects of all kinds of stress 比喻与字面表达防止",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "I",
+      "stmt": "Playing with digital devices discourages kids from active discovery, according to pediatrician Dr. Michael Yogman.",
+      "evidence": "But there's a cost to that. For young children, it's much too passive. And kids really learn",
+      "method": "锚点：Yogman 论数字设备抑制主动探索；同义改写：Playing with digital devices ↔hand a child an iPhone 下位例子做上位指代 discourages kids from active discovery ↔ it's much too passive. And kids really learn better when they're actively engaged and have to really discover things 负面动作等于正面缺位 according to pediatrician Dr. Michael Yogman ↔Yogman said 言说主体专名复现 40. By playing with children, parents can prevent them from being harmed by stress. 41. Playing with digital devices discourages kids from active discovery, according to pediatrician Dr. Michael Yogman. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-1/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "C",
+      "stmt": "The suggestion of letting children simply play may sound like going backwards to parents who want to help build their children's skills.",
+      "evidence": "After spending years fretting(烦恼) over which toys to buy, which apps to download and",
+      "method": "锚点：让孩子单纯玩听起来像倒退；同义改写：letting children simply play ↔letting them simply play 原样复现 parents who want to help build their children's skills ↔ which skill-building programs to send their kids to after school 动机的具象化 going backwards ↔a step backward 近义比喻替换",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "K",
+      "stmt": "Dr. Michael Yogman believes the idea that parents should carefully schedule children's time may not be helpful to their growth.",
+      "evidence": "\"The notion that as parents we need to schedule every minute of their time is not doing them",
+      "method": "锚点：Yogman 反对把孩子时间排满；同义改写：parents should carefully schedule children's time ↔ as parents we need to schedule every minute of their time 同义动词加程度词强化 may not be helpful to their growth ↔is not doing them a great service 礼貌否定与直白否定",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "F",
+      "stmt": "One quarter of teachers in an American city said that children in kindergartens had no time for playing freely.",
+      "evidence": "One in four Los Angeles teachers reported there was no time at all for \"free play.\"",
+      "method": "锚点：某城市四分之一教师称无自由玩耍；同义改写：One quarter of teachers in an American city ↔One in four Los Angeles teachers 比例与地名上位替换 children in kindergartens had no time for playing freely ↔there was no time at all for free play 副词与形容词形式互换",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "B",
+      "stmt": "According to a pediatrician, no matter what kind of play children engage in, they are learning how to create things.",
+      "evidence": "Whether it's rough physical play, outdoor play or social or pretend play, kids derive important",
+      "method": "锚点：无论玩哪种玩都是在学创造；同义改写：no matter what kind of play children engage in ↔ Whether it's rough physical play, outdoor play or social or pretend play 概括与枚举 they are learning how to create things ↔ kids derive important lessons from the chance to make things up as they go 近义短语替换",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "2020-09-2",
+   "ym": "2020年9月",
+   "set": "第2套",
+   "theme": "I still remember my fourth-grade social studies project. Our",
+   "cloze": {
+    "title": "2020年9月英语四级（第2套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "associated",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "coincidence",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "determined",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "drastically",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "enormous",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "imitate",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "indication",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "integrate",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "maximizes",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "natural",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "principal",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "recognizable",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "simply",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "stressful",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "symbolizes",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "It can be seen from the cheapest budget airlines to the world's largest carriers: Airlines across the globe",
+      26,
+      "various shades of blue in their cabin seats, and it is no",
+      27,
+      ". There does appear to be some psychology behind it. Blue is",
+      28,
+      "with the positive qualities of trust, efficiency, quietness, coolness, reflection and calm."
+     ],
+     [
+      "Nigel Goode is a leading aviation designer who works at a company which has been delivering aircraft interiors for airlines for 30 years. \"Our job as designers is to reinforce the airline's brand and make it more",
+      29,
+      ",\" he says. \"But our primary concern is to deliver an interior that",
+      30,
+      "comfort to create a pleasant environment.\""
+     ],
+     [
+      "\"It's all about making the traveling experience less",
+      31,
+      "and blue is said to induce a feeling of calm. While some of the budget airlines might use brighter, bolder shades, most others go with softened tones. The",
+      32,
+      "aim is to create a home-like relaxing feel, so airlines tend to use soft colors that feel domestic,",
+      33,
+      "and earthy for that reason.\""
+     ],
+     [
+      "It's also a trend that emerged decades ago and has",
+      34,
+      "stuck. \"Blue became the color of choice because it's a conservative, agreeable, corporate shade that",
+      35,
+      "being trustworthy and safe. That's why you see it used in all of the older airlines like British Airways,\" Nigel Goode added."
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "H",
+      "word": "integrate",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语后缺谓语动词。integrate various shades of blue in their cabin seats 意为\"在机舱座椅中融入/采用各种 蓝色调\"，与下句 and it is no __(27)__ 接的\"这并非巧合\"逻辑成立。。竞争词：F) imitate \"模仿各种蓝色\"语义荒谬 imitate 意为\"模仿\"，对象通常是行为/风格/某人，把 various shades of blue 当模仿对象既不 合逻辑，也与全文\"航司主动选用蓝色\"的主旨相悖。",
+      "evidence": "integrate ... in 表\"把……融入/采用\"，与\"在机舱座椅中采用各种蓝色\"贴合",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "B",
+      "word": "coincidence",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：no 后接名词的固定结构。下一句 There does appear to be some psychology behind it 明确说航空公司选蓝色 背后有心理学原因，所以前一句要表达\"这并非巧合\"，正是 it is no coincidence 的固定 表达。。竞争词：G) indication 搭配与逻辑均不通 indication 意为\"迹象、暗示\"，常用 an indication of/that，不与 no 构成定式表达。若填 no indication，意为\"没有任何迹象\"，与紧接其后的 There does appear to be some psychology behind it 逻辑相反。 34 35 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-2/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "no coincidence 是固定搭配，呼应后句的心理学理由",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "A",
+      "word": "associated",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：be + ___ + with 的过去分词形容词。Blue is associated with the positive qualities ... = \"蓝色与信任、效率、安静等积极品质 相关\"，直接对应全文心理学解释——颜色与情绪/特质的关联。。竞争词：C) determined be determined with 不成立的搭配，语义也别扭 determined 作过去分词多用 determined by（由……决定），作形容词义为\"坚定的\"，与 with 后接的 trust、efficiency 等品质组不出意思通顺的句子。",
+      "evidence": "be associated with 是英语标准搭配，表\"与……相关\"",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "L",
+      "word": "recognizable",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：make + 宾语 + ___ 宾补位填形容词。上文 Our job as designers is to reinforce the airline's brand 明确说\"我们的工作是强 化航司品牌\"，强化品牌的直接结果就是\"让它更可识别（more recognizable）\"，逻辑链 紧凑。。竞争词：E) enormous \"让品牌更巨大\"在英语里不自然 enormous 形容体量/规模，搭品牌不形成英语里的惯用表达，也与\"强化品牌识别度\"的真实业 务目标不符。 J) natural 和品牌强化关系弱，且占位与 33 题冲突 natural 与 reinforce the brand 主题不贴；且 domestic, __(33)__ and earthy 处与 domestic、earthy 并列描述柔和色调，natural 在 33 题契合度高得多，应让给 33。",
+      "evidence": "强化品牌就是让品牌更易识别",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "I",
+      "word": "maximizes",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：定语从句里第三人称单数主语后的谓语。maximizes comfort = \"最大化舒适度\"，与后续目的状语 to create a pleasant environment 形成因果链：把舒适做到最大，从而营造愉悦的环境。。竞争词：O) symbolizes \"内饰象征舒适\"语义牵强 symbolize 意为\"象征\"，其宾语通常是抽象概念被某具体事物代表，本句要表达的是机舱内饰实 实在在地\"提供/最大化\"舒适，而非\"象征\"舒适；并且 symbolizes 与下文\"营造愉悦环境\"的因果 逻辑薄弱。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-2/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "maximizes comfort 是常见搭配，与\"营造愉悦环境\"一致",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "N",
+      "word": "stressful",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：make + 名词 + ___ 中比较级 less 修饰形容词。紧随其后是 blue is said to induce a feeling of calm，蓝色诱发平静感，正是为了减少紧 张感；less stressful = 更少压力，与 calm 形成同义呼应，逻辑严丝合缝。。竞争词：E) enormous 词义偏\"巨大\"，与本句焦点无关 enormous 强调体量大，谈飞行体验\"less enormous\"既不通顺，也无法与下句 calm 形成 对照。 J) natural 占位与第 33 空冲突 natural 在第 33 空与 domestic、earthy 并列形容\"家一般的柔和色调\"，搭配契合度远高于 本空；本空若用 natural，less natural（更少自然感）反而是负向，与航空公司想营造的氛围 相反。 L) recognizable 词义指向品牌识别，与本句\"乘机体验\"无关 recognizable 意为\"易识别的\"，更适合配合品牌（见 29 题语境），与 less ___ 描写乘机感受 不搭。",
+      "evidence": "less stressful 与下句\"蓝色让人平静\"完美呼应",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "K",
+      "word": "principal",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：定冠词 The 后 + ___ + aim 中定语位。principal 作形容词意为\"主要的\"，principal aim/principal reason 是英语中固定的高频搭 配，与下文 to create a home-like relaxing feel 直接挂钩——\"主要目的是营造家一般的 放松感\"。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2020-09-2/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "principal aim = 主要目的，是常见英语搭配",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "J",
+      "word": "natural",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：三个并列形容词中间位。domestic（居家的）、earthy（朴实的、大地感的）都带\"自然、亲近、柔和\"色彩， natural（自然的）与之同向并列，构成排比，正好呼应前句 create a home-like relaxing feel。",
+      "evidence": "与 domestic、earthy 同属\"家用自然柔和\"语义场",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "M",
+      "word": "simply",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：助动词 has 与过去分词 stuck 之间填副词。本句 It's also a trend that emerged decades ago and has __(34)__ stuck 强调这种用蓝 色的趋势出现得早、之后就\"自然而然\"地保留下来；simply stuck 表达\"就这么固定下来 了\"的语气，自然平实。。竞争词：D) drastically 程度过强，与\"沿袭\"的语气冲突 drastically 意为\"剧烈地、彻底地\"，多用于描述剧烈变化（drastically changed/dropped）， 而 stuck 表\"固定不变\"，二者在程度与方向上互相矛盾。",
+      "evidence": "\"就这么沿用下来\"贴合\"几十年前形成并延续至今\"的语义",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "O",
+      "word": "symbolizes",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：定语从句中单数先行词 shade 后的三单谓语。symbolize being trustworthy and safe = \"象征值得信任与安全\"，与全段\"蓝色被选作品 牌色\"主旨吻合：颜色之所以被选，正因为它能在视觉上象征积极特质。",
+      "evidence": "颜色象征某种品质是英语里的典型表达",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2020年9月英语四级（第2套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "I still remember my fourth-grade social studies project. Our class was studying the Gold Rush, something all California fourth-graders learned. I was excited because I had asked to research Chinese immigrants during that era. Growing up in the San Francisco Bay Area, I had always known that \"San Francisco\" translated to \"Gold Mountain\" in Chinese. The name had stuck ever since Chinese immigrants arrived on the shores of Northern California in the 1850s, eager to try their luck in the gold mines. Now I'd have the chance to learn about them."
+     ],
+     [
+      "B",
+      "My excitement was short-lived. I remember heading to the library with my class and asking for help. I remember the librarian's hesitation. She finally led me past row after row of books, to a corner of the library where she pulled an oversized book off the shelf. She checked the index and turned over to a page about early Chinese immigrants in California. That was all there was in my entire school library in San Francisco, home of the nation's first Chinatown. That was it."
+     ],
+     [
+      "C",
+      "I finally had the opportunity to learn about Asian Americans like myself, and how we became part of the fabric of the United States when I took an introductory class on Asian-American history in college. The class was a revelation. I realized how much had been missing in my textbooks as I grew up. My identity had been shaped by years of never reading, seeing, hearing, or learning about people who had a similar background as me. Why, I wondered, weren't the stories, histories, and contributions of Asian Americans taught in K-12 schools, especially in the elementary schools? Why are they still not taught?"
+     ],
+     [
+      "D",
+      "Our students—Asian, Latino, African American, Native American, and, yes, white—stand to gain from a multicultural curriculum. Students of color are more engaged and earn better grades when they see themselves in their studies. Research has also found that white students benefit by being challenged and exposed to new perspectives."
+     ],
+     [
+      "E",
+      "For decades, activists have called for schools to offer anti-racism or multicultural curricula. Yet a traditional American K-12 curriculum continues to be taught from a Eurocentric point of view. Being multicultural often falls back on weaving children of color into photographs, or creating a few supporting characters that happen to be ethnic—an improvement, but superficial nonetheless. Elementary school classrooms celebrate cultural holidays—Lunar New Year! Red envelopes! Lion dancers!—but they're quick to gloss over(掩饰) the challenges and injustices that Asian Americans have faced. Most students don't, for example, learn about the laws that for years excluded Asians from immigrating to the U.S. They don't hear the narratives of how and why Southeast Asian refugees(难民) had to rebuild their lives here."
+     ],
+     [
+      "F",
+      "Research into what students learn in school has found just how much is missing in their studies. In an analysis, Christine Sleeter, a professor in the College of Professional Studies at California State University, Monterey Bay, reviewed California's history and social studies framework, the curriculum determined by state educators that influences what is taught in K-12 classrooms. Of the nearly 100 Americans recommended to be studied, 77% were white, 18% were African American, 4% were Native American, and 1% were Latino. None were Asian American."
+     ],
+     [
+      "G",
+      "Worse, when Asian Americans do make an appearance in lesson books, it is often laced with problems. \"There hasn't been much progress,\" says Nicholas Hartlep, an assistant professor at Metropolitan State University. His 2016 study of K-12 social studies textbooks and teacher manuals found that Asian Americans were poorly represented at best, and subjected to racist caricatures(拙劣的模仿) at worst. The wide diversity of Asian Americans was overlooked; there was very little mention of South Asians or Pacific Islanders, for example. And chances were, in the images, Asian Americans appeared in stereotypical(模式化的) roles, such as engineers."
+     ],
+     [
+      "H",
+      "Teachers with a multicultural background or training could perhaps overcome such curriculum challenges, but they're few and far between. In California, 65% of K-12 teachers are white, compared with a student population that is 75% students of color. Nationwide, the gap is even greater. It isn't a requirement that teachers share the same racial or ethnic background as their students, but the imbalance poses challenges, from the potential for unconscious bias to a lack of knowledge or comfort in discussing race and culture."
+     ],
+     [
+      "I",
+      "How race and ethnicity is taught is crucial, says Allyson Tintiangco-Cubales, an Asian-American studies professor at San Francisco State University. She added that it's not so much about the teacher's background, but about training. \"You can have a great curriculum but if you don't have teachers dedicated(专注于) to teaching it well,\" she says, \"it won't work as well as you want it to.\""
+     ],
+     [
+      "J",
+      "Some teachers are finding ways to expose students to Asian-American issues — if not during school hours, then outside of them. This summer, Wilson Wong will lead a class of rising fifth-graders at a day camp dedicated to Chinese culture and the Chinese-American community in Oakland, California. His students, for instance, will learn about how Chinese immigrants built the railroads in California, and even have a chance to \"experience\" it themselves: They will race each other to build a railroad model on the playground, with some students being forced to \"work\" longer and faster and at cheaper wages. Wong, a middle school teacher during the school year, hopes he's exposing the students to how Chinese Americans contributed to the U.S., something that he didn't get as a student growing up in the San Francisco Bay Area. \"I planted the seeds early,\" he says. \"That's what I'm hoping for.\""
+     ],
+     [
+      "K",
+      "And, despite setbacks, the tide may finally be turning. California legislators passed a bill last year that will bring ethnic studies to all its public high schools. Some school districts, including San Francisco and Los Angeles, already offer ethnic studies at their high schools. High schools in Portland, Chicago, and elsewhere have either implemented or will soon introduce ethnic studies classes. And, as more high schools begin teaching it, the door could crack open for middle schools, and, perhaps inevitably, elementary schools, to incorporate a truly more multicultural curriculum. Doing so will send an important message to the nation's youngest citizens: Whatever your race or ethnicity, you matter. Your history matters. Your story matters."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "E",
+      "stmt": "While cultural holidays are celebrated, the injustices experienced by Asian Americans are not exposed in elementary school classrooms.",
+      "evidence": "Elementary school classrooms celebrate cultural holidays—Lunar New Year! Red envelopes!",
+      "method": "锚点：庆节日却避不公；同义改写：cultural holidays are celebrated ↔Elementary school classrooms celebrate cultural holidays 被动主动同形替换 injustices experienced by Asian Americans are not exposed ↔ quick to gloss over(掩饰) the challenges and injustices that Asian Americans have faced 「不揭示」=「掩饰」 elementary school classrooms ↔Elementary school classrooms 限定场所原词复现 在作者就读的学校图书馆里几乎找不到关于中国移民的信息。",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "B",
+      "stmt": "Little information can be found about Chinese immigrants in the author's school library.",
+      "evidence": "That was all there was in my entire school library in San Francisco, home of the nation's",
+      "method": "锚点：学校图书馆资料少；同义改写：Little information can be found about Chinese immigrants ↔ a page about early Chinese immigrants 数量上位：一页=很少 in the author's school library ↔my entire school library 人称转换同指 一位中学教师正在努力帮助学生了解中国移民对美国做出的贡献。",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "J",
+      "stmt": "A middle school teacher is making a great effort to help students learn about the contributions made by Chinese immigrants to America.",
+      "evidence": "Wong, a middle school teacher during the school year, hopes he's exposing the students to",
+      "method": "锚点：中学教师助学华人贡献；同义改写：A middle school teacher is making a great effort ↔ Wong, a middle school teacher during the school year, hopes he's exposing the students 身份原词+努力概括 contributions made by Chinese immigrants to America ↔ how Chinese Americans contributed to the U.S. 名词化+国名同指",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "F",
+      "stmt": "No Asian Americans were included in the list of historical figures recommended for study in K-12 classrooms.",
+      "evidence": "Of the nearly 100 Americans recommended to be studied, 77% were white, 18% were African",
+      "method": "锚点：推荐名单中零亚裔；同义改写：No Asian Americans were included ↔None were Asian American No=None的否定等值 list of historical figures recommended for study in K-12 classrooms ↔ nearly 100 Americans recommended to be studied 推荐研究名单概括上位 美国明显缺乏具有多元文化视角的教师来应对课程挑战。",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "H",
+      "stmt": "There is an obvious lack of teachers with a multicultural perspective to meet the curriculum challenges in America.",
+      "evidence": "Teachers with a multicultural background or training could perhaps overcome such",
+      "method": "锚点：缺多元背景教师；同义改写：obvious lack of teachers with a multicultural perspective ↔ Teachers with a multicultural background or training could perhaps overcome such curriculum challenges, but they're few and far between 习语「寥寥无几」=「明显缺乏」 curriculum challenges in America ↔such curriculum challenges 课程难题原词复现",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "D",
+      "stmt": "Students of ethnic backgrounds learn better from a multicultural curriculum.",
+      "evidence": "Students of color are more engaged and earn better grades when they see themselves in",
+      "method": "锚点：少数族裔学生学得更好；同义改写：Students of ethnic backgrounds ↔Students of color 族裔学生的同义改写 learn better ↔more engaged and earn better grades 学习表现的概括上位 from a multicultural curriculum ↔gain from a multicultural curriculum 多元课程原词复现 现在美国越来越多的高中正在将族裔研究纳入其课程。",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "K",
+      "stmt": "Now more and more high schools in America are including ethnic studies in their curriculums.",
+      "evidence": "Some school districts, including San Francisco and Los Angeles, already offer ethnic studies",
+      "method": "锚点：越来越多高中开族裔课；同义改写：more and more high schools in America are including ethnic studies in their curriculums ↔ High schools in Portland, Chicago, and elsewhere have either implemented or will soon introduce ethnic studies classes 列举上位为趋势 including ethnic studies in their curriculums ↔offer ethnic studies at their high schools include=offer的同义改写 一项对部分K-12年级教科书和教师手册的研究显示,亚裔美国人在其中的呈现不充分且不恰当。",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "G",
+      "stmt": "A study of some K-12 textbooks and teacher manuals showed that Asian Americans were inadequately and improperly represented in them.",
+      "evidence": "His 2016 study of K-12 social studies textbooks and teacher manuals found that Asian",
+      "method": "锚点：K-12课本研究的发现；同义改写：study of some K-12 textbooks and teacher manuals ↔ His 2016 study of K-12 social studies textbooks and teacher manuals 研究对象原词复现 Asian Americans were inadequately and improperly represented ↔ Asian Americans were poorly represented at best, and subjected to racist caricatures(拙劣的 模仿) at worst 两极程度对位为两个副词 在大学上课时,作者意识到他所学教科书中遗漏了大量关于亚裔美国人的信息。",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "C",
+      "stmt": "When taking a class in college, the author realized that a lot of information about Asian Americans was left out of the textbooks he studied.",
+      "evidence": "I finally had the opportunity to learn about Asian Americans like myself, and how we became",
+      "method": "锚点：大学课上的醒悟；同义改写：When taking a class in college ↔ when I took an introductory class on Asian-American history in college 时间状语原词复现 a lot of information about Asian Americans was left out of the textbooks ↔ how much had been missing in my textbooks left out=missing的同义改写 一位亚裔美国人研究教授更加重视教师培训而非教师背景。",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "I",
+      "stmt": "An Asian-American studies professor placed greater emphasis on teacher training than on teachers' background.",
+      "evidence": "She added that it's not so much about the teacher's background, but about training.",
+      "method": "锚点：培训比背景重要；同义改写：An Asian-American studies professor ↔ Allyson Tintiangco-Cubales, an Asian-American studies professor at San Francisco State University 身份头衔原词复现 placed greater emphasis on teacher training than on teachers' background ↔ it's not so much about the teacher's background, but about training 「不那么…而是…」=「更强调」",
       "words": []
      }
     ]
@@ -10724,6 +13826,388 @@ var READ_BANK =  [
    }
   },
   {
+   "id": "2021-12-3",
+   "ym": "2021年12月",
+   "set": "第3套",
+   "theme": "Most of us spend much more time with digital media than we d",
+   "cloze": {
+    "title": "2021年12月英语四级（第3套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "amount",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "answer",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "avoid",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "aware",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "depart",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "drastically",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "fear",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "limited",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "mechanical",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "result",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "review",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "rigorous",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "tend",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "timidity",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "typically",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "The sheets are damp with sweat. You're cold, but your heart is racing as if a killer just chased you down a dark street. It was just a nightmare, you tell yourself; there's nothing to be afraid of. But you're still filled with",
+      26,
+      "."
+     ],
+     [
+      "Given how unsettling and haunting nightmares can be, is there a way for dreamers to",
+      27,
+      ", or even turn off, these bad dreams as they happen?"
+     ],
+     [
+      "Research is",
+      28,
+      ", but some studies suggest that people who can master lucid dreaming—that is, the ability to be",
+      29,
+      "that a nightmare is happening and possibly even control it without waking up—may hold the",
+      30,
+      "."
+     ],
+     [
+      "Nightmares are part of the human experience, especially for kids. Doctors",
+      31,
+      "don't consider occasional nightmares a problem. They can just be symptoms of a sleep disorder that can",
+      32,
+      "from an unpleasant experience, stress, or certain drugs."
+     ],
+     [
+      "To treat the disorder, there are a number of medicines and therapies that are backed by",
+      33,
+      "research, according to the American Academy of Sleep Medicine, which analyzed the available research on the treatment of nightmare disorder in a recent",
+      34,
+      "published in the Journal of Clinical Sleep Medicine."
+     ],
+     [
+      "However, nightmares are complicated, and researchers are still struggling to understand them, said Dr. Rachel Salas, an expert on sleep disorders and an associate professor at Johns Hopkins Medicine in Baltimore. What we do know is that people",
+      35,
+      "to have different kinds of nightmares at different points during the sleep cycle."
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "G",
+      "word": "fear",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：介词 with 后作宾语。上文 your heart is racing as if a killer just chased you down a dark street 与 there's nothing to be afraid of 都在写\"害怕\";be filled with fear\"满心恐惧\"正好收住这股噩梦惊 醒后的情绪,语义最贴。。竞争词：N) timidity 义近但指\"性格胆小\",非当下情绪 timidity\"胆怯、羞怯\"指人一贯的性格弱点,而这里是噩梦惊醒后\"此刻的恐惧\",该用 fear 这种即时 情绪词,timidity 与 afraid 的瞬时语境不符。 A) amount 语义不搭,filled with amount 不成立 amount\"数量\"是中性计量词,人不会\"充满数量\",与恐惧情绪无关。 B) answer 答案与情绪语境无关 answer\"答案\"放在\"满心……\"处不合逻辑,人不会被\"答案\"填满,排除。 K) review 综述/评论,与个人惊恐情绪不搭 review\"综述、评论\"是书面学术词,放在描写人被噩梦吓到的情绪句里语义不通。",
+      "evidence": "承接上文\"被吓到\",filled with fear = 充满恐惧",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "C",
+      "word": "avoid",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：不定式 to 后,要填动词原形。avoid 是及物动词\"避免、躲开\",和 turn off(关掉)并列,共同支配 these bad dreams;句意\"有 没有办法让做梦者避开、甚至关掉这些噩梦\",逻辑顺畅。。竞争词：E) depart depart 是不及物动词,不能直接带宾语 depart 意为\"离开\",一般不及物(depart from),无法像 turn off 那样直接接 these bad dreams 作宾语,与并列结构要求不符。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "avoid 与 turn off 并列,意为\"避开\"噩梦",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "H",
+      "word": "limited",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：be 动词后作表语。Research is __(28)__, but some studies suggest... 中 but 表转折:\"研究有限,但有些研究表 明……\";limited\"有限的\"与后文\"but 有部分研究\"的让步—转折逻辑严丝合缝,也呼应全文 researchers are still struggling to understand them\"研究者仍在努力理解\"。。竞争词：I) mechanical 机械的,与 but 转折逻辑不搭 mechanical\"机械的\"说 Research is mechanical 语义怪异,也无法和后面 but 形成\"虽不足但仍 有发现\"的转折,逻辑断裂。",
+      "evidence": "but 转折提示\"研究有限\"",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "D",
+      "word": "aware",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：be 动词 to be 后作表语。aware 构成 be aware that...\"意识到……\";本段在解释清醒梦 lucid dreaming,即 the ability to be __(29)__ that a nightmare is happening and possibly even control it\"能意识到噩 梦正在发生甚至加以控制的能力\",aware 精准对应。。竞争词：H) limited limited 不接 that 从句,语义也不搭 limited\"有限的\"不构成 be limited that 结构,也无法表达\"意识到噩梦发生\"的意思,与清醒梦语境 无关。 I) mechanical 机械的,与\"意识到\"语义冲突 mechanical\"机械的、呆板的\"既不接 that 从句,也和\"察觉到噩梦\"这种意识活动相反,排除。 L) rigorous 严谨的,通常修饰研究而非人的意识 rigorous\"严谨、严格\"多修饰 research/standard,不说 be rigorous that...,放在\"意识到噩梦\"处 语义不通。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "be aware that = 意识到,正配清醒梦",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "B",
+      "word": "answer",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：动词 hold + 定冠词 the 后,作宾语名词。本段问\"能否控制噩梦\",说会清醒梦的人 may hold the __(30)__;hold the answer\"握有答 案/解决办法\"正好回应前文 is there a way ... to __(27)__, or even turn off, these bad dreams 的设问,逻辑闭环。。竞争词：K) review 综述不能\"被人掌握\"以解决问题 review\"综述\"是 34 题语境(a recent review)的词;hold the review 不构成\"掌握解决之道\"的意 思,且该词另有更贴的空,此处不选。 A) amount hold the amount 语义空泛,不回应设问 amount\"数量\"放在 hold the 后讲不出\"掌握解决办法\"之意,与上文\"有没有办法控制噩梦\"的问题 对不上。",
+      "evidence": "hold the answer = 掌握答案/解决之道",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "O",
+      "word": "typically",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：插在主语与动词之间,只能是副词。句意是医生\"通常\"不把偶尔做噩梦当成问题,typically 表示\"一般情况下、惯常如此\",和 occasional nightmares 这种\"偶尔\"的语境正好呼应。。竞争词：F) drastically 语义不搭:不存在\"剧烈地不认为\" drastically 意为\"剧烈地、大幅度地\",通常修饰 change/reduce 这类有程度变化的动词;说医生 drastically don't consider(剧烈地不认为)讲不通,程度副词配不上\"认为\"这个心理动词。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "表达医生\"通常、一般\"的态度",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "J",
+      "word": "result",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：助动词 can 后 + 介词 from,要填动词原形。result 与 from 搭配 result from 意为\"由……引起\";that can __(32)__ from an unpleasant experience, stress, or certain drugs 列举的正是噩梦/睡眠障碍的几个起因,语义完全 对上。。竞争词：E) depart depart from 是\"偏离\",语义指向反 depart 虽也能接 from,但 depart from 意为\"离开、偏离\",而空后 an unpleasant experience, stress, or certain drugs 是\"起因\",需要的是\"由此产生\",depart 方向正好相反。 C) avoid avoid 不接 from,搭配不成立 avoid 是及物动词,直接接宾语(avoid something),不说 avoid from;接在 from 前不合语法, 排除。",
+      "evidence": "result from = 起因于,正好接成因",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "L",
+      "word": "rigorous",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：名词 research 前作定语。rigorous\"严谨的\"与 research 是高频搭配;there are a number of medicines and therapies that are backed by __(33)__ research 说这些疗法\"有……研究支持\",要支持就得 是\"严谨的\"研究,褒义且语义贴切。。竞争词：H) limited 义反:有限的研究不足以\"支持\"疗法 limited\"有限的\"是贬义,limited research 表\"研究不足\",与 backed by\"有研究支撑\"的肯定语气 矛盾——支撑疗法靠的是充分严谨的研究,不是有限的。 I) mechanical 搭配不成立:不说\"机械的研究\" mechanical\"机械的\"通常修饰机器/动作,mechanical research 不是常见搭配,放在医学研究语境 里语义不通。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "rigorous research = 严谨的研究,褒义且常见搭配",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "K",
+      "word": "review",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：形容词 recent 后 + 介词短语修饰,作名词。review 作名词意为\"综述、评述\";上文说学会 analyzed the available research on the treatment of nightmare disorder\"分析了现有研究\",这种成果正是发表在 the Journal of Clinical Sleep Medicine 上的一篇\"综述\",a recent review 搭配自然、语义吻合。。竞争词：A) amount 数量不能\"发表在期刊上\" amount\"数量\"无法被 published in a journal 限定,一篇能发表的成果应是 review/study/paper 这类文献,amount 语义不搭。",
+      "evidence": "a recent review = 一篇近期综述,配发表于期刊",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "M",
+      "word": "tend",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语后缺谓语,且后接 to do。tend 接不定式构成 tend to do,意为\"倾向于、往往会\";people __(35)__ to have different kinds of nightmares at different points 说\"人们往往在睡眠周期的不同阶段做不同的噩 梦\",这是陈述规律,语义贴切。。竞争词：E) depart 搭配与语义都不对 depart 意为\"离开、出发\",常说 depart from,不接 to have 这样的不定式;说\"人们离开去做噩 梦\"既不合搭配也不合句意。 W O R D B A N K · 词库分类表 15 个候选词 · 词性与词义 选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。 下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干 扰词。 A) amount 名词 动词 数量,总额;(动词)总计 干扰词 · 未选用 B) answer 名词 动词 答案,解决办法;(动词)回答 用于第 30 空 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） C) avoid 动词 避免,躲开 用于第 27 空 D) aware 形容词 意识到的,察觉到的 用于第 29 空 E) depart 动词 离开,出发 干扰词 · 未选用 F) drastically 副词 剧烈地,大幅度地 干扰词 · 未选用 G) fear 名词 动词 恐惧,害怕 用于第 26 空 H) limited 形容词 有限的,不充分的 用于第 28 空 I) mechanical 形容词 机械的,呆板的 干扰词 · 未选用 J) result 动词 名词 (动词,常与 from 连用)起因于,由……造成;(名词) 结果 用于第 32 空 K) review 名词 动词 综述,评论,审查;(动词)回顾,审阅 用于第 34 空 L) rigorous 形容词 严谨的,严格的 用于第 33 空 M) tend 动词 (常与 to 连用)倾向于,往往会 用于第 35 空 N) timidity 名词 胆怯,羞怯 干扰词 · 未选用 O) typically 副词 通常,一般而言 用于第 31 空 全文主旨 噩梦与清醒梦：能否控制并治疗噩梦 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 全文围绕噩梦展开：开篇用 It was just a nightmare, you tell yourself 把场景定在一场噩梦上,随 后追问能不能 turn off, these bad dreams,再谈清醒梦、噩梦的成因与治疗。读懂这条主线,后面 每个空填什么词才有语境可对。 D I S T R A C T O R S · 干扰词复盘 这 5 个词始终没被任何空选用 词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该 填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。 A) amount 最像 34 题的名词,但不能\"被发表\" amount 是名词,词性上能进 26/30/34 任一名词空;最像 34 题 a recent __(34)__ published in...,但\"数 量\"无法 published in a journal,一看后置的\"发表\"修饰即可识破。 E) depart 最像 32 题,depart from 形似却义反 depart 能接 from,极像 32 题 can __(32)__ from an unpleasant experience 的答案;但 depart from 是\"偏离\",而这里要\"由……引起\",方向相反——记住 result from 才表\"起因\"。 F) drastically 唯一陪跑 31 题的副词,搭配不成立 drastically 是仅有的两个副词之一,天然进 31 题候选;但\"drastically don't consider(剧烈地不认为)\"搭 不出来,程度副词配不上\"认为\"这类心理动词,故被 typically 挤掉。 I) mechanical 陪跑 28/33 两个形容词空,搭配均不通 mechanical 是形容词,词性上能争 28 题(Research is...)和 33 题(...research);但\"机械的研究/机械的(状 况)\"都不是常见、合逻辑的搭配,语义一掂量即出局。 N) timidity 最像 26 题,与 fear 义近但侧重不同 timidity\"胆怯\"是名词,和 26 题 filled with __(26)__ 的\"怕\"沾边,极易误选;但它指一贯的性格弱点,而空 处是噩梦惊醒后\"此刻的恐惧\",该用即时情绪词 fear。 S E N T E N C E I N S I G H T S · 句子精讲 7 句真题句逐层精讲 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲 解与真题高频词。点击句子进入完整解析。 You're cold, but your heart is racing as if a killer just chased you down a dark street. 第1段，第2句 It was just a nightmare, you tell yourself; there's nothing to be afraid of. 第1段，第3句 Research is limited, but some studies suggest that people who can master lucid dreaming—that is, the ability to be aware that a nightmare is happening and possibly even control it without waking up—may hold the answer. 第3段，第1句 Doctors typically don't consider occasional nightmares a problem. 第4段，第2句 To treat the disorder, there are a number of medicines and therapies that are backed by rigorous research, according to the American Academy of Sleep Medicine, which analyzed the available research on the treatment of nightmare disorder in a recent review published in the Journal of Clinical Sleep Medicine. 第5段，第1句 However, nightmares are complicated, and researchers are still struggling to understand them, said Dr. Rachel Salas, an expert on sleep disorders and an associate professor at Johns Hopkins Medicine in Baltimore. 第6段，第1句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） What we do know is that people tend to have different kinds of nightmares at different points during the sleep cycle. 第6段，第2句 H I G H - F R E Q U E N C Y · 真题高频词 本篇出现的 26 个英语四级真题高频词 下列单词既在本篇英文短文中出现，又是 英语四级 历年真题的高频词（在该考试真题中 出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看 该词的释义、音标、词形与真题例句。 nightmare B1 n. 可怕的经历 本篇8 次 · 真题 16 句 disorder B2 n. 疾病 本篇4 次 · 真题 12 句 researcher B2 n. 研究人员 本篇1 次 · 真题 239 句 tend B1 v. 倾向于，往往会 本篇1 次 · 真题 137 句 professor B1 n. 教授（大学教师的最高职称） 本篇1 次 · 真题 105 句 stress B1 n. 压力 本篇1 次 · 真题 102 句 expert B1 n. 专家 本篇1 次 · 真题 89 句 according B1 prep. 根据 本篇1 次 · 真题 88 句 struggle B1 v. 奋斗 本篇1 次 · 真题 54 句 publish B1 v. 出版，发行（书籍、杂志等） 本篇1 次 · 真题 50 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） available A2 adj. 可获得的 本篇1 次 · 真题 48 句 associate B2 v. 联系 本篇1 次 · 真题 45 句 aware A2 adj. 知道的 本篇1 次 · 真题 30 句 journal B1 n. 杂志 本篇1 次 · 真题 29 句 symptom B2 n. 症状 本篇1 次 · 真题 25 句 cycle B1 n. 循环 本篇1 次 · 真题 23 句 limited B1 adj. 有限的 本篇1 次 · 真题 23 句 typically B1 adv. 通常，一般 本篇1 次 · 真题 22 句 academy B2 n. 学院 本篇1 次 · 真题 20 句 complicated B2 adj. 复杂的 本篇1 次 · 真题 20 句 therapy B2 n. 治疗 本篇1 次 · 真题 16 句 analyze B2 v. 分析 本篇1 次 · 真题 15 句 possibly B1 adv. 可能，也许 本篇1 次 · 真题 15 句 chase B1 v. 追赶,追逐 本篇1 次 · 真题 11 句 clinical B2 adj. 临床的 本篇1 次 · 真题 10 句 dreaming A2 v. 做梦 本篇1 次 · 真题 10 句 V O C A B U L A R Y · 词汇难度分布 全文 105 词按 CEFR 难度累积覆盖 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 带空短文去重后共 105 个单词，按欧框 CEFR 等级统计。每根柱表示「该等级及以下」 的累积占比（CDF），最右一柱为 100%。B2 以上（C1/C2）为高阶词，本篇共 2 个 · 约 2%。 43% A1 及以下 63% A2 及以下 87% B1 及以下 98% B2 及以下 100% C1 及以下 100% C2 及以下 每柱为「按 CEFR 等级及以下」的累积覆盖率（CDF）· 数据为全文去重词 105 个 · 末柱为 100% 去重总词数 105 B2 以上难词 2% B1 及以下覆盖 87% 英语四级 2021年12月·第3套 · 全卷构成 Part I 写作 题目解析 → Part II 听力 与2021年12月第2套共用 · 题目解析 → Part III Section A 完形填空（选词填空） 本题 Part III Section B 长篇阅读（信息匹配） 题目解析 → Part III Section C (1) 阅读理解（四选一） 题目解析 → Part III Section C (2) 阅读理解（四选一） 题目解析 → Part IV 汉译英（段落翻译） 题目解析 → 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "tend to do 固定搭配,意为\"往往会\"",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2021年12月英语四级（第3套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "Most of us spend much more time with digital media than we did a decade ago. But today's teens have grown up with smartphones. Compared with teens a couple of decades ago, the way they interact with traditional media like books and movies is fundamentally different."
+     ],
+     [
+      "B",
+      "Analysis of surveys of over one million teens in the United States collected since 1976 reveals a major shift in how teens are spending their leisure time. Paper books are being ignored, in favor of screens. Digital devices are changing other behaviors, too. More and more, young people choose spending time on their electronic devices over engaging in other activities, regardless of the type. Indeed, by 2016, the average American high school senior said they spent six hours a day writing text messages, on social media, and online during their free time. And that covers just three activities, and if other digital media activities were included, that estimate would no doubt rise."
+     ],
+     [
+      "C",
+      "Teens did not always spend that much time with digital media. Online time has doubled since 2006, and social media use has moved from a periodic activity to a daily one in the same period. By 2016, nearly nine out of ten young women in the 12th grade said they visited social media sites every day. Meanwhile, time spent playing video games rose from under an hour a day to an hour and a half on average. One out of ten American 8th grade students in 2016 spent 40 hours a week or more playing video games. Let me emphasize that this is equal to the time most adults spend per week at work."
+     ],
+     [
+      "D",
+      "If teens are spending so much time using electronic devices, does that mean they have to give up some other activities? Maybe not. Over the years, many scholars have insisted that time online does not necessarily take away time spent engaging with traditional media or on other activities. Some people, they argue, are just more interested in certain kinds of media and entertainment. Thus, using more of one type of media does not necessarily mean less of the other."
+     ],
+     [
+      "E",
+      "That may be true, but that still does not tell us much about what happens across a whole generation of people when time spent on digital media grows. Large surveys conducted over the course of many years tell us that American youth are not going to the cinema nearly as often as they did in the past. While 70 percent of 8th and 10th grade students used to go to the movies once a month or more, now only about half do this. More and more, watching a movie is something teens choose to do on their electronic devices. Why is this a problem? One reason is that going to the cinema is generally a social activity. Now, watching movies is something that most teens do alone. This fits a larger pattern. In another analysis, researchers found that today's teens go out with their friends much less often than previous generations did."
+     ],
+     [
+      "F",
+      "But the trends related to movies are less disturbing compared with the change in how teens spend their time. Research has revealed an enormous decline in reading. In 1980, about 60 percent of senior high school students said they read a book, newspaper or magazine every day that was not assigned for school. By 2016, only 16 percent did. This is a huge drop and it is important to note that this was not merely a decline in reading paper books, newspapers or magazines. The survey allowed for reading materials on a digital device."
+     ],
+     [
+      "G",
+      "Indeed, the number of senior high school students who said they had not read any books for pleasure in the last year was one out of three by 2016. That is triple the number from two decades ago. For today's youth, books, newspapers and magazines have less and less of a presence in their daily lives. Of course, teens are still reading. But they are generally reading short texts. Most of them are not reading long articles or books that explore deep themes and require critical thinking and reflection. Perhaps not accidentally, in 2016 reading scores were the lowest they have ever been since 1972."
+     ],
+     [
+      "H",
+      "This might present problems for young people later on. When high school students go on to college, their past and current reading habits will influence their academic performance. Imagine going from reading texts as short as one or two sentences to trying to read entire books written in complex language and containing sophisticated ideas. Reading and comprehending longer books and chapters takes practice, and American teens are no longer getting that practice."
+     ],
+     [
+      "I",
+      "So how can this problem be solved? Should parents and teachers take away teens' smartphones and replace them with paper books? Probably not. Research has shown that smartphones are currently American teens' main form of social communication. This means that, without a smartphone, teens are likely to feel isolated from their peers. However, that does not mean teens need to use electronic devices as often as they do now. Data connecting excessive digital media time to mental health issues suggests a limit of two hours a day of free time spent with screens, a restriction that will also allow time for other activities—like going to the movies with friends or reading longer, more complicated texts."
+     ],
+     [
+      "J",
+      "The latter is especially important. I would argue that of all the changes brought about by the widespread use of digital devices, the huge decline in reading is likely to have the biggest negative impact on today's teens because reading books and longer articles is one of the best ways to learn critical thinking. It helps people to understand complex issues and to separate fact from fiction. Thus, deep reading is crucial for being a good citizen, a successful college student and a productive employee. If serious reading dies, a lot will go with it."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "E",
+      "stmt": "Many years' surveys reveal that young people in America are going to the cinema much less often than they used to.",
+      "evidence": "Large surveys conducted over the course of many years tell us that American youth are not",
+      "method": "锚点：电影院光顾减少；同义改写：young people in America ↔American youth 主语同义替换 going to the cinema much less often than they used to ↔ not going to the cinema nearly as often as they did in the past 比较级与否定 as...as 同义 Many years' surveys reveal ↔Large surveys conducted over the course of many years tell us 信息出处同义改写 调查分析显示,美国青少年现在把闲暇时间花在数字设备上,而不是阅读纸质书籍。",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "B",
+      "stmt": "Survey analysis shows American teens now spend their leisure time on digital devices rather than reading printed books.",
+      "evidence": "Analysis of surveys of over one million teens in the United States collected since 1976",
+      "method": "锚点：数字设备代替印刷书；同义改写：Survey analysis shows ↔ Analysis of surveys of over one million teens in the United States collected since 1976 reveals 信息出处同义概括 spend their leisure time on digital devices rather than reading printed books ↔ Paper books are being ignored, in favor of screens 对比方向同义替换",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "G",
+      "stmt": "The number of senior high schoolers not reading books for pleasure in a year increased three times over 20 years.",
+      "evidence": "Indeed, the number of senior high school students who said they had not read any books for",
+      "method": "锚点：一年不读书人数翻三倍；同义改写：The number of senior high schoolers not reading books for pleasure in a year ↔ the number of senior high school students who said they had not read any books for pleasure in the last year 主体范围逐词对当 increased three times over 20 years ↔triple the number from two decades ago 倍数与时长的等值替换 38. The number of senior high schoolers not reading books for pleasure in a year increased three times over 20 years. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "D",
+      "stmt": "Many scholars claim that spending time on electronic devices doesn't necessarily mean a decrease of time for other activities.",
+      "evidence": "Over the years, many scholars have insisted that time online does not necessarily take away",
+      "method": "锚点：学者：电子设备不必然挤占其他活动；同义改写：Many scholars claim ↔many scholars have insisted 言说动词同义替换 spending time on electronic devices doesn't necessarily mean a decrease of time for other activities ↔ time online does not necessarily take away time spent engaging with traditional media or on other activities 不必然挤占的双重否定对当 大多数人与数字媒体互动的时间比十年前多得多。",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "A",
+      "stmt": "Most people spend much more time interacting with digital media than they did ten years ago.",
+      "evidence": "Most of us spend much more time with digital media than we did a decade ago.",
+      "method": "锚点：比十年前多花时间在数字媒体；同义改写：Most people ↔Most of us 主语同义替换 spend much more time interacting with digital media than they did ten years ago ↔ spend much more time with digital media than we did a decade ago 时间坐标与比较结构原样复现 作者声称,如果我们不再阅读书籍和较长的文章,将是一个巨大的损失。",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "J",
+      "stmt": "The author claims that it will be a great loss if we no longer read books and longer articles.",
+      "evidence": "If serious reading dies, a lot will go with it.",
+      "method": "锚点：作者主张：不再读书将是巨大损失；同义改写：if we no longer read books and longer articles ↔If serious reading dies 条件句同义改写 it will be a great loss ↔a lot will go with it 损失隐喻的字面还原 The author claims ↔I would argue 作者口吻与第一人称论断对应",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "C",
+      "stmt": "Over a decade or so, American teens' social media use shifted from an occasional activity to a routine one.",
+      "evidence": "Online time has doubled since 2006, and social media use has moved from a periodic activity",
+      "method": "锚点：十多年间社媒由偶尔变日常；同义改写：American teens' social media use ↔social media use 主体范围对当 shifted from an occasional activity to a routine one ↔ has moved from a periodic activity to a daily one from X to Y 结构对换 Over a decade or so ↔Online time has doubled since 2006 十多年时段的对应 42. Over a decade or so, American teens' social media use shifted from an occasional activity to a routine one. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "F",
+      "stmt": "A more disturbing trend in America today is that teens are spending far less time reading than around four decades ago.",
+      "evidence": "But the trends related to movies are less disturbing compared with the change in how teens",
+      "method": "锚点：更令人担忧：青少年读书时间比四十年前少得多；同义改写：A more disturbing trend in America today is that teens are spending far less time reading ↔ the trends related to movies are less disturbing compared with the change in how teens spend their time 比较级镜像还原 around four decades ago ↔In 1980 时间坐标对当 teens are spending far less time reading than around four decades ago ↔ In 1980, about 60 percent of senior high school students said they read a book, newspaper or magazine every day that was not assigned for school. By 2016, only 16 percent did 数字对比作为支撑",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "B",
+      "stmt": "Some five years ago, high school seniors in America generally spent more than six hours a day on electronic devices.",
+      "evidence": "Indeed, by 2016, the average American high school senior said they spent six hours a day",
+      "method": "锚点：高三生每天六小时以上用电子设备；同义改写：high school seniors in America ↔the average American high school senior 主体身份原样对当 more than six hours a day on electronic devices ↔ six hours a day writing text messages, on social media, and online during their free time 六小时核心数字与电子设备类活动对当 Some five years ago ↔by 2016 近似时间坐标对当",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "E",
+      "stmt": "It was found that American youngsters today don't socialize nearly as much as the earlier generations.",
+      "evidence": "In another analysis, researchers found that today's teens go out with their friends much less",
+      "method": "锚点：青少年线下社交不如以前；同义改写：American youngsters today ↔today's teens 主体同义替换 don't socialize nearly as much as the earlier generations ↔ go out with their friends much less often than previous generations did 上位动词与具体短语的对当 44. Some five years ago, high school seniors in America generally spent more than six hours a day on electronic devices. 45. It was found that American youngsters today don't socialize nearly as much as the earlier generations. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2021-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
    "id": "2022-06-1",
    "ym": "2022年6月",
    "set": "第1套",
@@ -11912,6 +15396,397 @@ var READ_BANK =  [
    }
   },
   {
+   "id": "2022-09-1",
+   "ym": "2022年9月",
+   "set": "第1套",
+   "theme": "At whatever grade level teachers find themselves, from kinde",
+   "cloze": {
+    "title": "2022年9月英语四级（第1套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "accommodate",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "accordingly",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "acquiring",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "bothered",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "fortune",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "fulfilling",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "identify",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "literally",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "opposite",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "profession",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "purpose",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "ranked",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "released",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "similarly",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "wrong",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "Public perception of success in the U.S. might be totally misguided."
+     ],
+     [
+      "While 92% of people believe others care most about fame and",
+      26,
+      ", fewer than 10% factor those qualities into their own success. This is according to the newly",
+      27,
+      "study by Harvard Graduate School of Education professor Todd Smith. Smith says he was",
+      28,
+      "by how past studies on success \"assumed what people will care about.\" In this study, his team \"went the",
+      29,
+      "direction\" by spending years carrying out individual interviews and group surveys to see what people really talk about when they talk about success."
+     ],
+     [
+      "As a scientist, Smith",
+      30,
+      "studied individuality for a living, and even he was surprised to find younger respondents cared more about having a",
+      31,
+      "in life. Those between the ages of 18 and 34 prioritized it most, and that prioritization dropped off as respondents' ages went up. Perhaps this is because older people had fewer options when they were starting their careers, at a time when values focused more on stable incomes than",
+      32,
+      "personal missions."
+     ],
+     [
+      "Other trends included an emphasis on the importance of parenting. Being a parent",
+      33,
+      "very high across the priorities of all study participants. Ultimately, Smith hopes institutions will take note of these insights",
+      34,
+      "."
+     ],
+     [
+      "Higher education institutions tend to focus on preparing students for high-paying jobs. For such institutions, from universities to workplaces, to better",
+      35,
+      "people in the U.S., they'll need to understand \"what the American public highly prioritizes,\" Smith says."
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "E",
+      "word": "fortune",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：fame and ＿＿：and 并列一个名词。fame and fortune（名与利）是英语里押头韵的经典固定搭配。句意是“92% 的人认为别人 最看重名和利”，fortune＝财富，与 fame 并列恰成“名利”，且呼应全文“公众以为成功＝名 利、实则不然”的对比主旨。。竞争词：J) profession “职业”与 fame 不构成习惯并列 profession 是“职业”，fame and profession 不是惯用搭配，也偏离“别人只在乎名利”这层 意思。 K) purpose 正话反说，purpose 属“真实成功观”，留给 31 purpose（人生意义）恰恰是文中人们“自己”真正看重的东西，与“别人只看重 fame and …”的语 境唱反调；它是 31 空 having a __(31)__ in life 的答案，留着它。 33 34 35 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2022-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "fame and fortune＝名利，是固定搭配",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "M",
+      "word": "released",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：newly 与 study 之间缺过去分词作定语。研究/报告与“发布”搭配：a newly released study＝一项新近发布的研究，正好接上一句结 论的来源 This is according to the newly __(27)__ study。release a study 是学术语境里 的常见表达。。竞争词：C) acquiring -ing 主动义，与 study 不搭 acquiring 是现在分词，表“正在获得……的”主动义，study 不会主动去“获得”什么，a newly acquiring study 讲不通。 D) bothered 词义不对，研究不会“被困扰” bothered 意为“被困扰的”，a newly bothered study（新近被困扰的研究）语义荒谬，与“发布 研究”的语境完全无关。 F) fulfilling 义为“充实的”，且后面 28 题更需要它 fulfilling 表“令人有成就感的”，修饰 study 不通；且它在下文 32 空有更贴的去处，留着它。 L) ranked 搭配不成立，留给 33 题 a newly ranked study（新近被排名的研究）不通，ranked 表“排名、位列”，是 33 空 Being a parent __(33)__ very high 的固定用法，留着它。",
+      "evidence": "“新近发布的研究”是固定说法",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "D",
+      "word": "bothered",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：was ＿＿ by：被动结构里的过去分词。be bothered by 是固定搭配，意为“被……困扰、对……感到不安”。Smith 对过去研 究“assumed what people will care about”（想当然地假设人们在乎什么）这一做法感到 不满/困扰，正是他另起炉灶做新研究的动机，与下句 his team \"went the __(29)__ direction\"（走相反方向）顺理成章地衔接。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2022-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "was bothered by＝被……所困扰/感到不安",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "I",
+      "word": "opposite",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：the ＿＿ direction：the 与 direction 间作定语的名词。go the opposite direction＝“走相反的方向”，正好承接上句 Smith 对旧研究“想当然假设” 的不满 he was __(28)__ by how past studies ...——所以他的团队反其道而行，by spending years carrying out individual interviews and group surveys to see what people really talk about，用实地访谈去问人们真正在乎什么。opposite 在此作定语修 饰 direction。",
+      "evidence": "the opposite direction＝相反的方向",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "H",
+      "word": "literally",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语与动词 studied 之间插一个状语。Smith 是研究个体差异的科学家，literally studied individuality for a living＝“确实是以研 究个体差异为生”，literally 在这里起强调作用，凸显“连研究这行的他都没料到”的转折，与 后半句 and even he was surprised 呼应。。竞争词：B) accordingly 表“相应地”，无前因可承接 accordingly 意为“因此、据此”，需要前文有可据以行动的原因，这里只是陈述他的职业，用它 逻辑上接不上；它是 34 空的答案。 N) similarly 表“同样地”，需有可类比对象 similarly 表“与前述类似地”，需要前文有一个可对照的相似情形，此处没有，用它前后无可比 之处。",
+      "evidence": "literally 强调“确确实实、名副其实地”",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "K",
+      "word": "purpose",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：a ＿＿ in life：不定冠词 a 后接名词。have a purpose in life 是地道搭配，意为“人生有意义、有使命感”。下一句把它换说成 that prioritization 并与 stable incomes than __(32)__ personal missions（个人使命）呼 应——purpose 正是“personal mission”这层“人生意义”的概念，与全文“年轻人更看重人生 意义而非名利”的发现一致。。竞争词：J) profession “职业”不与 in life 搭、也偏离主旨 a profession in life 不是惯用表达，且“有一份职业”讲的是谋生，与本段强调年轻人看重“人生意 义”而非稳定收入的对比相悖。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2022-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "have a purpose in life＝人生有目标/意义",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "F",
+      "word": "fulfilling",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：＿＿ personal missions：名词短语前作定语。fulfilling personal missions＝“令人充实／有成就感的个人使命”。本段对比的是“老一辈更 看重稳定收入 (stable incomes) vs 年轻人更看重有意义的个人使命”，fulfilling 这一正向、 表“成就感”的形容词，恰好刻画年轻人追求的那种“有意义的”使命，与 31 空 purpose 一脉 相承。。竞争词：I) opposite “相反的”修饰 missions 语义不成立 opposite 表“相反的、对立的”，opposite personal missions（相反的个人使命）讲不通，且与 对比逻辑无关。 O) wrong 感情色彩为贬义，与正向追求冲突 wrong 是“错误的”，带贬义；这里要正面描述年轻人向往的使命，用 wrong personal missions （错误的个人使命）感情色彩相反、逻辑矛盾。",
+      "evidence": "fulfilling＝令人有成就感的，与 missions 同向",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "L",
+      "word": "ranked",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语 Being a parent 之后缺谓语动词。rank high 是固定搭配，意为“排名很高、位居前列”，正好接 very high：Being a parent __(33)__ very high＝“为人父母在所有受访者的优先项里排得很高”，与上一句 Other trends included an emphasis on the importance of parenting.（强调为人父母之重要） 一脉相承。。竞争词：C) acquiring -ing 形式不能单独作谓语 acquiring 是现在分词，单独不能充当谓语动词；且“获得很高”与 very high 也搭不上。 D) bothered 词义与“排名很高”无关 bothered 意为“困扰”，Being a parent bothered very high 既不通顺也无意义。 F) fulfilling 义为“充实的”，与 high 不搭，留给 32 fulfilling 是形容词“令人有成就感的”，不能跟 very high 构成“排名很高”，且它在 32 空有更贴 的位置。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2022-09-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "rank high＝排名靠前、位列很高",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "B",
+      "word": "accordingly",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：句末修饰动词短语 take note 的状语。前文摆出研究发现（人们真正看重的是人生意义、为人父母等），Smith 希望机构 take note of these insights accordingly＝“相应地、据此去关注这些洞见”，accordingly 承接 “根据上述发现 → 据此行动”的因果逻辑，与末段 they'll need to understand \"what the American public highly prioritizes\" 的导向一致。。竞争词：N) similarly 表“同样地”，缺可类比对象 similarly 需要前文给出一个相似情形来类比，这里是“据研究结论行动”的因果关系而非类比，用 它逻辑断裂。",
+      "evidence": "据研究结论“相应地”采取行动",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "A",
+      "word": "accommodate",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：to better ＿＿ people：to 后跟动词原形。末段说机构要了解 \"what the American public highly prioritizes\"（美国公众最看重什 么），目的是 to better accommodate people＝“更好地顾及/迁就人们（的真实需 求）”，accommodate 在此为“适应、满足某群体需求”，与“先懂公众所重、再据此服务好 他们”的逻辑严丝合缝。。竞争词：G) identify 义为“识别”，与“服务好人们”指向不符 identify people 是“辨认出人/确认身份”，而本句要表达的是机构去“迎合、服务好”公众的需 求，不是去“识别”他们，词义指向不对。",
+      "evidence": "accommodate people＝顾及、服务好人群的需求",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2022年9月英语四级（第1套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "At whatever grade level teachers find themselves, from kindergarten to the final class at medical or law school, few moments stir the emotions as deeply as when former students reappear years and often decades later with an update on where their journey has taken them and what resiliencies(韧性) have been the pavement on which they've traveled."
+     ],
+     [
+      "B",
+      "So it was when a recent letter came from Kelli Harding, a student 21 years ago in my Peace Studies summer course in Washington. The weekly tuition-free class, in a roomy space that Ralph Nader and his Public Citizen nonprofit group provided, was discussion-based and required no useless homework or exams. Just come in and figure out how to increase peace and decrease violence. And do it today, tomorrow is too late. The course attracted mostly congressional interns(实习生), with a few exceptions like Kelli who was in Washington as an AmeriCorps volunteer."
+     ],
+     [
+      "C",
+      "Her year-long service included comforting AIDS patients at a free health clinic and delivering meals to the homebound. It was a world apart from her undergraduate days at the University of California-Berkeley majoring in political science. The Washington experience, which Kelli would later call \"transformative\", was the fuel that carried her into medicine to earn a master's degree in public health from Columbia University and a medical degree from the University of Rochester, and almost two decades of practice as an emergency-room psychiatrist(精神科医生) at New York-Presbyterian Hospital and a clinical professor of psychiatry at Columbia University Irving Medical Center."
+     ],
+     [
+      "D",
+      "Kelli's letter, a literate update on both her personal and professional life, touched my heart, and especially so when saying that two decades later she still has the course text, \"Solutions to Violence,\" and that \"it remains one of my favorite possessions.\" She lives in Lower Manhattan with her husband, Padraic, whom she met on a flight to London, and their three boys."
+     ],
+     [
+      "E",
+      "If Kelli stands out, it's because she is also a gifted writer. Last month, Atria Books published her book The Rabbit Effect: Live Longer, Happier, and Healthier with the Groundbreaking Science of Kindness."
+     ],
+     [
+      "F",
+      "With a blending of free-flowing confessional prose and scholarly research found in 461 notes, Kelli met my expectations that her ideas and ideals would be sound and singular. \"Despite our scientific progress,\" she writes, \"Americans are remarkably unhealthy. In 2016, the United States ranked forty-third in the world for life expectancy. It is also by far the world's most expensive place to get sick.\""
+     ],
+     [
+      "G",
+      "Enter the rabbits—not those running around in our woodlands but ones serving in two month-long medical experiments to test the effects of eating a high-fat diet and the connections between cholesterol and heart disease. With similar diets, the expectations were that all the rabbits would have similar cloggings of their arteries(动脉堵塞). Yet one group had 60% fewer of them."
+     ],
+     [
+      "H",
+      "The reason? Instead of receiving the standard care given to lab animals, the 60% group was watched over by a newcomer to the lab who, Kelli writes, \"handled the animals differently. When she fed her rabbits she talked to them and petted them. She didn't just pass out food, she gave them love. The studies indicate something is missing in the traditional biomedical model. It wasn't diet or genetics that made a difference in which rabbits got sick and which stayed healthy. It was kindness.\""
+     ],
+     [
+      "I",
+      "Amid the political noise about Obamacare, Medicare, Medicaid, health insurance and thieving pharmaceutical(医药的) companies, Kelli Harding stands apart from the crowd calling for quick fixes, the simpler the better. She has walked too many miles in the halls of hospitals visiting too many far-gone patients and seeing too many medical mistakes to go along with conventional thinking."
+     ],
+     [
+      "J",
+      "\"The rabbit effect,\" she explains, means that \"when it comes to our health, we've been missing some crucial pieces: hidden factors behind what really makes us healthy. Factors like love, friendship, and dignity. The designs of our neighborhoods, schools, and workplaces. There's a social dimension to health that we've completely overlooked in our efforts to find the best and most cutting-edge medical care … Ultimately, what affects our health in the most meaningful ways has more to do with how we treat one another, how we live, and how we think about what it means to be human than with anything that happens in the doctor's office.\""
+     ],
+     [
+      "K",
+      "In more than a few passages, she relates the stories of men and women who came up against assembly-line medicine where patients were treated mostly as pieces of flesh. \"Clinically,\" she writes, \"it's common to see two patients with the same condition, such as recovering from a heart attack, have two very different courses based on seemingly irrelevant factors, such as their family relationships or their educational levels. In my practice, the sickest people I see often share similar backgrounds: loneliness, abuse, poverty, or discrimination. For them, the medical model isn't enough. It's like fixing up an airplane engine and ignoring that the pilot is on his third drink at the bar and a massive storm is overhead … To properly care for patients, we also need to care about the lives of the people getting the care.\""
+     ],
+     [
+      "L",
+      "Kelli wastes no time taking potshots at(随意批评) the medical establishment and its body-centered biomedicine methods. Instead, she remains positive, holding up for praise one of her medical school professors, George Engel, \"who always noticed not just a patient's physical condition but little details about her life, such as if she had family pictures up in her hospital room or flowers delivered. He was the kind of trusted doctor you'd feel relieved to see and welcome into the room with a sick family member. He'd sit down to talk with the patient not just about medical problems, but about her life and priorities. He built a large consultation service to address the holistic(整体的) needs of hospitalized patients, including psychological and social factors.\""
+     ],
+     [
+      "M",
+      "It's a guess how many George Engels in their white jackets are at work these days and another speculation on the number of Kelli Hardings the nation is blessed with. May the totals be large and getting larger."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "E",
+      "stmt": "Kelli Harding also distinguishes herself by her literary talent.",
+      "evidence": "If Kelli stands out, it's because she is also a gifted writer.",
+      "method": "锚点：literary talent 文学才能；同义改写：distinguishes herself ↔Kelli stands out 出类拔萃的同义替换 her literary talent ↔she is also a gifted writer 身份化为才能的名词化 Kelli Harding 认为美国的医疗模式不足以满足最需要帮助的患者。",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "K",
+      "stmt": "Kelli Harding doesn't think America's medical model is sufficient for patients who need help most.",
+      "evidence": "In my practice, the sickest people I see often share similar backgrounds: loneliness, abuse,",
+      "method": "锚点：medical model is sufficient 医学模式是否够用；同义改写：doesn't think America's medical model is sufficient ↔the medical model isn't enough 含蓄否定 = 直接否定 + 反义 patients who need help most ↔ the sickest people I see often share similar backgrounds: loneliness, abuse, poverty, or discrimination 最需要帮助的人 ↔ 病情最重的弱势人群",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "I",
+      "stmt": "Kelli Harding differs from those seeking quick and simple solutions to America's medical problems.",
+      "evidence": "Amid the political noise about Obamacare, Medicare, Medicaid, health insurance and",
+      "method": "锚点：quick and simple solutions 快速简单方案；同义改写：differs from those seeking quick and simple solutions ↔ stands apart from the crowd calling for quick fixes, the simpler the better 立场拉开距离的同义替换 America's medical problems ↔ Obamacare, Medicare, Medicaid, health insurance and thieving pharmaceutical(医药的) companies 上位概括 38. Kelli Harding differs from those seeking quick and simple solutions to America's medical problems. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2022-09-1/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "B",
+      "stmt": "Kelli Harding was a participant in a summer course the author taught.",
+      "evidence": "So it was when a recent letter came from Kelli Harding, a student 21 years ago in my Peace",
+      "method": "锚点：summer course the author taught 作者教的暑期课；同义改写：Kelli Harding was a participant ↔Kelli Harding, a student 21 years ago 参与者 ↔ 学生 a summer course the author taught ↔my Peace Studies summer course in Washington 所有格暗含\"我教\"",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "F",
+      "stmt": "According to Kelli Harding, scientific advances have not made Americans healthier, nor prolonged their life.",
+      "evidence": "\"Despite our scientific progress,\" she writes, \"Americans are remarkably unhealthy. In 2016,",
+      "method": "锚点：scientific advances 与 Americans healthier 的对比；同义改写：scientific advances have not made Americans healthier ↔ Despite our scientific progress,\" she writes, \"Americans are remarkably unhealthy 尽管 A 仍 B = A 没让 B 反过来 nor prolonged their life ↔the United States ranked forty-third in the world for life expectancy 排名 43 = 没延长寿命 39. Kelli Harding was a participant in a summer course the author taught. 40. According to Kelli Harding, scientific advances have not made Americans healthier, nor prolonged their life. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2022-09-1/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "D",
+      "stmt": "The author was deeply moved by what Kelli Harding wrote about her current life.",
+      "evidence": "Kelli's letter, a literate update on both her personal and professional life, touched my heart,",
+      "method": "锚点：deeply moved 被深深打动；同义改写：deeply moved ↔touched my heart 心动的主被动替换 what Kelli Harding wrote about her current life ↔ a literate update on both her personal and professional life 更新 ↔ 现在的生活",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "L",
+      "stmt": "George Engel, in treating his patients, not only looks into their symptoms but also into things like the emotional support they receive.",
+      "evidence": "Instead, she remains positive, holding up for praise one of her medical school professors,",
+      "method": "锚点：George Engel 专名；同义改写：not only looks into their symptoms but also into things like the emotional support they receive ↔ always noticed not just a patient's physical condition but little details about her life, such as if she had family pictures up in her hospital room or flowers delivered 症状 ↔ 身体状况；情感支持 ↔ 家人合影/送花 in treating his patients ↔He'd sit down to talk with the patient 看病 ↔ 与病人坐下交谈",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "H",
+      "stmt": "According to Kelli Harding, rabbits' health had more to do with humans' kindness to them than their diet or genetics.",
+      "evidence": "It wasn't diet or genetics that made a difference in which rabbits got sick and which stayed",
+      "method": "锚点：rabbits 与 kindness 的因果；同义改写：rabbits' health had more to do with humans' kindness to them ↔ It wasn't diet or genetics that made a difference in which rabbits got sick and which stayed healthy. It was kindness. 强调句 = 比较句的等价 than their diet or genetics ↔It wasn't diet or genetics 否定项 = 比较中的次要项 humans' kindness ↔she gave them love 善意 ↔ 给予爱",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "C",
+      "stmt": "What Kelli Harding went through in Washington changed her life.",
+      "evidence": "The Washington experience, which Kelli would later call \"transformative\", was the fuel that",
+      "method": "锚点：Washington 经历改变人生；同义改写：What Kelli Harding went through in Washington ↔ The Washington experience, which Kelli would later call \"transformative\" 经历的同义替换 changed her life ↔transformative 形容词 ↔ 动词短语",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "J",
+      "stmt": "A social aspect to health has not been taken into account in trying to provide the best medical care.",
+      "evidence": "There's a social dimension to health that we've completely overlooked in our efforts to find",
+      "method": "锚点：social aspect to health 健康的社会维度；同义改写：A social aspect to health ↔There's a social dimension to health aspect = dimension has not been taken into account ↔we've completely overlooked 忽视的同义被动化 in trying to provide the best medical care ↔ in our efforts to find the best and most cutting-edge medical care 介词短语原样替换",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
    "id": "2022-12-1",
    "ym": "2022年12月",
    "set": "第1套",
@@ -13077,6 +16952,408 @@ var READ_BANK =  [
       "stmt": "Some creative ideas have turned out to do harm to human society.",
       "evidence": "依据原文“Thinking creatively has given us modern medicine”及后续内容得出。",
       "method": "依据原文“Thinking creatively has given us modern medicine”及后续内容得出；题干creative ideas对应原文Thinking creatively，do harm to human society对应原文it has also given us poison and nuclear weapons以及Great benefit and great harm can come from the same human tendency，构成同义替换，说明创造性思维既带来益处也造成伤害；干扰项A仅提及教授邪恶课程，属答非所问；B讨论将他人标签为邪恶的风险，属无中生有；C以动画片类比，与创造力无关，属张冠李戴；D界定偏离社会规范的概念，未涉及创造力的危害，属偷换概念；E论述偏离规范可造就英雄，与题干方向相反，属过度推理；本题涉及的句子结构为现在完成时与并列连词but连接的转折复合句。",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "2023-03-1",
+   "ym": "2023年3月",
+   "set": "第1套",
+   "theme": "Congratulations on deciding to get married! While being marr",
+   "cloze": {
+    "title": "2023年3月英语四级（第1套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "wore",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "wildlife",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "suspect",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "struck",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "similar",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "quantity",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "overthrown",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "mess",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "intense",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "human",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "effective",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "delight",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "colorful",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "bore",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "alike",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "It's a fantasy that goes back centuries: a message in a bottle, carried ashore from far-off lands. Authors, artists and children",
+      26,
+      "have dreamed of such a gift from the sea."
+     ],
+     [
+      "This time, though, it's not a bottle that washes ashore. It's eggs—thousands of little toy eggs."
+     ],
+     [
+      "That's what happened on the German island of Langeoog this week."
+     ],
+     [
+      "Lying just off the North Sea coast, it found itself",
+      27,
+      "by an invasion of colored plastic eggs—much to the",
+      28,
+      "of local children, because the eggs contained toys."
+     ],
+     [
+      "Police",
+      29,
+      "the eggs came from a freighter that lost part of its cargo during an unusually",
+      30,
+      "storm, the worst to hit Germany's northeastern coast since 2006."
+     ],
+     [
+      "At any rate, what was lost has now been found by many of the community's littlest residents."
+     ],
+     [
+      "\"The surprise eggs have found their way to freedom,\" said Mayor Uwe Garrels. However, the joy of the moment",
+      31,
+      "off soon."
+     ],
+     [
+      "\"At first I thought this was a wonder, because everything was so",
+      32,
+      ", but then we realized that this is a huge",
+      33,
+      "in the end,\" said the mayor. He also noted the plastic bags and other materials that have washed ashore on the island can cause serious problems for",
+      34,
+      "."
+     ],
+     [
+      "Still, all these little eggs contained an extra treat with their toys. They",
+      35,
+      "notes from afar."
+     ],
+     [
+      "There was just one problem for the German children who received them: They were written in Russian."
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "O",
+      "word": "alike",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：主语 + ___ + have dreamed，插在主语与谓语间修饰整句。前文列举 Authors, artists and children三类主体，alike 置于其后表\"作家、艺术家和孩子 都一样（地做过这样的梦）\"，呼应开篇\"延续数百年的幻想\"。 31 32 33 34 35 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "alike 作副词表\"同样地、都\"，强调三类人\"都\"做过此梦",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "D",
+      "word": "struck",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：it found itself ___ by an invasion，过去分词作宾补。宾语是 an invasion of colored plastic eggs（彩蛋的\"入侵/大举涌来\"）。be struck by （遭…袭击）与 invasion 呼应，\"小岛发现自己被一场彩蛋入侵所袭\"，生动且搭配地道。。竞争词：G) overthrown overthrown 指\"推翻（政权）\"，对象错位 overthrow 用于推翻政府、制度，海岛被彩蛋\"推翻\"语义荒谬，与 invasion of eggs 不搭。",
+      "evidence": "be struck by 表\"遭受、被袭击\"，小岛被彩蛋\"大军\"侵袭",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "L",
+      "word": "delight",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：to the ___ of 结构里，定冠词 the 后必跟名词。下文给出原因 because the eggs contained toys——蛋里装着玩具，对孩子是大喜 事。\"much to the delight of local children\"（令当地孩子大喜）语义与搭配双双吻合。。竞争词：F) quantity 语义不对，孩子的是\"喜悦\"不是\"数量\" quantity 指数量，\"令孩子非常数量的是\"不通；且 much to the quantity of 不成立。 H) mess 感情色彩相反，mess 是后文市长用的贬义词 mess（烂摊子）是负面的，而这里说的是孩子因蛋里有玩具而开心，色彩相反。mess 留给第 33 空（this is a huge __(33)__）。 B) wildlife 语义不搭，且 wildlife 留给第 34 空 \"令当地孩子野生动物\"不通；wildlife 应填 cause serious problems for __(34)__。 J) human \"令孩子人类的\"语义不成立 human 在此既不能表达孩子的情绪反应，也不与 much to the ... of 框架搭配。",
+      "evidence": "蛋里有玩具，孩子\"非常高兴\"，且 much to the delight of 是固定表达",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "C",
+      "word": "suspect",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：Police ___ the eggs came...，主语 Police 后缺谓语。下文 the eggs came from a freighter that lost part of its cargo是警方推断的内容； suspect that... 正表\"警方怀疑/认为……\"，符合警方调查口吻。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "警方\"猜测\"蛋来自一艘失货货轮，suspect + 从句表推测",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "I",
+      "word": "intense",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：an unusually ___ storm，副词 + 空 + 名词，空作定语修饰 storm。同句下文 the worst to hit Germany's northeastern coast since 2006——自 2006 年以 来最严重的一场。an unusually intense storm（异常猛烈的风暴）与\"最严重\"互相印证。。竞争词：M) colorful 搭配荒谬，\"多彩的风暴\"不通，且 colorful 留给第 32 空 colorful 形容色彩，修饰 storm 不合常理；它对应 everything was so __(32)__说蛋的缤纷。 K) effective \"有效的风暴\"语义不成立 effective 多修饰方法、手段，与 storm 不搭。 E) similar \"相似的风暴\"无所指，且缺被比较对象 similar 需有比较对象，且\"异常相似的风暴\"逻辑空洞，与\"最严重\"的语境不符。",
+      "evidence": "形容\"风暴\"且后文\"自2006年以来最猛\"印证其强烈",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "A",
+      "word": "wore",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：the joy ___ off soon，主语 joy 后缺谓语，紧跟 off。前句 \"The surprise eggs have found their way to freedom\"是欢快的，紧接 However, the joy of the moment __(31)__ off soon——However 转折，\"那一刻的喜悦很快消 退\"。wore off（wear off 过去式）正表\"渐渐消失\"。。竞争词：D) struck strike off 不表\"消退\"，与 joy 搭配不当 struck 与 off 不构成\"喜悦消退\"之义，且语义上\"喜悦击落\"不通；wear off 才是\"（感觉）逐渐 消失\"的地道搭配。",
+      "evidence": "wear off 是固定短语\"逐渐消退\"，喜悦\"很快消退\"合转折",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "M",
+      "word": "colorful",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：everything was so ___，系动词 was + so + 空作表语。前文 an invasion of colored plastic eggs——彩色塑料蛋遍地。市长说 At first I thought this was a wonder, because everything was so __(32)__，\"起初以为是奇迹，因为一切都 那么缤纷\"，colorful 正回指那些彩蛋。。竞争词：K) effective \"一切都那么有效\"与\"奇迹\"语境不搭 effective 形容功效，无法解释为何\"像个奇迹\"，也不回指彩蛋画面。 E) similar \"一切都那么相似\"语义突兀，缺比较对象 similar 需比较对象，\"so similar\"在\"奇迹\"的惊叹语境里说不通。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "回指前文\"彩色塑料蛋\"，市长起初觉得\"一切如此缤纷\"像奇迹",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "H",
+      "word": "mess",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：a huge ___，冠词 a + 形容词 huge + 空，空作中心名词。句中 but then we realized that this is a huge __(33)__ in the end——\"但随后我们意识 到这最终是个大麻烦\"。but then 与前半\"以为是奇迹\"对立，需一个负面名词，mess（烂摊 子）正合。。竞争词：F) quantity 中性词，撑不起 but then 的负面转折 a huge quantity（大量）只表数量，无负面色彩，无法与\"以为是奇迹\"形成\"喜→忧\"的对立。 J) human \"一个巨大的人类\"语义不通 human 作可数名词指\"一个人\"，\"a huge human\"在此荒谬。",
+      "evidence": "but then 转折后揭示是个\"大麻烦/烂摊子\"",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "B",
+      "word": "wildlife",
+      "pos": "名词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：介词 for 后接宾语，需名词。上文 the plastic bags and other materials that have washed ashore——冲上岸的塑料 袋等垃圾。海洋塑料垃圾危害的正是 wildlife（野生动物），逻辑顺理成章。。竞争词：J) human 义近干扰：垃圾确也害人，但本句焦点是海岛生态而非人 human 看着也沾边，但塑料垃圾在环保叙事里的典型受害者是野生动物；且全文未展开\"对人的 危害\"，选 wildlife 更贴文本，不靠常识硬推。 F) quantity \"对数量造成问题\"语义不通 problems for quantity 不成立，quantity 不是危害的承受方。 H) mess \"对烂摊子造成问题\"逻辑不通 mess 不是被危害的对象；且它将用于第 33 空。",
+      "evidence": "塑料袋等垃圾对\"野生动物\"造成危害，环保语境最贴",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "N",
+      "word": "bore",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：They ___ notes...，主语 They 后缺谓语，带宾语 notes。上文 all these little eggs contained an extra treat with their toys说蛋里还藏着额外惊 喜。承接此意，They bore notes from afar——\"它们带着来自远方的纸条\"，bore 取 bear\"携带、装载\"义，与 contained 呼应。。竞争词：A) wore wore 指\"穿戴\"，蛋\"穿着纸条\"不通 wore（wear 过去式）用于穿衣戴饰，与 notes 不搭；它对应第 31 空的 wore off。 D) struck struck 是\"击中\"，\"击中纸条\"语义荒谬 strike 表击打、袭击，不能与 notes 构成\"带有纸条\"之义。 W O R D B A N K · 词库分类表 15 个候选词 · 词性与词义 选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。 下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干 扰词。 A) wore 动词 wear 的过去式；穿戴；（与 off 连用）wore off 逐渐消退、消失 用于第 31 空 B) wildlife 名词 野生动物（不可数） 用于第 34 空 C) suspect 动词 名词 怀疑、猜想（动词）；嫌疑人（名词） 用于第 29 空 D) struck 动词 strike 的过去式/过去分词；击中、袭击 用于第 27 空 E) similar 形容词 相似的 干扰词 · 未选用 F) quantity 名词 数量 干扰词 · 未选用 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） G) overthrown 动词 形容词 overthrow 的过去分词；推翻（政权等） 干扰词 · 未选用 H) mess 名词 动词 混乱、烂摊子、麻烦事（名词） 用于第 33 空 I) intense 形容词 强烈的、剧烈的 用于第 30 空 J) human 名词 形容词 人类（名词）；人类的（形容词） 干扰词 · 未选用 K) effective 形容词 有效的、起作用的 干扰词 · 未选用 L) delight 名词 动词 欣喜、高兴（名词）；使高兴（动词） 用于第 28 空 M) colorful 形容词 色彩缤纷的、多彩的 用于第 32 空 N) bore 动词 bear 的过去式；携带、带有、装载（此处指蛋 里\"带有/装着\"纸条） 用于第 35 空 O) alike 副词 形容词 （副词）同样地、都；（形容词，作表语）相 像的 用于第 26 空 全文主旨 一货轮在风暴中丢货，上千塑料玩具蛋冲上德国小岛海滩 开篇用瓶中信的幻想引入，随即点破这次冲上岸的不是瓶子而是玩具蛋：This time, though, it's not a bottle that washes ashore. It's eggs—thousands of little toy eggs. 后文讲孩子的惊喜、 市长的态度转变（先觉得是奇迹、后意识到是个烂摊子），以及对野生动物的危害。抓住\"风暴 丢货→玩具蛋上岸→喜与忧\"这条主线，后面每个空辨义都对照它。 D I S T R A C T O R S · 干扰词复盘 这 5 个词始终没被任何空选用 词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该 填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） E) similar 最像第 30 或 32 空的形容词，但缺比较对象 similar 是形容词，会混入 an unusually __(30)__ storm 或 everything was so __(32)__ 的候选；识破 点：similar 必须有\"与谁相似\"的比较对象，本篇两处都没有，且语义空洞。 F) quantity 最像名词空（33/34），但中性无色彩、搭配不成立 quantity 是名词，易混入 a huge __(33)__；但 a huge quantity 只表\"大量\"、无负面色彩，撑不起 but then 的转折，且 problems for quantity 也不通。 G) overthrown 最像第 27 空的被动过去分词，但搭配对象错位 overthrown 可作过去分词、能进 found itself __(27)__ by 的候选；但它只用于\"推翻政权\"，与 an invasion of eggs 完全不搭，被 struck 挤掉。 J) human 最像第 34 空，常识上\"垃圾也害人\"很诱人 human 是名词，最易在 cause serious problems for __(34)__ 处骗考生（凭常识觉得害人）；识破 点：本段焦点是海岛生态，文本指向 wildlife，别用常识代替文本。 K) effective 最像第 30/32 空的形容词，但只配方法手段 effective 是形容词会混入形容词空；但它修饰 method/way 一类，\"有效的风暴/一切都有效\"皆不 通，靠搭配即可剔除。 S E N T E N C E I N S I G H T S · 句子精讲 5 句真题句逐层精讲 下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲 解与真题高频词。点击句子进入完整解析。 It's a fantasy that goes back centuries: a message in a bottle, carried ashore from far-off lands. 第1段，第1句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） This time, though, it's not a bottle that washes ashore. 第2段，第1句 Lying just off the North Sea coast, it found itself struck by an invasion of colored plastic eggs—much to the delight of local children, because the eggs contained toys. 第4段，第1句 At any rate, what was lost has now been found by many of the community's littlest residents. 第6段，第1句 Still, all these little eggs contained an extra treat with their toys. 第9段，第1句 H I G H - F R E Q U E N C Y · 真题高频词 本篇出现的 17 个英语四级真题高频词 下列单词既在本篇英文短文中出现，又是 英语四级 历年真题的高频词（在该考试真题中 出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看 该词的释义、音标、词形与真题例句。 contain B1 v. 包含，含有 本篇2 次 · 真题 50 句 mayor B1 n. 市长 本篇2 次 · 真题 19 句 author A2 n. 作者 本篇1 次 · 真题 244 句 local A2 adj. 当地的 本篇1 次 · 真题 150 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） community A2 n. 社区 本篇1 次 · 真题 81 句 rate A2 n. 速度 本篇1 次 · 真题 78 句 material B1 n. 材料 本篇1 次 · 真题 69 句 resident B2 n. 居民 本篇1 次 · 真题 61 句 realize B1 v. 意识到，认识到 本篇1 次 · 真题 50 句 extra A2 adj. 额外的 本篇1 次 · 真题 48 句 wildlife B1 n. 野生动植物 本篇1 次 · 真题 16 句 freedom B1 n. 自由 本篇1 次 · 真题 13 句 suspect B1 v. 怀疑 本篇1 次 · 真题 13 句 strike B1 v. 打击 本篇1 次 · 真题 12 句 mess B1 n. 脏乱;杂乱 本篇1 次 · 真题 11 句 alike B1 adj. 相似的 本篇1 次 · 真题 10 句 intense B2 adj. 强烈的 本篇1 次 · 真题 10 句 V O C A B U L A R Y · 词汇难度分布 全文 107 词按 CEFR 难度累积覆盖 带空短文去重后共 107 个单词，按欧框 CEFR 等级统计。每根柱表示「该等级及以下」 的累积占比（CDF），最右一柱为 100%。B2 以上（C1/C2）为高阶词，本篇共 1 个 · 约 1%。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 57% A1 及以下 79% A2 及以下 95% B1 及以下 99% B2 及以下 100% C1 及以下 100% C2 及以下 每柱为「按 CEFR 等级及以下」的累积覆盖率（CDF）· 数据为全文去重词 107 个 · 末柱为 100% 去重总词数 107 B2 以上难词 1% B1 及以下覆盖 95% 英语四级 2023年3月·第1套 · 全卷构成 Part I 写作 题目解析 → Part II 听力 题目解析 → Part III Section A 完形填空（选词填空） 本题 Part III Section B 长篇阅读（信息匹配） 题目解析 → Part III Section C (1) 阅读理解（四选一） 题目解析 → Part III Section C (2) 阅读理解（四选一） 题目解析 → Part IV 汉译英（段落翻译） 题目解析 → 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "蛋\"带有/装着\"远方的纸条，bore（bear 过去式）表携带",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2023年3月英语四级（第1套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "Congratulations on deciding to get married! While being married is great and wonderful, the act of getting married can be quite stressful. There is the planning of the ceremony itself, the merging(合并) of two households and all of the details involved in that. You also have to take the time to apply for your marriage license and then decide whether or not you are going to keep your last name or change it."
+     ],
+     [
+      "B",
+      "This is where a lot of people have trouble. Once upon a time, it was just customary for a bride to take her groom's last name as her own and abandon her maiden name completely. The act of keeping her own last name was considered taboo(禁忌) and people's eyebrows would raise right off their faces when they found out that the bride was even considering something so radical. Over time, though, more and more women are deciding to keep their last names."
+     ],
+     [
+      "C",
+      "There are a lot of reasons to want to keep your own last name. Hopefully you have a supportive groom who understands why this idea is the most appealing to you. A lot of times, though, the act of keeping your name is still something that causes concern. Even if your groom is fine with it, his family (or your own) might not be so understanding."
+     ],
+     [
+      "D",
+      "There are a couple of ways to compromise on the issue. You could choose an entirely new last name for the two of you to share. This way neither of you gets \"your\" way and you both have to deal with the legalities of going through a name change. Most of the time, though, the most popular compromise is to hyphenate your last name and the last name of your groom. For example, if your groom's name is John Smith and your name is Kate Jones, you would name yourself Kate Jones-Smith or Kate Smith-Jones. This allows you to keep going by your own last name while legally adopting your husband's last name at the same time."
+     ],
+     [
+      "E",
+      "The compromise is the biggest reason that so many women choose to hyphenate their last names. It is a way of you keeping your own identity while also making your future husband happy. It allows you to stay connected to accomplishments that you achieved before you got married. For example, many women who choose to hyphenate do so partially because they have earned higher educational degrees and certifications under their maiden names. They might have also had things published or publicized and want to stay connected to that identity. Hyphenating your last name can help you bridge the gap between your personal and professional lives. Many women who opt to simply keep their own names do so because they don't want to give up all that they have accomplished professionally. Adopting their husband's last name makes it hard for them to claim ownership of these accomplishments personally because they happened under their \"other\" name."
+     ],
+     [
+      "F",
+      "While tradition is one thing, there isn't any logical reason to completely change your name. Keeping your name and joining it to your husband's through hyphenation is as legal as simply adopting his name or as simply keeping your own and leaving his out of the picture entirely."
+     ],
+     [
+      "G",
+      "Probably the most important reason to consider hyphenation is your identity. You've spent your whole life building your identity under a certain name. Obviously you will still be you even if you've taken on your husband's last name and omitted yours entirely. At the same time, your name is associated with the identity you've built up and hyphenation allows you to respect that while also respecting tradition and your husband's family's identity."
+     ],
+     [
+      "H",
+      "If you care about outside opinions on your name, you should know that a large portion of today's society is annoyed by the hyphenated name. Some people find it \"snobby\"(势利的) and others simply find it irritating because they have a hard time remembering which last name they are supposed to say first. Some people even believe that not simply adopting your husband's last name is a huge sign of disrespect and a lack of commitment."
+     ],
+     [
+      "I",
+      "It is possible that your future husband will find this choice offensive. Some men, regardless of how you might feel about such things, are traditionalists and feel that it is simply \"right\" for the woman to take the man's last name as her own. Whether your future husband insisting on your adopting his last name is a red flag to you or not, it is still something that you should take into consideration."
+     ],
+     [
+      "J",
+      "There are all sorts of reasons to hyphenate your name or not to hyphenate your name. The basis for each of these things, however, is whether or not you are willing to make a compromise when it comes to changing your name. The hyphenation is the epitome(体现) of a compromise. One spouse wants a complete name change. The other spouse wants no name change. Hyphenating the two names is a way for each person to, at least a little bit, \"win\" the argument."
+     ],
+     [
+      "K",
+      "And don't forget the legal stuff! Making the decision is just part of the process. From there you are going to have to legally change your name all over the place. You'll need to change your name at the bank, with social security, with your credit cards, on your driver's license, at the gym…everywhere. It's easy to get overwhelmed just thinking about it."
+     ],
+     [
+      "L",
+      "What matters, of course, is that the two of you are going to be happily married—hopefully for the rest of your lives. At the end of the day, whether you each keep your names, whether you come up with an entirely new name for the two of you to share or whether you hyphenate your current last names, what matters is that you love each other and are going to be joining your lives together. Try to remember that as you are staring at the application for your marriage license and filling out the portion that reads \"name after you get married\" (or whatever the legalese for that might be)."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "H",
+      "stmt": "Many people today still find name hyphenation upon marriage unacceptable.",
+      "evidence": "If you care about outside opinions on your name, you should know that a large portion of",
+      "method": "锚点：连字符姓不被接受；同义改写：Many people today still find name hyphenation upon marriage unacceptable ↔ a large portion of today's society is annoyed by the hyphenated name 整句同义改写",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "D",
+      "stmt": "As a compromise, a bride will in most cases adopt a name that combines the couple's last names.",
+      "evidence": "Most of the time, though, the most popular compromise is to hyphenate your last name and",
+      "method": "锚点：折中：合并两姓；同义改写：a name that combines the couple's last names ↔ hyphenate your last name and the last name of your groom 上位词对具体操作 in most cases ↔the most popular compromise 程度词对应 to remember that as you are staring at the application for your marriage license and filling out the portion that reads \"name after you get married\" (or whatever the legalese for that might be). 当然，重要的是你们两个人将要幸福地结婚——希望是共度余生。归根结底，无论你们各自保留自己 的姓名，无论你们想出一个全新的姓名供两人共用，还是用连字符连接你们现在的姓氏，重要的是你 们彼此相爱并将把你们的生活结合在一起。当你盯着结婚证申请表并填写\"婚后姓名\"（或其他法律术 语）那一栏时，请尽量记住这一点。 36. Many people today still find name hyphenation upon marriage unacceptable. 37. As a compromise, a bride will in most cases adopt a name that combines the couple's last names. 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2023-03-1/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "I",
+      "stmt": "The bride should consider adopting her groom's last name whether he feels strongly about it or not.",
+      "evidence": "Whether your future husband insisting on your adopting his last name is a red flag to you or",
+      "method": "锚点：新郎在意与否都要考虑随夫姓；同义改写：should consider adopting her groom's last name whether he feels strongly about it or not ↔ Whether your future husband insisting on your adopting his last name is a red flag to you or not, it is still something that you should take into consideration 让步句式重构 为婚姻做准备会造成很大的压力。",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "A",
+      "stmt": "Making preparations for marriage causes a lot of stress.",
+      "evidence": "While being married is great and wonderful, the act of getting married can be quite stressful.",
+      "method": "锚点：筹婚带来压力；同义改写：Making preparations for marriage ↔ the planning of the ceremony itself, the merging(合并) of two households 概括对具体 causes a lot of stress ↔the act of getting married can be quite stressful 同根词变形",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "J",
+      "stmt": "Hyphenating the last names could be a win-win solution should arguments arise about what name to adopt upon marriage.",
+      "evidence": "Hyphenating the two names is a way for each person to, at least a little bit, \"win\"",
+      "method": "锚点：连姓是双赢方案；同义改写：a win-win solution ↔a way for each person to, at least a little bit, \"win\" the argument 复合词摊开 should arguments arise ↔\"win\" the argument 同词 argument 呼应",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "B",
+      "stmt": "It used to be considered socially unacceptable for a bride to retain her maiden name.",
+      "evidence": "The act of keeping her own last name was considered taboo(禁忌) and people's eyebrows",
+      "method": "锚点：过去保留娘家姓不被接受；同义改写：It used to be considered socially unacceptable ↔was considered taboo(禁忌) 同义改写 for a bride to retain her maiden name ↔The act of keeping her own last name 近义短语替换",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "E",
+      "stmt": "The bride who adopts a hyphenated last name after marriage can maintain connections with their past achievements.",
+      "evidence": "It allows you to stay connected to accomplishments that you achieved before you got married.",
+      "method": "锚点：保住过往成就；同义改写：maintain connections with their past achievements ↔ stay connected to accomplishments that you achieved before you got married 成对近义替换",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "G",
+      "stmt": "Hyphenating names allows the bride to preserve her own identity while respecting tradition.",
+      "evidence": "your name is associated with the identity you've built up and hyphenation allows you to",
+      "method": "锚点：既保身份又尊重传统；同义改写：preserve her own identity ↔respect that 近义动词替换 while respecting tradition ↔while also respecting tradition 原词复现",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "L",
+      "stmt": "No matter what name the bride adopts, it is most important that the newlyweds truly love each other.",
+      "evidence": "At the end of the day, whether you each keep your names, whether you come up with",
+      "method": "锚点：相爱最重要；同义改写：No matter what name the bride adopts ↔ whether you each keep your names, whether you come up with an entirely new name ... or whether you hyphenate your current last names 概括对穷举 it is most important that the newlyweds truly love each other ↔ what matters is that you love each other 同义改写 从法律上讲,新娘可以自由选择她喜欢的任何名字。",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "F",
+      "stmt": "Legally speaking, the bride is free to choose whatever name she prefers.",
+      "evidence": "Keeping your name and joining it to your husband's through hyphenation is as legal as simply",
+      "method": "锚点：法律上随便选名都行；同义改写：Legally speaking ↔is as legal as 同根词对应 the bride is free to choose whatever name she prefers ↔ Keeping your name and joining it to your husband's through hyphenation is as legal as simply adopting his name or as simply keeping your own 并列等价推出自由",
       "words": []
      }
     ]
@@ -17714,6 +21991,398 @@ var READ_BANK =  [
       "stmt": "Some researchers suggest that work-life balance is not a goal to achieve, but a process for life to be adjusted promptly.",
       "evidence": "依据原文“they suggest it may be more of a lifelong process”及“requires self-awareness and timely adjustments”得出答案。",
       "method": "依据原文“they suggest it may be more of a lifelong process”及“requires self-awareness and timely adjustments”得出答案；题干中“not a goal to achieve”与C段“stop thinking about work-life balance as an achievement”构成同义替换，“a process for life”对应“a lifelong process”，“adjusted promptly”对应“timely adjustments”；A段仅引出话题未提研究者观点，属答非所问；B段引用个人言论而非研究结论，属张冠李戴；D段讨论受访者工作时长差异，属无中生有；E段描述拒绝加班者的策略，未涉及终身过程概念，属偷换概念；F段列举五个具体步骤，属过度推理。本题涉及的语法点为定语从句，如“an achievement that you either hit or don't”中that引导的从句修饰先行词achievement。",
+      "words": []
+     }
+    ]
+   }
+  },
+  {
+   "id": "2024-12-3",
+   "ym": "2024年12月",
+   "set": "第3套",
+   "theme": "Most people have a dream in life, a vision of who or what th",
+   "cloze": {
+    "title": "2024年12月英语四级（第3套）选词填空",
+    "source": "四级真题 · 选词填空",
+    "bank": [
+     [
+      "A",
+      "accurate",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "allow",
+      "",
+      ""
+     ],
+     [
+      "C",
+      "artificial",
+      "",
+      ""
+     ],
+     [
+      "D",
+      "cheating",
+      "",
+      ""
+     ],
+     [
+      "E",
+      "deserted",
+      "",
+      ""
+     ],
+     [
+      "F",
+      "establish",
+      "",
+      ""
+     ],
+     [
+      "G",
+      "extremely",
+      "",
+      ""
+     ],
+     [
+      "H",
+      "immediately",
+      "",
+      ""
+     ],
+     [
+      "I",
+      "incorrectly",
+      "",
+      ""
+     ],
+     [
+      "J",
+      "normal",
+      "",
+      ""
+     ],
+     [
+      "K",
+      "observed",
+      "",
+      ""
+     ],
+     [
+      "L",
+      "passed",
+      "",
+      ""
+     ],
+     [
+      "M",
+      "reminding",
+      "",
+      ""
+     ],
+     [
+      "N",
+      "reparable",
+      "",
+      ""
+     ],
+     [
+      "O",
+      "resolve",
+      "",
+      ""
+     ]
+    ],
+    "paras": [
+     [
+      "Super realistic masks are made from flexible materials such as silicone and are designed to imitate real human face—down to every last detail."
+     ],
+     [
+      "In a study by the Universities of York and Kyoto, researchers asked participants to look at pairs of photographs and decide which showed a",
+      26,
+      "face and which showed a person wearing a mask."
+     ],
+     [
+      "Surprisingly, participants made the wrong call in one-in-five cases."
+     ],
+     [
+      "The 20% error rate",
+      27,
+      "in the study likely underestimates the extent to which people would struggle to tell an",
+      28,
+      "face from the real thing outside of the lab."
+     ],
+     [
+      "The researchers collected data from participants from both the UK and Japan to",
+      29,
+      "any differences according to race. When trial participants were asked to choose between photographs of faces of a different race from theirs, response times were slower and selections were 5% less",
+      30,
+      "."
+     ],
+     [
+      "There are now dozens of criminal cases in which offenders have",
+      31,
+      "themselves off as people of a different age, race or gender, sending police investigations down the wrong path."
+     ],
+     [
+      "In one recent case, an international gang used an",
+      32,
+      "realistic mask to pose as a French minister,",
+      33,
+      "business executives out of millions of pounds."
+     ],
+     [
+      "Dr Jet Sanders, who worked on the study while a PhD student at the University of York, said: \"Failure to detect synthetic faces may have important implications for security and crime prevention as super realistic masks may",
+      34,
+      "the key characteristics of a person's appearance to be",
+      35,
+      "identified.\""
+     ]
+    ],
+    "items": [
+     {
+      "n": 26,
+      "key": "J",
+      "word": "normal",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：showed a + ___ + face，名词 face 前缺修饰词。decide which showed a __(26)__ face and which showed a person wearing a mask 后 半句已经指明对照面是「戴面具的人」，前半句必然是「没戴面具、正常人脸」的意思， normal（正常的）正好表达「未经面具伪装的真实人脸」。。竞争词：A) accurate accurate 修饰判断/数据，不修饰 face accurate 意为「准确的」，常修饰 description、answer、data，搭配 face 极其别扭，且无法 与「戴面具」形成对照。 C) artificial 方向反了，artificial 反而是面具一侧 artificial（人造的、假的）应当对应「面具脸」，但这里要的恰恰是与「戴面具」相对的「真 脸」，方向反了；artificial 会留给后面 __(28)__ 用。 E) deserted deserted 修饰场所，与 face 不搭 deserted 多指「废弃的街道/房子」，不和 face 搭配，主体考生只要记住它常修饰地点就能 排掉。 N) reparable 「可修复的」修饰损坏物，不修饰人脸 reparable 意为「可修复的」，对象是机器、损伤、错误，跟「真人脸」语义毫无连接。",
+      "evidence": "与 'a person wearing a mask' 形成「真脸 vs 戴面具」对照",
+      "words": []
+     },
+     {
+      "n": 27,
+      "key": "K",
+      "word": "observed",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：名词短语 + ___ + in the study，过去分词作后置定语。「研究中观察到的 20% 误差率」直接对应 'The 20% error rate observed in the study'， observed 是 observe（观察/注意到）的过去分词，与 in the study 构成自然的「在研究 中被观察到的」语义；下文 participants made the wrong call in one-in-five cases 正是 这一数据的实验来源。。竞争词：L) passed passed 与 error rate 搭配不合理 passed 常搭 pass an exam/test 或 pass sth. off as（冒充），与「误差率」无法构成「pass + in the study」的合理被动结构；它会留到 __(31)__ 那里发挥 passed sb. off as 的固定搭配 作用。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "observe sth. in the study 是研究类文本的常见说法，被动语义贴合",
+      "words": []
+     },
+     {
+      "n": 28,
+      "key": "C",
+      "word": "artificial",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：an + ___ + face，再一次「冠词 + 空 + 名词」的形容词槽。tell an __(28)__ face from the real thing 字面就是「把 ___ 脸与真东西区分开」，与 the real thing 直接相对的就是 artificial（人造的、假的）；上下文 Super realistic masks ... designed to imitate real human face 一直在讨论「人造仿真脸」这一主题，呼应完美。。竞争词：A) accurate accurate 不与 real 形成对照 accurate 是「准确的」，与 the real thing 没有反义关系，构成不了 tell A from B 的对照 逻辑。 E) deserted deserted 修饰场所，与 face 搭配不当 deserted（废弃的）几乎只修饰地点/建筑，配 face 既不搭配也不形成对照。 N) reparable 「可修复的脸」语义荒诞 reparable（可修复的）对象是损坏物，不修饰人脸；且与 real 不构成对照。",
+      "evidence": "与 the real thing 形成「假 vs 真」精准对照",
+      "words": []
+     },
+     {
+      "n": 29,
+      "key": "F",
+      "word": "establish",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：to + ___ + any differences，不定式 to 后缺动词原形。The researchers collected data from participants from both the UK and Japan to __(29)__ any differences according to race 表「研究者收集两国数据，以便查明是否存在 因种族不同而产生的差异」，establish 有「确立、查明、证实」之义，与「研究目的」直 接对应；后文 response times were slower and selections were 5% less __(30)__ 即「查 明后得出的差异」。。竞争词：O) resolve resolve 是「解决问题」，不是「查明差异」 resolve 意为「解决/化解」，搭配是 resolve a problem/conflict；「解决差异」与研究语境不 符——研究者是要「弄清是否存在差异」，而非「化解差异」。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "establish + differences：查明/确认是否存在差异",
+      "words": []
+     },
+     {
+      "n": 30,
+      "key": "A",
+      "word": "accurate",
+      "pos": "形容词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：be 动词 were + 5% less + ___，less 后修饰程度的形容词。response times were slower and selections were 5% less __(30)__ 与前半句「反应时间 更慢」是并列两项负面表现；accurate（准确的）正好对接「判断/选择」类主语，整体语 义是「跨种族判断时选择准确率低 5%」，呼应 participants made the wrong call in one-in-five cases 的误判主线。。竞争词：E) deserted deserted 修饰场所，与 selections 风马牛不相及 deserted（废弃的）只搭配地点/建筑，「废弃的选择」语义不通。 N) reparable 「可修复的选择」不成立，且与对照逻辑无关 reparable（可修复的）对象是损坏物，搭 selections 完全说不通；本题要的是「准确度高低」 的对照。",
+      "evidence": "selections 5% less accurate：选择结果准确率低 5%",
+      "words": []
+     },
+     {
+      "n": 31,
+      "key": "L",
+      "word": "passed",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：have + ___ + themselves off as，完成时被动后接 off as 的固定搭配。offenders have __(31)__ themselves off as people of a different age, race or gender 译为「罪犯把自己冒充成不同年龄、种族或性别的人」，与下文 sending police investigations down the wrong path 「误导警方调查」的逻辑链条扣得严丝合缝。",
+      "evidence": "passed themselves off as：把自己冒充成另一种身份",
+      "words": []
+     },
+     {
+      "n": 32,
+      "key": "G",
+      "word": "extremely",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：an + ___ + 形容词 realistic，缺一个修饰形容词的副词。整篇文章一直在强调面具「逼真到极致」的特点，imitate real human face—down to every last detail，an __(32)__ realistic mask 自然取「极其逼真」之意，extremely 是程 度副词，与 realistic 直接构成 'extremely realistic'（极其逼真）这一高频搭配。。竞争词：H) immediately 时间副词，与 realistic 语义不搭 immediately 表「立刻、立即」，是时间副词，用来修饰动作的发生时点，an __(32)__ realistic mask 这里不是说面具「立刻」逼真，逻辑不通。 I) incorrectly 方式副词且方向相反，不可能修饰 realistic incorrectly 是「错误地、不正确地」，本身和 realistic（逼真的）方向相反，「错误地逼真」语 义自相矛盾；它后面要修饰的应是动作类成分，这里也派不上用场。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "唯一能合理修饰 realistic 程度的程度副词",
+      "words": []
+     },
+     {
+      "n": 33,
+      "key": "D",
+      "word": "cheating",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：逗号后紧贴主句的伴随性动名词短语，缺一个 -ing 形式动词。__(33)__ business executives out of millions of pounds 完全是 'cheat sb. out of sth.'（骗某人钱财）的固定结构，意思是「骗走商界高管数百万英镑」；offenders have __(31)__ themselves off as people of a different age, race or gender 上下文也明确指向 「行骗」这条主线。。竞争词：M) reminding 搭配是 remind sb. of sth.，不接 out of money reminding 意为「提醒、使想起」，常见搭配是 'remind sb. of/about sth.'，不可能搭 'out of millions of pounds'；与「行骗」语义也不符。",
+      "evidence": "正好套进 cheat sb. out of money 的固定搭配，且与「冒充行骗」逻辑吻合",
+      "words": []
+     },
+     {
+      "n": 34,
+      "key": "B",
+      "word": "allow",
+      "pos": "动词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：情态动词 may 后缺动词原形。masks may __(34)__ the key characteristics of a person's appearance to be __(35)__ identified 完整成「面具可能让一个人外表的关键特征被错误地识别」，对应「allow + 宾 + to be done」固定搭配；且 Failure to detect synthetic faces may have important implications for security and crime prevention 的「负面后果」语义也由 allow 承担 ——是面具「使得」误识别成为可能。。竞争词：F) establish 不接 sth. to be done 结构，语义也偏正面 establish 意为「确立、查明」，搭配 establish sth.（事实/制度），不能跟 'sth. to be done' 这种使役结构；且 establish 强调「确认正确的事实」，与下文「被错误识别」语义冲突。 O) resolve resolve 是「解决问题」，与「让特征被识别」无关 resolve 意为「解决（问题/争端）」，常搭 resolve a problem/dispute，与本句「面具让特征 被识别」逻辑无连接，且也不接 'sth. to be done'。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-a/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
+      "evidence": "allow sth. to be done：使关键特征得以被（错误地）识别",
+      "words": []
+     },
+     {
+      "n": 35,
+      "key": "I",
+      "word": "incorrectly",
+      "pos": "副词",
+      "cn": "",
+      "slot": "",
+      "method": "词性槽：to be + ___ + identified，被动语态里修饰过去分词需要副词。Failure to detect synthetic faces may have important implications for security and crime prevention 已经定调是「识别失败」；面具会让关键面部特征被 incorrectly（错误 地）识别，正是「认错人」的核心威胁；与 participants made the wrong call in one-in- five cases 「误判率高」的实验数据也相互呼应。。竞争词：H) immediately immediately 表「立刻」，与文章「识别错误」主旨不符 immediately（立刻、立即）只表时间速度，「特征被立刻识别」反而是好事，与 Failure to detect synthetic faces 的负面忧虑方向反了。",
+      "evidence": "与「面具威胁识别、辨认失败」的负面主旨完全对齐",
+      "words": []
+     }
+    ]
+   },
+   "match": {
+    "title": "2024年12月英语四级（第3套）长篇阅读匹配",
+    "source": "四级真题 · 长篇阅读匹配",
+    "paras": [
+     [
+      "A",
+      "Most people have a dream in life, a vision of who or what they'd like to be in the future. At a minimum, everyone has interests and values that determine what they want out of their lives. Even so, trying to set achievable goals that you'll work for over the course of many years can be extremely challenging. It can be hard to know where to even begin, and the things you hope to achieve may seem impossible. But, if you're well prepared you may be able to set goals for your life that are just as fulfilling to work toward as to achieve."
+     ],
+     [
+      "B",
+      "We all have goals that we want to achieve in our lives. These goals may include learning a new language, eating healthier and losing weight, becoming a better parent, saving more money, and so on. It can be easy to assume that the gap between where you are now and where you want to be in the future is caused by a lack of knowledge. This is why we buy courses on how to start a business or how to lose weight fast or how to learn a new language in three months. We assume that if we knew about a better strategy, then we would get better results. We believe that a new result requires new knowledge."
+     ],
+     [
+      "C",
+      "What I'm starting to realize, however, is that new knowledge does not necessarily drive new results. In fact, learning something new can actually be a waste of time if your goal is to make progress and not simply gain additional knowledge."
+     ],
+     [
+      "D",
+      "It all comes down to the difference between learning and practicing. Thomas Sterner, in his book *The Practicing Mind*, explains the key difference between practicing and learning. He says: \"When we practice something, we are involved in the deliberate repetition of a process with the intention of reaching a specific goal.\" Here the words \"deliberate\" and \"intention\" are key, because they define the difference between actively practicing something and passively learning it."
+     ],
+     [
+      "E",
+      "Learning something new and practicing something new may seem very similar, but these two methods can have profoundly different results. Here are some additional ways to think about the difference. Let's say your goal is to get stronger and more fit. You can research the best instructions on weight lifting technique, but the only way to build strength is to practice lifting weights. Let's say your goal is to grow your startup. You can learn about the best way to make a sales pitch, but the only way to actually land customers is to practice making sales calls. Let's say your goal is to write a book. You can talk to a best-selling author about writing, but the only way to become a better writer is to practice publishing consistently."
+     ],
+     [
+      "F",
+      "Passive learning creates knowledge. Active practice creates skill. Let's consider a couple more reasons to prioritize active practice over passive learning. First, passive learning can be a stick that supports inaction. In many cases, learning is actually a way to avoid taking action on the goals and interests that we say are important to us. For example, let's say you want to learn a foreign language. Reading a book on how to learn a foreign language quickly allows you to feel like you are making progress (\"Hey, I'm figuring out the best way to do this!\"). Of course, you're not actually practicing the action that would deliver your desired outcome (speaking the foreign language)."
+     ],
+     [
+      "G",
+      "In situations like this one, we often claim that we are preparing or researching the best method, but these rationalizations allow us to feel like we are moving forward when we are merely spinning our wheels. We make the mistake of being in motion rather than taking action. Learning is valuable until it becomes a form of procrastination(拖延)."
+     ],
+     [
+      "H",
+      "Another point to consider is that practice is learning, but learning is not practice. Passive learning is not a form of practice because although you gain new knowledge, you are not discovering how to apply that knowledge. Active practice, meanwhile, is one of the greatest forms of learning because the mistakes you make while practicing reveal important insights."
+     ],
+     [
+      "I",
+      "Even more importantly, practice is the only way to make a meaningful contribution with your knowledge. You can watch an online course about how to build a business or read an article about a terrible disaster in a developing nation, but that knowledge is unproductive unless you actually launch your business or donate to those in need. Learning by itself can be valuable for you, but if you want to be valuable to others, then you have to express your knowledge in some way."
+     ],
+     [
+      "J",
+      "The last important point to consider is that practice focuses your energy on the process. Thomas Sterner once said, \"Progress is a natural result of staying focused on the process of doing anything.\" The state of your life right now is a result of the habits and beliefs that you have been practicing each day. When you realize this and begin to direct your focus toward practicing better habits day-in and day-out, continual progress will be the logical outcome. It is not the things we learn nor the dreams we visualize that determine our results, but rather the habits that we practice each day. Fall in love with boredom and focus your energy on the process, not the product."
+     ],
+     [
+      "K",
+      "What does this all mean? Is passive learning useless? Of course not. In many cases, learning for the sake of learning can be a beautiful thing. Not to mention that soaking up new information can help you make more informed decisions when you do decide to take action. That said, the main point of this article is that learning by itself does not lead to progress. We often hide behind information and use learning as an excuse to delay the more difficult and more important choice of actually doing something. Spend less time passively learning and more time actively practicing. Stop thinking and start doing."
+     ]
+    ],
+    "items": [
+     {
+      "n": 36,
+      "key": "C",
+      "stmt": "Acquisition of new knowledge may not guarantee the progress that you aim to make.",
+      "evidence": "What I'm starting to realize, however, is that new knowledge does not necessarily drive",
+      "method": "锚点：new knowledge ↔ progress 的否定连接；同义改写：Acquisition of new knowledge ↔new knowledge 名词化等价 may not guarantee ↔does not necessarily drive 弱否定同义替换 the progress that you aim to make ↔new results 上下位等价",
+      "words": []
+     },
+     {
+      "n": 37,
+      "key": "J",
+      "stmt": "Your current situation in life is built on the beliefs and habits you have been practicing daily.",
+      "evidence": "The state of your life right now is a result of the habits and beliefs that you have been",
+      "method": "锚点：current situation = beliefs and habits；同义改写：Your current situation in life ↔The state of your life right now 同义短语替换 beliefs and habits ↔habits and beliefs 并列项顺序调换 practicing daily ↔practicing each day 副词与短语等值 了解学习外语的最佳方法并不能使你在没有实际练习的情况下说这门语言。",
+      "words": []
+     },
+     {
+      "n": 38,
+      "key": "F",
+      "stmt": "Knowing the best way to learn a foreign language will not enable you to speak it without actual practice.",
+      "evidence": "For example, let's say you want to learn a foreign language. Reading a book on how to learn a",
+      "method": "锚点：foreign language 案例；同义改写：Knowing the best way to learn a foreign language ↔ Reading a book on how to learn a foreign language quickly 学习手段同位替换 will not enable you to speak it without actual practice ↔ you're not actually practicing the action that would deliver your desired outcome (speaking the foreign language) 否定关系等价",
+      "words": []
+     },
+     {
+      "n": 39,
+      "key": "A",
+      "stmt": "People may find it demanding to create a goal which will take a long time to achieve.",
+      "evidence": "Even so, trying to set achievable goals that you'll work for over the course of many years can",
+      "method": "锚点：长时间才能达成的目标 + demanding；同义改写：create a goal ↔to set achievable goals 动宾同义替换 which will take a long time to achieve ↔over the course of many years 时长表达同义替换 demanding ↔extremely challenging 形容词等价 学习和练习似乎非常相似,但这两个过程可能会导致截然不同的结果。",
+      "words": []
+     },
+     {
+      "n": 40,
+      "key": "E",
+      "stmt": "Learning and practicing seem to be very much alike, but the two processes can lead to quite different outcomes.",
+      "evidence": "Learning something new and practicing something new may seem very similar, but these two",
+      "method": "锚点：alike but different outcomes；同义改写：Learning and practicing seem to be very much alike ↔ Learning something new and practicing something new may seem very similar 同义重述 the two processes can lead to quite different outcomes ↔ these two methods can have profoundly different results 整句同义重述",
+      "words": []
+     },
+     {
+      "n": 41,
+      "key": "K",
+      "stmt": "Absorbing new information is helpful in making better decisions prior to action.",
+      "evidence": "Not to mention that soaking up new information can help you make more informed decisions",
+      "method": "锚点：absorbing information → better decisions；同义改写：Absorbing new information ↔soaking up new information 动词族同义替换 helpful in making better decisions ↔help you make more informed decisions 形容词转动词同义 prior to action ↔when you do decide to take action 时间状语同义 有时我们可能会觉得通过做一些研究或准备工作正在取得进步,但实际上我们还停留在起点。",
+      "words": []
+     },
+     {
+      "n": 42,
+      "key": "G",
+      "stmt": "Sometimes we may feel like we are making progress by doing some research or making preparations, but actually we are staying at the starting point.",
+      "evidence": "In situations like this one, we often claim that we are preparing or researching the best",
+      "method": "锚点：feel like progress but actually staying at starting point；同义改写：doing some research or making preparations ↔preparing or researching the best method 并列动词同义替换 feel like we are making progress ↔feel like we are moving forward 短语等价 staying at the starting point ↔spinning our wheels 比喻与字面同义",
+      "words": []
+     },
+     {
+      "n": 43,
+      "key": "B",
+      "stmt": "We are inclined to think that a lack of knowledge prevents us from advancing to a better future.",
+      "evidence": "It can be easy to assume that the gap between where you are now and where you want to be in",
+      "method": "锚点：lack of knowledge 阻碍进步；同义改写：We are inclined to think ↔It can be easy to assume 倾向表达同义 a lack of knowledge prevents us from advancing to a better future ↔ the gap between where you are now and where you want to be in the future is caused by a lack of knowledge 因果链对位",
+      "words": []
+     },
+     {
+      "n": 44,
+      "key": "I",
+      "stmt": "Learning can benefit you by itself, but only practice can turn what you learn into meaningful contributions.",
+      "evidence": "Learning by itself can be valuable for you, but if you want to be valuable to others, then you",
+      "method": "锚点：for you vs meaningful contributions；同义改写：Learning can benefit you by itself ↔Learning by itself can be valuable for you 同义重述 only practice can turn what you learn into meaningful contributions ↔ practice is the only way to make a meaningful contribution with your knowledge 唯一路径同义重述",
+      "words": []
+     },
+     {
+      "n": 45,
+      "key": "D",
+      "stmt": "Practice involves repeating a process intentionally to attain a particular objective.",
+      "evidence": "He says: \"When we practice something, we are involved in the deliberate repetition of a",
+      "method": "锚点：练习的定义：重复以达目标；同义改写：repeating a process ↔repetition of a process 动名词与名词同义 intentionally ↔deliberate repetition of a process with the intention of reaching a specific goal 副词与原文 deliberate/intention 对应 to attain a particular objective ↔reaching a specific goal 动宾同义替换 P A R A G R A P H M A P · 段落主旨图 11 个段落各讲了什么 逐段一句主旨 + 该段最具区分度的「信息指纹」，是逐句回扫定位的工作台。 A 开篇引入：人都有梦想与目标，但 trying to set achievable goals that you'll work for over the course of many years can be extremely challenging——为多年才能实现的目 标做规划是非常困难的。 信息指纹 长期目标难设立 B 提出错误归因：我们以为现状与理想之间的差距源于知识不足，于是去买课、找方法 ——It can be easy to assume that the gap between where you are now and where you want to be in the future is caused by a lack of knowledge。 信息指纹 误把差距归因于知识不足 C 作者亮观点：新知识不必然带来新结果——new knowledge does not necessarily drive new results；学新东西若只为攒知识，反而可能是浪费时间。 信息指纹 新知识 ≠ 新结果 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） D 引用 Thomas Sterner 给 practice 下定义：When we practice something, we are involved in the deliberate repetition of a process with the intention of reaching a specific goal——刻意地、为某个具体目标重复一个过程。 信息指纹 practice 的定义：刻意重复达目标 E 用三个例子（举重、销售、写书）说明：学习和练习看起来像，but these two methods can have profoundly different results——两条路结果差别巨大。 信息指纹 学练相像但结果迥异 F 首条原因：被动学习常成为 不行动 的拐杖——读 怎样快速学外语 的书让你觉得在进 步，可你并没在 speaking the foreign language。 信息指纹 学外语案例：读书 ≠ 开口说 G 承接上段：声称 在准备/研究最佳方法 其实是原地打转——we feel like we are moving forward when we are merely spinning our wheels，学习一旦变成拖延就失去 价值。 信息指纹 原地打转 / 学习沦为拖延 H 辨析两者关系：练习本身就是学习，但学习并不等于练习——Passive learning is not a form of practice because although you gain new knowledge, you are not discovering how to apply that knowledge。 信息指纹 练含学，学不含练 I 更进一步：练习是让知识对他人产生贡献的唯一途径——Learning by itself can be valuable for you, but if you want to be valuable to others, then you have to express your knowledge in some way。 信息指纹 对己有益 vs 对人有用 J 练习的另一好处：把能量聚焦于过程；The state of your life right now is a result of the habits and beliefs that you have been practicing each day——你当下的人生状态 由每日所练的习惯与信念决定。 信息指纹 当下状态 = 每日所练的习惯信念 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） K 收尾平衡：被动学习并非无用，soaking up new information can help you make more informed decisions when you do decide to take action；但学习本身不会带来进步， 少学多练、停下空想、动起来。 信息指纹 学习有用但需先于行动而服务行动 S E N T E N C E I N S I G H T S · 句子精讲 36 句真题句逐层精讲 下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲 解与真题高频词。点击句子进入完整解析。 Even so, trying to set achievable goals that you'll work for over the course of many years can be extremely challenging. A段，第3句 It can be hard to know where to even begin, and the things you hope to achieve may seem impossible. A段，第4句 But, if you're well prepared you may be able to set goals for your life that are just as fulfilling to work toward as to achieve. A段，第5句 It can be easy to assume that the gap between where you are now and where you want to be in the future is caused by a lack of knowledge. B段，第3句 We assume that if we knew about a better strategy, then we would get better results. B段，第5句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） What I'm starting to realize, however, is that new knowledge does not necessarily drive new results. C段，第1句 In fact, learning something new can actually be a waste of time if your goal is to make progress and not simply gain additional knowledge. C段，第2句 It all comes down to the difference between learning and practicing. D段，第1句 He says: \"When we practice something, we are involved in the deliberate repetition of a process with the intention of reaching a specific goal.\" D段，第3句 Here the words \"deliberate\" and \"intention\" are key, because they define the difference between actively practicing something and passively learning it. D段，第4句 You can research the best instructions on weight lifting technique, but the only way to build strength is to practice lifting weights. E段，第4句 You can learn about the best way to make a sales pitch, but the only way to actually land customers is to practice making sales calls. E段，第6句 First, passive learning can be a stick that supports inaction. F段，第4句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） In many cases, learning is actually a way to avoid taking action on the goals and interests that we say are important to us. F段，第5句 For example, let's say you want to learn a foreign language. F段，第6句 Reading a book on how to learn a foreign language quickly allows you to feel like you are making progress (\"Hey, I'm figuring out the best way to do this!\"). F段，第7句 Of course, you're not actually practicing the action that would deliver your desired outcome (speaking the foreign language). F段，第8句 In situations like this one, we often claim that we are preparing or researching the best method, but these rationalizations allow us to feel like we are moving forward when we are merely spinning our wheels. G段，第1句 We make the mistake of being in motion rather than taking action. G段，第2句 Learning is valuable until it becomes a form of procrastination(拖延). G段，第3句 Passive learning is not a form of practice because although you gain new knowledge, you are not discovering how to apply that knowledge. H段，第2句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） Active practice, meanwhile, is one of the greatest forms of learning because the mistakes you make while practicing reveal important insights. H段，第3句 Even more importantly, practice is the only way to make a meaningful contribution with your knowledge. I段，第1句 You can watch an online course about how to build a business or read an article about a terrible disaster in a developing nation, but that knowledge is unproductive unless you actually launch your business or donate to those in need. I段，第2句 Learning by itself can be valuable for you, but if you want to be valuable to others, then you have to express your knowledge in some way. I段，第3句 The last important point to consider is that practice focuses your energy on the process. J段，第1句 It is not the things we learn nor the dreams we visualize that determine our results, but rather the habits that we practice each day. J段，第5句 In many cases, learning for the sake of learning can be a beautiful thing. K段，第4句 Spend less time passively learning and more time actively practicing. K段，第8句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） Stop thinking and start doing. K段，第9句 Your current situation in life is built on the beliefs and habits you have been practicing daily. 第37题题干 Knowing the best way to learn a foreign language will not enable you to speak it without actual practice. 第38题题干 People may find it demanding to create a goal which will take a long time to achieve. 第39题题干 Learning and practicing seem to be very much alike, but the two processes can lead to quite different outcomes. 第40题题干 We are inclined to think that a lack of knowledge prevents us from advancing to a better future. 第43题题干 Learning can benefit you by itself, but only practice can turn what you learn into meaningful contributions. 第44题题干 H I G H - F R E Q U E N C Y · 真题高频词 本篇出现的 73 个英语四级真题高频词 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 下列单词既在本篇真题中出现，又是 英语四级 历年真题的高频词（在该考试真题中出现 的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词 的释义、音标、词形与真题例句。 learning A1 n. 学习 本篇13 次 · 真题 120 句 actually A2 adv. 实际上，事实上（用于纠正或补充信息） 本篇7 次 · 真题 148 句 process B1 n. 过程 本篇6 次 · 真题 108 句 focus B1 n. 重点 本篇3 次 · 真题 107 句 outcome B2 n. 结果 本篇3 次 · 真题 31 句 valuable B1 adj. 贵重的 本篇3 次 · 真题 28 句 passive B2 adj. 被动的 本篇3 次 · 真题 10 句 lack B1 v. 缺少 本篇2 次 · 真题 115 句 case A2 n. 情况 本篇2 次 · 真题 89 句 involve B1 v. 包含 本篇2 次 · 真题 65 句 gain B1 v. 获得;赢得 本篇2 次 · 真题 64 句 determine B2 v. 决定 本篇2 次 · 真题 51 句 realize B1 v. 意识到，认识到 本篇2 次 · 真题 50 句 belief B1 n. 相信 本篇2 次 · 真题 41 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） assume B2 v. 假定 本篇2 次 · 真题 34 句 meaningful B2 adj. 有意义的 本篇2 次 · 真题 24 句 additional B1 adj. 额外的 本篇2 次 · 真题 22 句 contribution B2 n. 贡献 本篇2 次 · 真题 20 句 actively B1 adv. 积极主动地 本篇2 次 · 真题 13 句 intention B1 n. 意图 本篇2 次 · 真题 9 句 would A1 aux. （will 的过去式）将要，会 本篇1 次 · 真题 466 句 author A2 n. 作者 本篇1 次 · 真题 244 句 benefit B1 n. 好处 本篇1 次 · 真题 169 句 online A2 adj. 在线的 本篇1 次 · 真题 145 句 product A2 n. 产品 本篇1 次 · 真题 128 句 customer A2 n. 顾客，客户 本篇1 次 · 真题 124 句 support A2 v. 支持 本篇1 次 · 真题 118 句 simply B1 adv. 仅仅，只不过 本篇1 次 · 真题 90 句 current B1 adj. 现在的 本篇1 次 · 真题 64 句 apply A2 v. 申请 本篇1 次 · 真题 58 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） enable B1 v. 使能够 本篇1 次 · 真题 58 句 claim B1 v. 声称 本篇1 次 · 真题 56 句 strategy B2 n. 策略 本篇1 次 · 真题 53 句 desire B2 n. 愿望 本篇1 次 · 真题 52 句 nation B1 n. 国家 本篇1 次 · 真题 51 句 publish B1 v. 出版，发行（书籍、杂志等） 本篇1 次 · 真题 50 句 figure A2 n. 数字 本篇1 次 · 真题 44 句 reveal B2 v. 揭示 本篇1 次 · 真题 43 句 specific B2 adj. 具体的 本篇1 次 · 真题 42 句 deliver B1 v. 递送，运送（货物、信件等） 本篇1 次 · 真题 41 句 writing A2 n. 写作 本篇1 次 · 真题 40 句 launch B1 v. 推出 本篇1 次 · 真题 39 句 aim B1 v. 瞄准 本篇1 次 · 真题 38 句 quickly A2 adv. 快速地 本篇1 次 · 真题 38 句 boredom B2 n. 无聊 本篇1 次 · 真题 37 句 particular B2 adj. 特定的 本篇1 次 · 真题 37 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） extremely B1 adv. 极其 本篇1 次 · 真题 34 句 advance B1 v. 前进 本篇1 次 · 真题 31 句 delay B1 n. 延迟 本篇1 次 · 真题 30 句 gap B1 n. 间隙 本篇1 次 · 真题 28 句 vision B2 n. 视力 本篇1 次 · 真题 28 句 necessarily B2 adv. 必然地 本篇1 次 · 真题 27 句 define B1 v. 给……下定义 本篇1 次 · 真题 24 句 disaster B1 n. 灾难 本篇1 次 · 真题 23 句 strength B1 n. 力量 本篇1 次 · 真题 20 句 meanwhile B1 adv. 与此同时 本篇1 次 · 真题 19 句 actual B1 adj. 真实的 本篇1 次 · 真题 18 句 technique B1 n. 技术 本篇1 次 · 真题 18 句 absorb B2 v. 吸收（液体、气体等） 本篇1 次 · 真题 16 句 challenging B2 adj. 有挑战性的 本篇1 次 · 真题 16 句 focused B1 adj. 集中注意力的 本篇1 次 · 真题 15 句 donate B2 v. 捐赠，捐献（金钱、物品等） 本篇1 次 · 真题 14 句 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） guarantee B2 n. 保证 本篇1 次 · 真题 14 句 preparation B1 n. 准备 本篇1 次 · 真题 13 句 prioritize B2 v. 优先处理 本篇1 次 · 真题 13 句 insight B2 n. 洞察力 本篇1 次 · 真题 12 句 objective B2 n. 目标 本篇1 次 · 真题 11 句 alike B1 adj. 相似的 本篇1 次 · 真题 10 句 consistently B2 adv. 始终如一地 本篇1 次 · 真题 10 句 logical B2 adj. 符合逻辑的 本篇1 次 · 真题 9 句 prior B2 adj. 先前的，之前的 本篇1 次 · 真题 9 句 startup B2 n. 初创公司 本篇1 次 · 真题 9 句 merely B2 adv. 仅仅，只不过 本篇1 次 · 真题 8 句 V O C A B U L A R Y · 词汇难度分布 全文 304 词按 CEFR 难度累积覆盖 全文去重后共 304 个单词，按欧框 CEFR 等级统计。每根柱表示「该等级及以下」的累积 占比（CDF），最右一柱为 100%。B2 以上（C1/C2）为高阶词，本篇共 5 个 · 约 2%。 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元） 46% A1 及以下 69% A2 及以下 88% B1 及以下 98% B2 及以下 100% C1 及以下 100% C2 及以下 每柱为「按 CEFR 等级及以下」的累积覆盖率（CDF）· 数据为全文去重词 304 个 · 末柱为 100% 去重总词数 304 B2 以上难词 2% B1 及以下覆盖 88% 英语四级 2024年12月·第3套 · 全卷构成 Part I 写作 题目解析 → Part II 听力 与2024年12月第2套共用 · 题目解析 → Part III Section A 完形填空（选词填空） 题目解析 → Part III Section B 长篇阅读（信息匹配） 本题 Part III Section C (1) 阅读理解（四选一） 题目解析 → Part III Section C (2) 阅读理解（四选一） 题目解析 → Part IV 汉译英（段落翻译） 题目解析 → 懒笔记资料站（完全免费） english-exam.lazynote.cn/cet4/sections/2024-12-3/part3-section-b/?f=p · 在线使用效果更好 懒笔记刷题站（刷题免费） lazynote.cn/cet4 · VIP 年卡限时 29 元（立省 70 元）",
       "words": []
      }
     ]
