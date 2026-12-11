@@ -1,5 +1,4 @@
-/* 阅读精练题库：选词填空 + 段落匹配。每套含 cloze（26-35）与 match（36-45） */
-var READ_BANK =  [
+var READ_BANK=[
  {
   "id": "2016-06-1",
   "ym": "2016年6月",
@@ -490,7 +489,7 @@ var READ_BANK =  [
     [
      "F",
      "dampens",
-     "n.pl.",
+     "v.-s",
      "抑制；使潮湿（dampen 的第三人称单数）"
     ],
     [
@@ -939,7 +938,7 @@ var READ_BANK =  [
     [
      "F",
      "dampens",
-     "v.",
+     "v.-s",
      "抑制；使潮湿（dampen 的第三人称单数）"
     ],
     [
@@ -1419,7 +1418,7 @@ var READ_BANK =  [
     [
      "M",
      "suggests",
-     "v.",
+     "v.-s",
      "建议；表明（suggest 的第三人称单数）"
     ],
     [
@@ -2233,7 +2232,7 @@ var READ_BANK =  [
     [
      "B",
      "creates",
-     "n.pl.",
+     "v.-s",
      "创造（create 的第三人称单数）"
     ],
     [
@@ -6357,7 +6356,7 @@ var READ_BANK =  [
     [
      "N",
      "symbolizes",
-     "n.pl.",
+     "v.-s",
      "象征（symbolize 的第三人称单数）"
     ],
     [
@@ -6781,7 +6780,7 @@ var READ_BANK =  [
     [
      "L",
      "relates",
-     "n.pl.",
+     "v.-s",
      "有关；讲述（relate 的第三人称单数）"
     ],
     [
@@ -8557,7 +8556,7 @@ var READ_BANK =  [
     [
      "L",
      "revolves",
-     "n.pl.",
+     "v.-s",
      "围绕；旋转（revolve 的第三人称单数）"
     ],
     [
@@ -9476,7 +9475,7 @@ var READ_BANK =  [
     [
      "N",
      "solves",
-     "n.pl.",
+     "v.-s",
      "解决（solve 的第三人称单数）"
     ],
     [
@@ -11636,7 +11635,7 @@ var READ_BANK =  [
     [
      "I",
      "maximizes",
-     "v.",
+     "v.-s",
      "使最大化（maximize 的第三人称单数）"
     ],
     [
@@ -11672,7 +11671,7 @@ var READ_BANK =  [
     [
      "O",
      "symbolizes",
-     "v.",
+     "v.-s",
      "象征（symbolize 的第三人称单数）"
     ]
    ],
@@ -16073,7 +16072,7 @@ var READ_BANK =  [
     [
      "J",
      "implies",
-     "n.pl.",
+     "v.-s",
      "暗示；意味着（imply 的第三人称单数）"
     ],
     [
@@ -16519,7 +16518,7 @@ var READ_BANK =  [
     [
      "I",
      "implies",
-     "n.pl.",
+     "v.-s",
      "暗示；意味着（imply 的第三人称单数）"
     ],
     [
@@ -16962,7 +16961,7 @@ var READ_BANK =  [
     [
      "I",
      "implies",
-     "n.pl.",
+     "v.-s",
      "暗示；意味着（imply 的第三人称单数）"
     ],
     [
@@ -17858,7 +17857,7 @@ var READ_BANK =  [
     [
      "K",
      "produces",
-     "n.pl.",
+     "v.-s",
      "生产（produce 的第三人称单数）"
     ],
     [
@@ -22480,7 +22479,7 @@ var READ_BANK =  [
     [
      "A",
      "constitutes",
-     "n.pl.",
+     "v.-s",
      "构成（constitute 的第三人称单数）"
     ],
     [
@@ -23381,7 +23380,7 @@ var READ_BANK =  [
     [
      "B",
      "contradicts",
-     "n.pl.",
+     "v.-s",
      "反驳；与…矛盾（contradict 的第三人称单数）"
     ],
     [
@@ -23858,7 +23857,7 @@ var READ_BANK =  [
     [
      "H",
      "prescribes",
-     "n.pl.",
+     "v.-s",
      "开处方；规定（prescribe 的第三人称单数）"
     ],
     [
@@ -25174,7 +25173,7 @@ var READ_BANK =  [
     [
      "E",
      "constitutes",
-     "v.",
+     "v.-s",
      "构成（第三人称单数）"
     ],
     [
@@ -26312,7 +26311,7 @@ var READ_BANK =  [
     [
      "N",
      "underlines",
-     "n.pl.",
+     "v.-s",
      "强调（underline 的第三人称单数）"
     ],
     [
@@ -27377,7 +27376,7 @@ var READ_BANK =  [
     [
      "G",
      "mends",
-     "n.pl.",
+     "v.-s",
      "修补（mend 的第三人称单数）"
     ],
     [
@@ -27850,7 +27849,7 @@ var READ_BANK =  [
     [
      "L",
      "rescues",
-     "n.pl.",
+     "v.-s",
      "救助（rescue 的第三人称单数）"
     ],
     [
@@ -29361,7 +29360,7 @@ var READ_BANK =  [
     [
      "F",
      "offers",
-     "n.pl.",
+     "v.-s｜n.",
      "提供（offer 的第三人称单数）｜n. 提议"
     ],
     [
