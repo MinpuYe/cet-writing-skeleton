@@ -412,6 +412,54 @@ html.night #view-translate .tk-ev .evcn{color:#b9c4bf}
 html.night #view-translate .tk-ev mark.tk-hl.cn{background:rgba(160,120,240,.16);color:#cbb4f7}
 html.night #view-translate .tk-ev mark.tk-hl.en{background:rgba(160,120,240,.18);color:#d9c6ff}
 html.night #view-translate .tk-card{background:#1d241f;border-color:#323a31;border-left-color:var(--accent)}
+/* ===== 逐句批改卡 gr-card ===== */
+#view-translate #gr-card{border-left-color:var(--blue)}
+#view-translate #gr-card .gr-top{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 13px;font-size:var(--tt-cn);color:var(--muted);line-height:1.8}
+#view-translate #gr-card .gr-top b{color:var(--ink)}
+#view-translate #gr-card .gr-leg{display:inline-flex;align-items:center;gap:6px}
+#view-translate #gr-card .gr-leg i{width:11px;height:11px;border-radius:3px;display:inline-block}
+#view-translate #gr-card .gr-leg i.you{background:rgba(178,88,74,.55)}
+#view-translate #gr-card .gr-leg i.ok{background:var(--teal)}
+#view-translate #gr-card .gr-leg i.up{background:#7c4dbe}
+#view-translate #gr-card details.gr-i{border:1px solid var(--line);border-radius:11px;background:var(--bg);margin:0 0 10px;overflow:hidden}
+#view-translate #gr-card details.gr-i>summary{cursor:pointer;list-style:none;display:flex;align-items:flex-start;gap:11px;padding:13px 15px;font-size:var(--tt-cn);line-height:1.72}
+#view-translate #gr-card details.gr-i>summary::-webkit-details-marker{display:none}
+#view-translate #gr-card details.gr-i>summary:hover{background:var(--soft)}
+#view-translate #gr-card .gr-n{flex:0 0 auto;width:25px;height:25px;border-radius:50%;background:var(--soft);border:1px solid var(--line);font-size:13px;color:var(--teal);text-align:center;line-height:23px;font-style:normal}
+#view-translate #gr-card .gr-cn{flex:1 1 auto;color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+#view-translate #gr-card .gr-s{flex:0 0 auto;font-style:normal;font-size:13.5px;color:var(--teal);border:1px solid var(--teal);border-radius:6px;padding:1px 8px;line-height:1.55;white-space:nowrap}
+#view-translate #gr-card details[open]>summary{background:var(--soft);border-bottom:1px dashed var(--line)}
+#view-translate #gr-card details[open]>summary .gr-cn{color:var(--teal)}
+#view-translate #gr-card .gr-b{padding:3px 15px 14px 51px}
+#view-translate #gr-card .gr-b p{margin:11px 0 0;font-size:clamp(17px,1.55vw,19px);line-height:1.72}
+#view-translate #gr-card .gr-b p b{display:block;font-size:13px;letter-spacing:.1em;font-weight:600;margin-bottom:3px}
+#view-translate #gr-card .gr-you{color:#a85448}
+#view-translate #gr-card .gr-you b{color:#b2584a}
+#view-translate #gr-card .gr-ok{color:var(--ink);font-family:"Times New Roman",Times,Georgia,serif}
+#view-translate #gr-card .gr-ok b{color:var(--teal)}
+#view-translate #gr-card .gr-up{color:#6d3fb0;font-family:"Times New Roman",Times,Georgia,serif}
+#view-translate #gr-card .gr-up b{color:#6d3fb0}
+#view-translate #gr-card .gr-why{font-size:15.5px;color:var(--muted)}
+#view-translate #gr-card .gr-why b{color:var(--accent);display:inline;letter-spacing:0;margin:0 6px 0 0;font-size:13.5px}
+#view-translate #gr-card .gr-foot{margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:var(--tt-cn);color:var(--muted);line-height:1.8}
+#view-translate #gr-card .gr-foot b{color:var(--ink)}
+html.night #view-translate #gr-card{background:#1d241f;border-color:#323a31;border-left-color:var(--blue)}
+html.night #view-translate #gr-card details.gr-i{background:#222a24;border-color:#323a31}
+html.night #view-translate #gr-card details.gr-i>summary:hover{background:#28322b}
+html.night #view-translate #gr-card details[open]>summary{background:#28322b}
+html.night #view-translate #gr-card .gr-you{color:#d38b7e}
+html.night #view-translate #gr-card .gr-you b{color:#d38b7e}
+html.night #view-translate #gr-card .gr-up{color:#cbb4f7}
+html.night #view-translate #gr-card .gr-up b{color:#cbb4f7}
+#view-translate #gr-card details.gr-i>summary::after{content:"\25B8";flex:0 0 auto;color:var(--muted);font-size:13px;line-height:1.9;transition:transform .18s ease}
+#view-translate #gr-card details[open]>summary::after{transform:rotate(90deg);color:var(--teal)}
+#view-translate #gr-card .gr-leg i{width:12px;height:12px;box-shadow:0 0 0 1px rgba(0,0,0,.06) inset}
+@media(max-width:760px){
+  #view-translate #gr-card details.gr-i>summary{padding:11px 12px;gap:9px}
+  #view-translate #gr-card .gr-b{padding:3px 12px 12px 12px}
+  #view-translate #gr-card .gr-s{font-size:12.5px;padding:1px 6px}
+}
+
 html.night #view-translate .tk-words span{background:#232b26}
 @media(min-width:1560px){#view-translate .tk-grid{grid-template-columns:1fr 1fr 1fr}}
 @media(max-width:680px){#view-translate .tk-card{padding:18px 15px 16px}}
@@ -539,6 +587,29 @@ html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
   </div>
 
   <p class="tk-foot">底线：<b>语法正确的简单句 &gt; 写错的复杂句</b>。空格 = 0 分，写满就有分。长句拆短：中文三个逗号，英文写成两三句。</p>
+</div>
+<div class="tk-card" id="gr-card">
+  <div class="tk-head">
+    <span class="tk-tag">逐句批改 · 你写的稿</span>
+    <h3>自己写的 8 句，全部改到 10 分档</h3>
+    <p>每一行都是<b>你的原句</b> → 改对 → 更高一档。别背别人的句子，只修自己的句子：先看错因，再看改法。</p>
+  </div>
+  <div class="gr-top">
+    <span><b>8 句</b>首写平均 5.4 分，改后全部 10–11 分</span>
+    <span>扣分集中在 <b>拼写</b> 和 <b>漏词</b>（years / one of / the）</span>
+    <span class="gr-leg"><i class="you"></i>你写的</span>
+    <span class="gr-leg"><i class="ok"></i>改对</span>
+    <span class="gr-leg"><i class="up"></i>高级版</span>
+  </div>
+<details class="gr-i" open><summary><i class="gr-n">1</i><span class="gr-cn">狮子是兽中之王，象征幸福和好运</span><i class="gr-s">5 → 11</i></summary><div class="gr-b"><p class="gr-you"><b>你写的</b>lion is king for all animal and sysmbol well and luck</p><p class="gr-ok"><b>改对（10–11 分）</b>The lion is the king of all animals and symbolizes happiness and good luck.</p><p class="gr-up"><b>高级版（12 分）</b>The lion, king of beasts, symbolizes happiness and good fortune.</p><p class="gr-why"><b>错因</b>缺 the｜for → of｜animal → animals｜symbol 拼写｜谓语缺 -s</p></div></details>
+<details class="gr-i"><summary><i class="gr-n">2</i><span class="gr-cn">舞狮作为中国传统民间表演已有 2000 多年历史</span><i class="gr-s">5 → 11</i></summary><div class="gr-b"><p class="gr-you"><b>你写的</b>Art lion as china traditional flok art perform have a history of more than 2000</p><p class="gr-ok"><b>改对（10–11 分）</b>Lion dance, as a traditional Chinese folk performance, has a history of more than 2,000 years.</p><p class="gr-up"><b>高级版（12 分）</b>Dating back more than 2,000 years, lion dance is a traditional Chinese folk performance.</p><p class="gr-why"><b>错因</b>Art lion → lion dance｜China / folk 拼写｜art perform → performance｜have → has｜漏 years</p></div></details>
+<details class="gr-i"><summary><i class="gr-n">3</i><span class="gr-cn">近年来，节假日乘飞机外出旅游的人数在不断增加</span><i class="gr-s">6 → 10</i></summary><div class="gr-b"><p class="gr-you"><b>你写的</b>In recent years , the number of visitors choose plane increased during holiday</p><p class="gr-ok"><b>改对（10–11 分）</b>In recent years, the number of visitors choosing to travel by plane during holidays has been increasing.</p><p class="gr-up"><b>高级版（12 分）</b>Recent years have witnessed a steady increase in the number of people traveling by air during holidays.</p><p class="gr-why"><b>错因</b>一句两谓语 choose｜choose plane → travel by plane｜时态 → has been increasing｜holiday → holidays</p></div></details>
+<details class="gr-i"><summary><i class="gr-n">4</i><span class="gr-cn">越来越多的人开始意识到保护环境的重要性</span><i class="gr-s">5 → 10.5</i></summary><div class="gr-b"><p class="gr-you"><b>你写的</b>more and more people start the awareness of significant of protective environment</p><p class="gr-ok"><b>改对（10–11 分）</b>More and more people are beginning to realize the importance of environmental protection.</p><p class="gr-up"><b>高级版（12 分）</b>A growing number of people have come to realize the importance of environmental protection.</p><p class="gr-why"><b>错因</b>start + 名词错｜significant → importance｜protective environment → environmental protection</p></div></details>
+<details class="gr-i"><summary><i class="gr-n">5</i><span class="gr-cn">黄河是中国的第二长河，被认为是中华文明的发源地之一</span><i class="gr-s">4.5 → 11</i></summary><div class="gr-b"><p class="gr-you"><b>你写的</b>yelloer river is second long river in China , the original of Chinese culture are name</p><p class="gr-ok"><b>改对（10–11 分）</b>The Yellow River is the second longest river in China, and it is regarded as one of the birthplaces of Chinese civilization.</p><p class="gr-up"><b>高级版（12 分）</b>The Yellow River, China’s second longest river, is regarded as one of the birthplaces of Chinese civilization.</p><p class="gr-why"><b>错因</b>Yellow 拼写大写｜缺 the｜second long → the second longest｜are name 主谓 + 被动｜漏 one of</p></div></details>
+<details class="gr-i"><summary><i class="gr-n">6</i><span class="gr-cn">这座桥不仅方便了人们的出行，而且促进了当地经济的发展</span><i class="gr-s">5 → 11</i></summary><div class="gr-b"><p class="gr-you"><b>你写的</b>The bridge not only making people go out convinent ,but also promote the development of local enconomy</p><p class="gr-ok"><b>改对（10–11 分）</b>The bridge has not only made people’s travel more convenient but also promoted the development of the local economy.</p><p class="gr-up"><b>高级版（12 分）</b>The bridge has not only facilitated people’s travel but also boosted the local economy.</p><p class="gr-why"><b>错因</b>主句无谓语｜not only 前后不平行｜convenient / economy 拼写｜make + 宾语 + 形容词</p></div></details>
+<details class="gr-i"><summary><i class="gr-n">7</i><span class="gr-cn">随着中国经济的发展，越来越多的外国人对中国文化产生了兴趣</span><i class="gr-s">8 → 11</i></summary><div class="gr-b"><p class="gr-you"><b>你写的</b>With the development of Chinese economy ,more and more foreign people enjoy Chinese culture</p><p class="gr-ok"><b>改对（10–11 分）</b>With the development of China’s economy, more and more foreigners have become interested in Chinese culture.</p><p class="gr-up"><b>高级版（12 分）</b>China’s economic development has aroused growing interest in Chinese culture among foreigners.</p><p class="gr-why"><b>错因</b>economy 缺冠词｜enjoy 偏义 → become interested in（产生兴趣是“变化”）</p></div></details>
+<details class="gr-i"><summary><i class="gr-n">8</i><span class="gr-cn">该景区每年吸引大量来自世界各地的游客，因此当地居民的收入显著增加</span><i class="gr-s">5.5 → 11</i></summary><div class="gr-b"><p class="gr-you"><b>你写的</b>The scence attract numerous visitors in the word every day ,so local people income are greatly increased</p><p class="gr-ok"><b>改对（10–11 分）</b>The scenic spot attracts a large number of visitors from all over the world every year, so the income of local residents has increased significantly.</p><p class="gr-up"><b>高级版（12 分）</b>Each year the scenic spot draws numerous tourists from around the world, which has greatly increased the income of local residents.</p><p class="gr-why"><b>错因</b>scence → scenic spot｜attract 缺 s｜word → world｜every day → every year｜income 用 has 主动</p></div></details>
+  <p class="gr-foot">考前 10 分钟只做一件事：把每条<b>错因</b>扫一遍，重点看 <b>years / one of / the / -ed</b>。写完后 30 秒只查四样：冠词、复数 s、中心词、谓语有没有时态。</p>
 </div>
 <div class="chiprow"><button data-t="top">概览</button><button data-t="method">四刀法</button><button data-t="bank">题库</button><button data-t="trap">致命错</button><button data-t="sum">总结词库</button></div>
 
