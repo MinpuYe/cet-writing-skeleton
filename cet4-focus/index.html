@@ -358,6 +358,33 @@ html.night #view-today .tb-band{background:#1d241f;border-color:#323a31}
 #view-today .tg-table tfoot td{border-bottom:none;border-top:1px solid var(--line);font-weight:600;padding-top:11px}
 #view-today .tg-note{margin:12px 0 0;font-size:12px;color:var(--muted);line-height:1.7}
 html.night #view-today .tg-card{background:#1d241f;border-color:#323a31}
+#view-translate .tk-card{margin:14px 0 18px;padding:18px 20px 16px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;background:var(--soft)}
+#view-translate .tk-head{margin-bottom:14px}
+#view-translate .tk-tag{display:inline-block;font-size:11px;letter-spacing:.16em;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:3px 10px;margin-bottom:8px}
+#view-translate .tk-head h3{margin:0 0 6px;font-size:18px;letter-spacing:.01em}
+#view-translate .tk-head p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.7}
+#view-translate .tk-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+#view-translate .tk-box{background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:13px 14px}
+#view-translate .tk-box h4{margin:0 0 9px;font-size:13px;color:var(--ink);letter-spacing:.01em}
+#view-translate .tk-sub{margin-top:14px!important}
+#view-translate .tk-list{margin:0;padding-left:17px;font-size:12.5px;line-height:1.55}
+#view-translate .tk-list li{margin-bottom:8px}
+#view-translate .tk-list b{display:block;font-weight:500;color:var(--ink)}
+#view-translate .tk-list span{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+#view-translate .tk-time,#view-translate .tk-plain{list-style:none;margin:0;padding:0;font-size:12.5px;line-height:1.55}
+#view-translate .tk-time li{display:flex;gap:9px;margin-bottom:7px}
+#view-translate .tk-time i{flex:0 0 auto;font-style:normal;font-size:11px;color:var(--teal);border:1px solid var(--teal);border-radius:5px;padding:1px 5px;height:19px;line-height:17px}
+#view-translate .tk-plain li{position:relative;padding-left:12px;margin-bottom:7px;color:var(--ink)}
+#view-translate .tk-plain li::before{content:"·";position:absolute;left:2px;color:var(--teal);font-weight:700}
+#view-translate .tk-check li::before{content:"□";color:var(--muted);font-size:11px}
+#view-translate .tk-words{display:flex;flex-wrap:wrap;gap:5px}
+#view-translate .tk-words span{font-size:11.5px;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:3px 7px}
+#view-translate .tk-foot{margin:13px 0 0;font-size:12px;color:var(--muted);line-height:1.7;border-top:1px dashed var(--line);padding-top:11px}
+#view-translate .tk-foot b{color:var(--ink)}
+html.night #view-translate .tk-card{background:#1d241f;border-color:#323a31}
+html.night #view-translate .tk-words span{background:#232b26}
+@media(max-width:980px){#view-translate .tk-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){#view-translate .tk-grid{grid-template-columns:1fr}}
 html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
 @media(max-width:620px){#view-today .tg-card{padding:16px 13px 12px}#view-today .tg-head h2{font-size:18px}#view-today .tg-table{min-width:0;font-size:11.5px}#view-today .tg-table th,#view-today .tg-table td{padding:8px 5px}#view-today .tg-table th:nth-child(3),#view-today .tg-table td:nth-child(3){display:none}#view-today .tg-table th{letter-spacing:.02em;font-size:10.5px}#view-today .tg-table td:first-child{font-weight:600;white-space:normal;line-height:1.35}}
 @media(max-width:620px){#view-today .tb-bar{gap:4px}#view-today .tb-seg{padding:7px 5px;min-width:54px}#view-today .tb-seg b{font-size:11.5px}}
@@ -406,6 +433,59 @@ html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
 <section id="view-translate" class="view" hidden>
 <div class="t-head"><div><div class="t-eyebrow">CET-4 · TRANSLATION</div><h2>汉译英 · 41 段真题</h2></div><div class="t-enwrap"><button class="t-enbtn" id="b-en" data-en-toggle type="button" aria-pressed="true" title="点一下遮住所有参考译文，做自测">隐藏译文</button></div></div>
 <button class="t-float t-enbtn on" id="b-en-float" data-en-toggle type="button" aria-pressed="true" title="随时遮住/恢复参考译文">隐藏译文</button>
+<div class="tk-card" id="trash-card">
+  <div class="tk-head">
+    <span class="tk-tag">考前冲刺</span>
+    <h3>翻译 30 分钟冲刺卡 · 今晚只背这一张</h3>
+    <p>15 分制，目标 10 分。做到“每句有主谓 + 时态统一 + 名词有单复数/冠词”就够，不需要高级词。</p>
+  </div>
+
+  <div class="tk-grid">
+    <div class="tk-box">
+      <h4>① 五句骨架（能默写就救一半）</h4>
+      <ol class="tk-list">
+        <li><b class="tnr">With the development of ..., more and more people ...</b><span>随着……的发展，越来越多的人……</span></li>
+        <li><b class="tnr">It is important / necessary for us to ...</b><span>对我们来说，……是重要的</span></li>
+        <li><b class="tnr">There are many reasons why ...</b><span>……有很多原因</span></li>
+        <li><b class="tnr">..., which has become an important part of our life.</b><span>……，它已成为我们生活的重要部分</span></li>
+        <li><b class="tnr">People in different places have different ways of ...</b><span>不同地方的人有不同方式去……</span></li>
+      </ol>
+    </div>
+
+    <div class="tk-box">
+      <h4>② 30 分钟怎么走</h4>
+      <ul class="tk-time">
+        <li><i>0–3′</i><span>通读中文，标出每句的<b>主语</b>和<b>谓语</b></span></li>
+        <li><i>3–25′</i><span>一句一句译；中文长句拆成两句，每句 ≤ 15 词</span></li>
+        <li><i>25–30′</i><span>只查四样：主谓一致 / 时态 / 单复数 / 冠词</span></li>
+      </ul>
+      <h4 class="tk-sub">③ 不会的词，只做这三件事</h4>
+      <ul class="tk-plain">
+        <li>上位词：火锅 → <b class="tnr">a kind of Chinese hot food</b>；剪纸 → <b class="tnr">the art of cutting paper</b></li>
+        <li>拼音 + 解释：<b class="tnr">Jiaozi, a traditional Chinese food</b></li>
+        <li>换简单词：<b class="tnr">significant → important</b>、<b class="tnr">numerous → many</b>、<b class="tnr">promote → help</b></li>
+      </ul>
+    </div>
+
+    <div class="tk-box">
+      <h4>④ 写完必查的四个扣分点</h4>
+      <ul class="tk-plain tk-check">
+        <li><span>主谓一致：<b class="tnr">The number of students are</b> → <b class="tnr">is</b></span></li>
+        <li><span>时态统一：讲现状一律一般现在时，别突然过去时</span></li>
+        <li><span>可数名词裸奔：<b class="tnr">student</b> → <b class="tnr">students</b> 或 <b class="tnr">a student</b></span></li>
+        <li><span>中文语序直译：<b class="tnr">very like</b> → <b class="tnr">like ... very much</b></span></li>
+      </ul>
+      <h4 class="tk-sub">⑤ 12 个高频词，只背拼写</h4>
+      <div class="tk-words">
+        <span class="tnr">traditional</span><span class="tnr">heritage</span><span class="tnr">festival</span><span class="tnr">culture</span>
+        <span class="tnr">population</span><span class="tnr">education</span><span class="tnr">employment</span><span class="tnr">technology</span>
+        <span class="tnr">convenient</span><span class="tnr">exercise</span><span class="tnr">diet</span><span class="tnr">stress</span>
+      </div>
+    </div>
+  </div>
+
+  <p class="tk-foot">底线：<b>语法正确的简单句 &gt; 写错的复杂句</b>。空格 = 0 分，写满就有分。长句拆短：中文三个逗号，英文写成两三句。</p>
+</div>
 <div class="chiprow"><button data-t="top">概览</button><button data-t="method">四刀法</button><button data-t="bank">题库</button><button data-t="trap">致命错</button><button data-t="sum">总结词库</button></div>
 
     <section class="t-sec" id="tt-top">
