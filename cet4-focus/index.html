@@ -329,6 +329,20 @@ html.night #view-reading .rd-detail{border-left-color:#3a463c}
 #view-reading .rd-sb-chip.on b{color:var(--teal)}
 #view-reading .rd-sb-tip{font-size:11.5px;color:var(--muted);margin-left:auto}
 html.night #view-reading .rd-sheetbar{background:#1d241f;border-color:#323a31}
+#view-today .tb-band{margin:26px 0 8px;padding:15px 16px 14px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+#view-today .tb-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:11px}
+#view-today .tb-top .eyebrow{margin:0}
+#view-today .tb-top h3{margin:0;font-size:16px;letter-spacing:.01em}
+#view-today .tb-top p{margin:0;font-size:12.5px;color:var(--muted)}
+#view-today .tb-bar{display:flex;gap:5px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+#view-today .tb-seg{flex:1 1 0;min-width:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:9px 6px;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+#view-today .tb-seg b{font-size:12.5px;font-weight:600;color:var(--ink);white-space:nowrap}
+#view-today .tb-seg i{font-style:normal;font-size:11px;color:var(--muted)}
+#view-today .tb-seg.rd{border-color:var(--teal);cursor:pointer;transition:background .16s,box-shadow .16s}
+#view-today .tb-seg.rd b{color:var(--teal)}
+#view-today .tb-seg.rd:hover,#view-today .tb-seg.rd:focus-visible{background:var(--soft);box-shadow:0 0 0 2px #7fa89b33;outline:none}
+html.night #view-today .tb-band{background:#1d241f;border-color:#323a31}
+@media(max-width:620px){#view-today .tb-bar{gap:4px}#view-today .tb-seg{padding:7px 5px;min-width:54px}#view-today .tb-seg b{font-size:11.5px}}
 @media(max-width:550px){#view-reading .rd-score{grid-template-columns:repeat(2,1fr)}#view-reading .rd-qrow{grid-template-columns:38px minmax(0,1fr) 84px}#view-reading .rd-main{padding:21px 18px}}
 </style></head>
 <body>
@@ -337,6 +351,7 @@ html.night #view-reading .rd-sheetbar{background:#1d241f;border-color:#323a31}
 <main id="main" tabindex="-1">
 <section id="view-today" class="view">
   <div class="hero"><div><div class="eyebrow">CET-4 · KEEP IT SIMPLE</div><h1>少背一点，<br><em>练会一篇。</em></h1><p class="hero-text">先记 5 个短句，再选一组现成表达。<br>把想说的话写清楚，从这一小步开始。</p><div class="hero-actions"><button class="primary" data-go="build">选一组素材开始</button><button class="secondary" data-go="practice">进入默写练习</button></div></div><div class="today-card"><div class="card-caption">今天的练习</div><h2>完成这三步就好</h2><label><input type="checkbox" data-step="sentences"><span>读懂并默写 5 个短句</span></label><label><input type="checkbox" data-step="material"><span>选一组素材，连成一段</span></label><label><input type="checkbox" data-step="writing"><span>遮住英文，写一次再改错</span></label><div class="progress-track"><span id="progress-fill"></span></div><p id="progress-label" class="muted">已完成 0 / 3</p></div></div>
+<div class="tb-band" id="tb-band"><div class="tb-top"><span class="eyebrow">整卷节奏</span><h3>125 分钟怎么分</h3><p>按分值配时间；阅读那三段可以点，直接进对应题型。</p></div><div class="tb-bar"><span class="tb-seg"><b>写作</b><i>30′</i></span><span class="tb-seg"><b>听力</b><i>25′</i></span><span class="tb-seg rd" data-rd="cloze" role="button" tabindex="0"><b>选词填空</b><i>8′</i></span><span class="tb-seg rd" data-rd="match" role="button" tabindex="0"><b>段落匹配</b><i>15′</i></span><span class="tb-seg"><b>仔细阅读</b><i>17′</i></span><span class="tb-seg"><b>翻译</b><i>30′</i></span></div></div>
   <div class="section-top"><div><div class="eyebrow">先掌握这些</div><h2>5 个句子，搭好正文</h2></div><span class="subtle-pill">方法类作文的主体句</span></div>
   <div class="sentence-list" id="sentence-list"></div>
   <p class="under-note">这 5 句负责写做法、例子和作用。开头与结尾已配在“选素材套用”里；书信、报道等仍须按各自任务写。</p>
@@ -897,5 +912,13 @@ window.rInit=function(){
 };
 if((location.hash||'').slice(1)==='reading')window.rInit();
 })();
+
+document.addEventListener('click',function(e){
+ var sg=e.target.closest&&e.target.closest('#tb-band .tb-seg.rd'); if(!sg)return;
+ var t=sg.getAttribute('data-rd');
+ var go=document.querySelector('[data-view="reading"]')||document.querySelector('[data-go="reading"]');
+ if(go)go.click();
+ setTimeout(function(){var b=document.querySelector('#rd-type button[data-t="'+t+'"]'); if(b)b.click(); try{history.replaceState(null,'','#reading')}catch(err){}},60);
+});
 </script>
 </body></html>
