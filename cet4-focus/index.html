@@ -342,6 +342,24 @@ html.night #view-reading .rd-sheetbar{background:#1d241f;border-color:#323a31}
 #view-today .tb-seg.rd b{color:var(--teal)}
 #view-today .tb-seg.rd:hover,#view-today .tb-seg.rd:focus-visible{background:var(--soft);box-shadow:0 0 0 2px #7fa89b33;outline:none}
 html.night #view-today .tb-band{background:#1d241f;border-color:#323a31}
+#view-today .tg-card{margin:6px 0 26px;padding:20px 22px 16px;border:1px solid var(--line);border-radius:16px;background:var(--soft)}
+#view-today .tg-head{margin-bottom:14px}
+#view-today .tg-head .eyebrow{display:block;margin:0 0 6px}
+#view-today .tg-head h2{margin:0 0 6px;font-size:21px;letter-spacing:.01em}
+#view-today .tg-head p{margin:0;font-size:12.5px;line-height:1.65}
+#view-today .tg-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#view-today .tg-table{width:100%;min-width:560px;border-collapse:collapse;font-size:13px}
+#view-today .tg-table th{text-align:left;font-weight:600;font-size:11.5px;letter-spacing:.1em;color:var(--muted);padding:0 10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+#view-today .tg-table td{padding:9px 10px;border-bottom:1px solid var(--line);color:var(--ink);vertical-align:middle}
+#view-today .tg-table td:first-child{font-weight:600}
+#view-today .tg-table td:nth-child(2),#view-today .tg-table td:nth-child(3),#view-today .tg-table td:nth-child(4),#view-today .tg-table td:nth-child(5){color:var(--muted);white-space:nowrap}
+#view-today .tg-table td.tg-me{color:var(--teal);font-weight:600;white-space:nowrap}
+#view-today .tg-table tbody tr:hover td{background:var(--bg)}
+#view-today .tg-table tfoot td{border-bottom:none;border-top:1px solid var(--line);font-weight:600;padding-top:11px}
+#view-today .tg-note{margin:12px 0 0;font-size:12px;color:var(--muted);line-height:1.7}
+html.night #view-today .tg-card{background:#1d241f;border-color:#323a31}
+html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
+@media(max-width:620px){#view-today .tg-card{padding:16px 13px 12px}#view-today .tg-head h2{font-size:18px}#view-today .tg-table{min-width:0;font-size:11.5px}#view-today .tg-table th,#view-today .tg-table td{padding:8px 5px}#view-today .tg-table th:nth-child(3),#view-today .tg-table td:nth-child(3){display:none}#view-today .tg-table th{letter-spacing:.02em;font-size:10.5px}#view-today .tg-table td:first-child{font-weight:600;white-space:normal;line-height:1.35}}
 @media(max-width:620px){#view-today .tb-bar{gap:4px}#view-today .tb-seg{padding:7px 5px;min-width:54px}#view-today .tb-seg b{font-size:11.5px}}
 @media(max-width:550px){#view-reading .rd-score{grid-template-columns:repeat(2,1fr)}#view-reading .rd-qrow{grid-template-columns:38px minmax(0,1fr) 84px}#view-reading .rd-main{padding:21px 18px}}
 </style></head>
@@ -350,6 +368,30 @@ html.night #view-today .tb-band{background:#1d241f;border-color:#323a31}
 <div class="shell"><aside class="sidebar"><div class="side-caption">你的练习顺序</div><nav aria-label="学习导航"><button data-view="today" class="nav-item"><span class="nav-icon" aria-hidden="true">◧</span>今天先背<span class="nav-tag">主力</span></button><button data-view="build" class="nav-item"><span class="nav-icon" aria-hidden="true">▤</span>选素材套用</button><button data-view="library" class="nav-item"><span class="nav-icon" aria-hidden="true">▥</span>真题与模板</button><button data-view="practice" class="nav-item"><span class="nav-icon" aria-hidden="true">✎</span>默写练习</button><button data-view="translate" class="nav-item"><span class="nav-icon" aria-hidden="true">译</span>汉译英<span class="nav-tag">41 段</span></button><button data-view="reading" class="nav-item"><span class="nav-icon" aria-hidden="true">◫</span>阅读精练<span class="nav-tag">选词·匹配</span></button></nav><div class="side-note"><span class="mini-label">先把一小部分练熟</span><p>不必一次学完。<br>今天只选一组素材，<br>写出一段完整的英文。</p><a href="pdf/四级作文_考前减负卡_5句加1组素材.pdf" target="_blank" rel="noopener">下载 3 页减负卡</a></div><div class="side-footer">英文 Times New Roman<br>进度与草稿仅保存在当前浏览器</div></aside>
 <main id="main" tabindex="-1">
 <section id="view-today" class="view">
+<div class="tg-card" id="goal-table">
+  <div class="tg-head">
+    <span class="eyebrow">先看这一张表</span>
+    <h2>目标 450 分：每一部分要对几题</h2>
+    <p class="muted">按分值比例折算（官方是常模转换，实际上下浮动约 ±10 分）。最后一列是我现在的配置。</p>
+  </div>
+  <div class="tg-wrap">
+    <table class="tg-table">
+      <thead><tr><th>部分</th><th>题量</th><th>每题</th><th>满分</th><th>450 需要</th><th>我的目标</th></tr></thead>
+      <tbody>
+        <tr><td>写作</td><td>1 篇</td><td>15 分制</td><td>106.5</td><td>≈10 / 15</td><td class="tg-me">10 分</td></tr>
+        <tr><td>听力 · 短篇新闻</td><td>7</td><td>7.1</td><td>49.7</td><td>5</td><td class="tg-me">5</td></tr>
+        <tr><td>听力 · 长对话</td><td>8</td><td>7.1</td><td>56.8</td><td>5 – 6</td><td class="tg-me">6</td></tr>
+        <tr><td>听力 · 篇章</td><td>10</td><td>14.2</td><td>142</td><td>5 – 6</td><td class="tg-me">5</td></tr>
+        <tr><td>阅读 · 选词填空</td><td>10</td><td>3.55</td><td>35.5</td><td>2 – 4</td><td class="tg-me">2</td></tr>
+        <tr><td>阅读 · 段落匹配</td><td>10</td><td>7.1</td><td>71</td><td>7 – 8</td><td class="tg-me">8</td></tr>
+        <tr><td>阅读 · 仔细阅读</td><td>10</td><td>14.2</td><td>142</td><td>6 – 7</td><td class="tg-me">7</td></tr>
+        <tr><td>翻译</td><td>1 篇</td><td>15 分制</td><td>106.5</td><td>≈10 / 15</td><td class="tg-me">10 分</td></tr>
+      </tbody>
+      <tfoot><tr><td>合计</td><td>57 题 + 2 篇</td><td>—</td><td>710</td><td>≥ 450</td><td class="tg-me">454.4</td></tr></tfoot>
+    </table>
+  </div>
+  <p class="tg-note">仔细阅读 1 题 = 选词 4 题；选词多对 2 题，等于给听力腾出约 7 分余量。</p>
+</div>
   <div class="hero"><div><div class="eyebrow">CET-4 · KEEP IT SIMPLE</div><h1>少背一点，<br><em>练会一篇。</em></h1><p class="hero-text">先记 5 个短句，再选一组现成表达。<br>把想说的话写清楚，从这一小步开始。</p><div class="hero-actions"><button class="primary" data-go="build">选一组素材开始</button><button class="secondary" data-go="practice">进入默写练习</button></div></div><div class="today-card"><div class="card-caption">今天的练习</div><h2>完成这三步就好</h2><label><input type="checkbox" data-step="sentences"><span>读懂并默写 5 个短句</span></label><label><input type="checkbox" data-step="material"><span>选一组素材，连成一段</span></label><label><input type="checkbox" data-step="writing"><span>遮住英文，写一次再改错</span></label><div class="progress-track"><span id="progress-fill"></span></div><p id="progress-label" class="muted">已完成 0 / 3</p></div></div>
 <div class="tb-band" id="tb-band"><div class="tb-top"><span class="eyebrow">整卷节奏</span><h3>125 分钟怎么分</h3><p>按分值配时间；阅读那三段可以点，直接进对应题型。</p></div><div class="tb-bar"><span class="tb-seg"><b>写作</b><i>30′</i></span><span class="tb-seg"><b>听力</b><i>25′</i></span><span class="tb-seg rd" data-rd="cloze" role="button" tabindex="0"><b>选词填空</b><i>8′</i></span><span class="tb-seg rd" data-rd="match" role="button" tabindex="0"><b>段落匹配</b><i>15′</i></span><span class="tb-seg"><b>仔细阅读</b><i>17′</i></span><span class="tb-seg"><b>翻译</b><i>30′</i></span></div></div>
   <div class="section-top"><div><div class="eyebrow">先掌握这些</div><h2>5 个句子，搭好正文</h2></div><span class="subtle-pill">方法类作文的主体句</span></div>
