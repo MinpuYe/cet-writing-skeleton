@@ -406,10 +406,10 @@ html.night #view-today .tg-card{background:#1d241f;border-color:#323a31}
 #view-translate .tk-ev .evcn{font-size:var(--tt-en);color:var(--muted);line-height:1.75;margin:0}
 #view-translate .tk-ev .even{font-size:var(--tt-en);color:var(--ink);line-height:1.7;margin:4px 0 0}
 html.night #view-translate .tk-ev{background:#232b26;border-color:#3a463c}
-#view-translate .tk-ev mark.tk-hl{background:rgba(124,77,190,.12);color:#6d3fb0;border-radius:3px;padding:0 2px;font-weight:500}
-#view-translate .tk-ev mark.tk-hl.en{background:rgba(124,77,190,.16);color:#5b2e9c}
-html.night #view-translate .tk-ev mark.tk-hl.cn{background:rgba(160,120,240,.22);color:#c9b0f5}
-html.night #view-translate .tk-ev mark.tk-hl.en{background:rgba(160,120,240,.26);color:#d6c2ff}
+#view-translate .tk-ev mark.tk-hl{background:rgba(124,77,190,.10);color:#6d3fb0;border-radius:3px;padding:0 2px;font-weight:500}
+#view-translate .tk-ev mark.tk-hl.en{background:rgba(124,77,190,.13);color:#5b2e9c}
+html.night #view-translate .tk-ev mark.tk-hl.cn{background:rgba(160,120,240,.16);color:#cbb4f7}
+html.night #view-translate .tk-ev mark.tk-hl.en{background:rgba(160,120,240,.18);color:#d9c6ff}
 html.night #view-translate .tk-card{background:#1d241f;border-color:#323a31;border-left-color:var(--accent)}
 html.night #view-translate .tk-words span{background:#232b26}
 @media(min-width:1560px){#view-translate .tk-grid{grid-template-columns:1fr 1fr 1fr}}
@@ -1108,8 +1108,12 @@ document.addEventListener('click',function(e){
     var out=esc(text);
     if(!pat)return out;
     try{
-      var re=new RegExp('('+pat+')','g');
-      out=out.replace(re,function(m){return '<mark class="tk-hl '+cls+'">'+m+'</mark>'});
+      var re=new RegExp('('+pat+')','g'), n=0, lim=(cls==='cn'?1:2);
+      out=out.replace(re,function(m){
+        n++;
+        if(n>lim)return m;
+        return '<mark class="tk-hl '+cls+'">'+m+'</mark>';
+      });
     }catch(e){}
     return out;
   }
@@ -1138,7 +1142,7 @@ document.addEventListener('click',function(e){
     }catch(e){}
   }
   var ENK={recent:'In recent years|Today',more:'more and more|increasingly',
-    number:'the number of[^.]{0,40}?(has increased|has been increasing|has grown)',
+    number:'the number of|has increased|has been increasing|has grown',
     history:'has a history of[^.]{0,30}|dates back to|traced back to',
     loc:'located|sits? on',one:'one of the|the most',part:'important part of',
     value:'attaches?[^.]{0,25}importance to|attention to',notonly:'not only|but also',
