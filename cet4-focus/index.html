@@ -234,6 +234,29 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
 #view-reading .rd-head h2{font-family:"SimSun",serif;font-size:23px;line-height:1.45}
 #view-reading .rd-source{font-size:13px;color:var(--muted);margin-top:5px}
 #view-reading .rd-dir{font-size:14px;color:#65736c;line-height:1.8;margin:13px 0 18px}
+
+/* 选词两阶段：先判词性 */
+#view-reading .p-stage{margin:0 0 24px}
+#view-reading .p-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 12px}
+#view-reading .p-head .eyebrow{margin:0}
+#view-reading .p-head b{font-family:Georgia,serif;font-size:16px;color:var(--teal)}
+#view-reading .p-btn{margin-left:auto}
+#view-reading .p-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(208px,1fr));gap:8px}
+#view-reading .prow{display:flex;flex-wrap:wrap;align-items:center;gap:9px;border:1px solid var(--line);border-radius:8px;padding:9px 11px;background:var(--bg)}
+#view-reading .prow b{font-family:Georgia,serif;color:var(--swap);min-width:18px}
+#view-reading .pw{flex:1 1 auto;font-family:Georgia,serif;font-size:17px;color:var(--ink)}
+#view-reading .pbtns{display:flex;gap:5px}
+#view-reading .pbtns button{border:1px solid var(--line);background:var(--paper);border-radius:6px;padding:4px 7px;font-size:12.5px;color:var(--muted);min-width:34px}
+#view-reading .pbtns button.on{background:var(--teal);color:var(--paper);border-color:var(--teal)}
+#view-reading .prow.ok{border-color:#4b7d5b;background:#eef5ec}
+#view-reading .prow.no{border-color:#b2483a;background:#f7ecea}
+#view-reading .p-ref{font-size:12.5px;color:var(--muted);flex-basis:100%;margin-top:2px;line-height:1.6}
+html.night #view-reading .prow{background:#222a24;border-color:#323a31}
+html.night #view-reading .prow.ok{background:#22351f;border-color:#4b7d5b}
+html.night #view-reading .prow.no{background:#3d2220;border-color:#b2483a}
+html.night #view-reading .pbtns button{background:#2b332d;color:#c3cfc9}
+@media(max-width:550px){#view-reading .p-grid{grid-template-columns:1fr}}
+
 #view-reading .rd-bank{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:8px;margin:0 0 24px}
 #view-reading .rd-bank span{border:1px solid var(--line);border-radius:6px;padding:8px 11px;font-size:14px;background:var(--bg);line-height:1.6}
 #view-reading .rd-bank b{font-family:Georgia,serif;color:var(--swap);margin-right:6px}
@@ -1016,7 +1039,7 @@ settings();progress();renderTopic();renderLibraryList();renderPractice();updateC
 if(!window.READ_BANK||!READ_BANK.length)return;
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-var R={ready:false,set:0,type:'cloze',ans:{},graded:false,showCn:false};
+var R={ready:false,set:0,type:'cloze',ans:{},graded:false,showCn:false,posAns:{},posGraded:false};
 var TM={run:false,base:0,t0:0,tick:null},LST=0;
 try{R.showCn=localStorage.getItem('rd_cn')==='1'}catch(e){}
 function cnBtn(){var b=document.getElementById('rd-cn');if(!b)return;b.setAttribute('aria-pressed',R.showCn?'true':'false');b.classList.toggle('on',R.showCn)}
@@ -1037,6 +1060,10 @@ function tmPause(){ if(!TM.run)return; TM.base+=Date.now()-TM.t0; TM.run=false; 
 function tmReset(){ tmPause(); TM.base=0; tmPaint() }
 function cur(){return READ_BANK[R.set]}
 function opts(letters,val){var h='<option value="">—</option>';letters.forEach(function(L){h+='<option'+(val===L?' selected':'')+'>'+L+'</option>'});return h}
+var POSCATS=[['n','名','名词'],['v','动','动词'],['adj','形','形容词'],['adv','副','副词']];
+function refCats(pos){var t=(pos||'').toLowerCase().split(/[\/｜|]/),out=[];t.forEach(function(x){x=x.trim();if(x.indexOf('adv')===0)out.push('adv');else if(x.indexOf('adj')===0)out.push('adj');else if(x.indexOf('n')===0)out.push('n');else if(x.indexOf('v')===0)out.push('v');});return Array.from(new Set(out));}
+function posLabel(cats){return cats.map(function(c){var f=POSCATS.find(function(x){return x[0]===c});return f?f[2]:c;}).join('·');}
+function posRow(x){var L=x[0],w=x[1],pos=x[2],gl=x[3],cats=refCats(pos),sel=R.posAns[L]||'';var cls='prow';if(R.posGraded){var ok=!!sel&&cats.indexOf(sel)>-1;cls+=ok?' ok':' no';}var btns=POSCATS.map(function(c){return '<button type="button" title="'+c[2]+'" data-l="'+L+'" data-c="'+c[0]+'"'+(sel===c[0]?' class="on"':'')+'>'+c[1]+'</button>';}).join('');var ref=R.posGraded?'<span class="p-ref">'+esc(pos)+' · '+esc(posLabel(cats))+(R.showCn&&gl?' · '+esc(gl):'')+'</span>':'';return '<div class="'+cls+'" data-l="'+L+'"><b>'+L+'</b><span class="pw">'+esc(w)+'</span><span class="pbtns">'+btns+'</span>'+ref+'</div>';}
 function detail(it,ok,v,type){
  var keyLabel=type==='cloze'?it.key+' · '+it.word+'（'+it.pos+'，'+it.cn+'）':it.key;
  var your=v||'未作答';
@@ -1071,7 +1098,9 @@ function filledCloze(c){
 }
 function renderCloze(b,host){
  var c=b.cloze,letters=c.bank.map(function(x){return x[0]});
- var bank=c.bank.map(function(x){return '<span><b>'+x[0]+'</b>'+esc(x[1])+(R.showCn?' <i>'+esc(x[2])+'</i> '+esc(x[3]):'')+'</span>'}).join('');
+ var pRight=c.bank.filter(function(x){var sel=R.posAns[x[0]];return sel&&refCats(x[2]).indexOf(sel)>-1;}).length;
+ var posHead='<div class="p-head"><span class="eyebrow">① 先判词性</span><b>'+(R.posGraded?('词性 '+pRight+' / '+c.bank.length):'15 个词先归类，再进句子')+'</b><button class="secondary p-btn" id="rd-pos-grade" type="button">'+(R.posGraded?'重判词性':'批改词性')+'</button></div>';
+ var posGrid='<div class="p-grid">'+c.bank.map(posRow).join('')+'</div>';
  var paras=c.paras.map(function(parts){
   var inner=parts.map(function(p){
    if(typeof p==='number'){return ' <select class="rd-sel" data-n="'+p+'" aria-label="填空 '+p+'">'+opts(letters,R.ans[p]||'')+'</select> '}
@@ -1079,14 +1108,11 @@ function renderCloze(b,host){
   }).join('');
   return '<p>'+inner+'</p>'
  }).join('');
- var det=c.items.map(function(it){
-  var v=R.ans[it.n]||'';if(!R.graded)return '';
-  return detail(it,v===it.key,v,'cloze')
- }).join('');
+ var det=c.items.map(function(it){var v=R.ans[it.n]||'';if(!R.graded)return '';return detail(it,v===it.key,v,'cloze')}).join('');
  var done=R.graded?filledCloze(c):'';
  host.innerHTML='<div class="rd-head"><span class="eyebrow">Section A · Banked Cloze</span><h2>'+esc(c.title)+'</h2><div class="rd-source">来源：'+esc(c.source)+'</div></div>'+
- '<p class="rd-dir">从词库中选一个词填入空格，每个词只能用一次。先通读全文，再按词性和搭配填空。</p>'+
- '<div class="rd-bank">'+bank+'</div><div class="rd-pass">'+paras+'</div>'+done+'<div class="rd-list">'+det+'</div>';
+ '<p class="rd-dir">第一步给词归类（名 / 动 / 形 / 副），第二步把词填回空格；每个词只能用一次。先通读全文，再按词性和搭配填空。</p>'+
+ '<div class="p-stage">'+posHead+posGrid+'</div><div class="rd-pass">'+paras+'</div>'+done+'<div class="rd-list">'+det+'</div>';
 }
 function renderMatch(b,host){
  var m=b.match,letters=m.paras.map(function(x){return x[0]});
@@ -1114,13 +1140,14 @@ function render(){
 }
 function stKey(){var b=cur();return 'rd_st_'+b.id+'_'+R.type}
 function saveState(){
- try{localStorage.setItem(stKey(),JSON.stringify({a:R.ans,g:R.graded?1:0,t:Math.round(TM.base)}))}catch(e){}
+ try{localStorage.setItem(stKey(),JSON.stringify({a:R.ans,g:R.graded?1:0,t:Math.round(TM.base),p:R.posAns,pg:R.posGraded?1:0}))}catch(e){}
 }
 function loadState(){
  var o=null;try{o=JSON.parse(localStorage.getItem(stKey())||'null')}catch(e){}
- R.ans={};R.graded=false;LST=0;TM.base=0;TM.run=false;
+ R.ans={};R.graded=false;R.posAns={};R.posGraded=false;LST=0;TM.base=0;TM.run=false;
  if(TM.tick){clearInterval(TM.tick);TM.tick=null}
  if(o&&o.a){R.ans=o.a;R.graded=!!o.g;TM.base=o.t||0;LST=TM.base}
+ if(o&&o.p){R.posAns=o.p;R.posGraded=!!o.pg;}
 }
 function clearState(){try{localStorage.removeItem(stKey())}catch(e){}}
 function collect(){$$('#rd-main select.rd-sel').forEach(function(s){R.ans[s.dataset.n]=s.value})}
@@ -1147,10 +1174,16 @@ window.rInit=function(){
  var sb=document.getElementById('rd-sheetbar');
  if(sb){sb.addEventListener('click',function(e){var c=e.target.closest('.rd-sb-chip');if(!c)return;var tb=document.querySelector('#rd-type button[data-t="'+c.dataset.t+'"]');if(tb)tb.click()})}
  $('#rd-grade').onclick=grade;
- $('#rd-reset').onclick=function(){R.ans={};R.graded=false;LST=0;TM.base=0;tmReset();clearState();render()};
+ $('#rd-reset').onclick=function(){R.ans={};R.graded=false;R.posAns={};R.posGraded=false;LST=0;TM.base=0;tmReset();clearState();render()};
  $('#rd-timer-btn').onclick=function(){TM.run?tmPause():tmStart()};
  $('#rd-timer-clear').onclick=function(){LST=0;tmReset()};
  $('#rd-main').addEventListener('change',function(e){if(!e.target.classList||!e.target.classList.contains('rd-sel'))return;if(R.graded)return;if(!TM.run&&TM.base===0)tmStart();collect();saveState()});
+ $('#rd-main').addEventListener('click',function(e){
+ var pb=e.target.closest&&e.target.closest('.pbtns button');
+ if(pb){var L=pb.dataset.l,cc=pb.dataset.c;R.posAns[L]=cc;if(R.posGraded){render();}else{var row=pb.closest('.prow');row.querySelectorAll('.pbtns button').forEach(function(x){x.classList.toggle('on',x===pb);});}saveState();return;}
+ var pg=e.target.closest&&e.target.closest('#rd-pos-grade');
+ if(pg){R.posGraded=true;saveState();render();}
+});
  $('#rd-cn').onclick=function(){R.showCn=!R.showCn;try{localStorage.setItem('rd_cn',R.showCn?'1':'0')}catch(e){}cnBtn();render()};
  cnBtn();
  tmPaint();
