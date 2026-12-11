@@ -251,6 +251,10 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
 #view-reading .prow.ok{border-color:#4b7d5b;background:#eef5ec}
 #view-reading .prow.no{border-color:#b2483a;background:#f7ecea}
 #view-reading .p-ref{font-size:12.5px;color:var(--muted);flex-basis:100%;margin-top:2px;line-height:1.6}
+#view-reading .p-ref .pl{color:var(--swap);font-weight:600;margin-right:5px}
+#view-reading .p-ref i{font-style:normal;font-family:Georgia,serif;margin-left:1px;opacity:.75}
+#view-reading .p-ref em{font-style:normal;color:var(--ink);opacity:.9;margin-left:8px;padding-left:8px;border-left:1px solid var(--line)}
+html.night #view-reading .p-ref em{color:#e6ece8;border-left-color:#3a443c}
 html.night #view-reading .prow{background:#222a24;border-color:#323a31}
 html.night #view-reading .prow.ok{background:#22351f;border-color:#4b7d5b}
 html.night #view-reading .prow.no{background:#3d2220;border-color:#b2483a}
@@ -1062,8 +1066,8 @@ function cur(){return READ_BANK[R.set]}
 function opts(letters,val){var h='<option value="">—</option>';letters.forEach(function(L){h+='<option'+(val===L?' selected':'')+'>'+L+'</option>'});return h}
 var POSCATS=[['n','名','名词'],['v','动','动词'],['adj','形','形容词'],['adv','副','副词']];
 function refCats(pos){var t=(pos||'').toLowerCase().split(/[\/｜|]/),out=[];t.forEach(function(x){x=x.trim();if(x.indexOf('adv')===0)out.push('adv');else if(x.indexOf('adj')===0)out.push('adj');else if(x.indexOf('n')===0)out.push('n');else if(x.indexOf('v')===0)out.push('v');});return Array.from(new Set(out));}
-function posLabel(cats){return cats.map(function(c){var f=POSCATS.find(function(x){return x[0]===c});return f?f[2]:c;}).join('·');}
-function posRow(x){var L=x[0],w=x[1],pos=x[2],gl=x[3],cats=refCats(pos),sel=R.posAns[L]||'';var cls='prow';if(R.posGraded){var ok=!!sel&&cats.indexOf(sel)>-1;cls+=ok?' ok':' no';}var btns=POSCATS.map(function(c){return '<button type="button" title="'+c[2]+'" data-l="'+L+'" data-c="'+c[0]+'"'+(sel===c[0]?' class="on"':'')+'>'+c[1]+'</button>';}).join('');var ref=R.posGraded?'<span class="p-ref">'+esc(pos)+' · '+esc(posLabel(cats))+(R.showCn&&gl?' · '+esc(gl):'')+'</span>':'';return '<div class="'+cls+'" data-l="'+L+'"><b>'+L+'</b><span class="pw">'+esc(w)+'</span><span class="pbtns">'+btns+'</span>'+ref+'</div>';}
+function posLabel(cats){return cats.map(function(c){var f=POSCATS.find(function(x){return x[0]===c});return f?f[2]:c;}).join(' / ');}
+function posRow(x){var L=x[0],w=x[1],pos=x[2],gl=x[3],cats=refCats(pos),sel=R.posAns[L]||'';var cls='prow';if(R.posGraded){var ok=!!sel&&cats.indexOf(sel)>-1;cls+=ok?' ok':' no';}var btns=POSCATS.map(function(c){return '<button type="button" title="'+c[2]+'" data-l="'+L+'" data-c="'+c[0]+'"'+(sel===c[0]?' class="on"':'')+'>'+c[1]+'</button>';}).join('');var ref=R.posGraded?'<span class="p-ref"><span class="pl">'+esc(posLabel(cats))+'</span><i>'+esc(pos)+'</i>'+(gl?'<em>'+esc(gl)+'</em>':'')+'</span>':'';return '<div class="'+cls+'" data-l="'+L+'"><b>'+L+'</b><span class="pw">'+esc(w)+'</span><span class="pbtns">'+btns+'</span>'+ref+'</div>';}
 function detail(it,ok,v,type){
  var keyLabel=type==='cloze'?it.key+' · '+it.word+'（'+it.pos+'，'+it.cn+'）':it.key;
  var your=v||'未作答';
