@@ -391,6 +391,21 @@ html.night #view-today .tg-card{background:#1d241f;border-color:#323a31}
 #view-translate .tk-sent li{margin-bottom:14px;font-size:var(--tt-en);color:var(--ink);line-height:1.6}
 #view-translate .tk-sent li:last-child{margin-bottom:0}
 #view-translate .tk-sent li span{display:block;font-size:var(--tt-tip);color:var(--muted);margin-top:3px;line-height:1.6}
+#view-translate .tk-fw li.tk-fw-i{cursor:pointer}
+#view-translate .tk-fw li.tk-fw-i .cc{background:transparent}
+#view-translate .tk-fw li.tk-fw-i:hover .ce{color:var(--teal)}
+#view-translate .tk-fw li.tk-fw-i.open .ce{color:var(--teal)}
+#view-translate .tk-fw li.tk-fw-i.open{border-bottom-color:transparent}
+#view-translate .tk-ev{margin:9px 0 4px;padding:12px 14px;border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:9px;background:var(--soft);max-height:420px;overflow:auto}
+#view-translate .tk-ev .evh{font-size:13px;color:var(--muted);margin-bottom:9px}
+#view-translate .tk-ev .evh b{color:var(--teal)}
+#view-translate .tk-ev .evi{padding:9px 0;border-bottom:1px dashed var(--line)}
+#view-translate .tk-ev .evi:last-child{border-bottom:none;padding-bottom:0}
+#view-translate .tk-ev .evym{display:inline-block;font-size:12px;color:var(--teal);border:1px solid var(--teal);border-radius:5px;padding:1px 7px;margin-bottom:5px;cursor:pointer}
+#view-translate .tk-ev .evym:hover{background:var(--teal);color:var(--bg)}
+#view-translate .tk-ev .evcn{font-size:var(--tt-cn);color:var(--muted);line-height:1.7;margin:0}
+#view-translate .tk-ev .even{font-size:var(--tt-en);color:var(--ink);line-height:1.6;margin:3px 0 0}
+html.night #view-translate .tk-ev{background:#232b26;border-color:#3a463c}
 html.night #view-translate .tk-card{background:#1d241f;border-color:#323a31;border-left-color:var(--accent)}
 html.night #view-translate .tk-words span{background:#232b26}
 @media(min-width:1560px){#view-translate .tk-grid{grid-template-columns:1fr 1fr 1fr}}
@@ -454,23 +469,23 @@ html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
     <div class="tk-box">
       <h4>① 十句骨架（通读 41 段 · 210 句统计，出现即套）</h4>
       <ul class="tk-fw">
-        <li><i class="cc">10 句</i><span class="cw">近年来 / 如今 / 目前</span><b class="ce">In recent years, ... / Today, ...</b></li>
-        <li><i class="cc">13 句</i><span class="cw">越来越 + 形容词</span><b class="ce">more and more + adj. / increasingly + adj.</b></li>
-        <li><i class="cc">13 句</i><span class="cw">…的数量 / 人数不断增加</span><b class="ce">the number of + 复数 + has increased / has been increasing</b></li>
-        <li><i class="cc">10 句</i><span class="cw">有…年历史 / 始于 / 可追溯到</span><b class="ce">has a history of ... years / dates back to / can be traced back to</b></li>
-        <li><i class="cc">5 句</i><span class="cw">位于 / 坐落在</span><b class="ce">is located in ... / sits on ...</b></li>
-        <li><i class="cc">16 句</i><span class="cw">是…之一 / 最…的</span><b class="ce">one of the + 最高级 + 复数 / the most + adj.</b></li>
-        <li><i class="cc">3 句</i><span class="cw">…是…的重要组成部分</span><b class="ce">is an important part of ...</b></li>
-        <li><i class="cc">7 句</i><span class="cw">政府 / 人们重视、注重</span><b class="ce">attaches great importance to ... / is paying more and more attention to ...</b></li>
-        <li><i class="cc">9 句</i><span class="cw">不仅…而且…</span><b class="ce">not only ... but also ...</b></li>
-        <li><i class="cc">9 句</i><span class="cw">吸引游客 / 成为景点</span><b class="ce">attracts many visitors / has become a major tourist attraction</b></li>
+        <li class="tk-fw-i" data-k="recent"><i class="cc">10 句 ▸</i><span class="cw">近年来 / 如今 / 目前</span><b class="ce">In recent years, ... / Today, ...</b></li>
+        <li class="tk-fw-i" data-k="more"><i class="cc">13 句 ▸</i><span class="cw">越来越 + 形容词</span><b class="ce">more and more + adj. / increasingly + adj.</b></li>
+        <li class="tk-fw-i" data-k="number"><i class="cc">13 句 ▸</i><span class="cw">…的数量 / 人数不断增加</span><b class="ce">the number of + 复数 + has increased / has been increasing</b></li>
+        <li class="tk-fw-i" data-k="history"><i class="cc">10 句 ▸</i><span class="cw">有…年历史 / 始于 / 可追溯到</span><b class="ce">has a history of ... years / dates back to / can be traced back to</b></li>
+        <li class="tk-fw-i" data-k="loc"><i class="cc">5 句 ▸</i><span class="cw">位于 / 坐落在</span><b class="ce">is located in ... / sits on ...</b></li>
+        <li class="tk-fw-i" data-k="one"><i class="cc">16 句 ▸</i><span class="cw">是…之一 / 最…的</span><b class="ce">one of the + 最高级 + 复数 / the most + adj.</b></li>
+        <li class="tk-fw-i" data-k="part"><i class="cc">3 句 ▸</i><span class="cw">…是…的重要组成部分</span><b class="ce">is an important part of ...</b></li>
+        <li class="tk-fw-i" data-k="value"><i class="cc">7 句 ▸</i><span class="cw">政府 / 人们重视、注重</span><b class="ce">attaches great importance to ... / is paying more and more attention to ...</b></li>
+        <li class="tk-fw-i" data-k="notonly"><i class="cc">9 句 ▸</i><span class="cw">不仅…而且…</span><b class="ce">not only ... but also ...</b></li>
+        <li class="tk-fw-i" data-k="attract"><i class="cc">9 句 ▸</i><span class="cw">吸引游客 / 成为景点</span><b class="ce">attracts many visitors / has become a major tourist attraction</b></li>
       </ul>
       <h4 class="tk-sub">加分四句（出现率低但一用就提分）</h4>
       <ul class="tk-fw">
-        <li><span class="cw">促进 / 推动 / 做出贡献</span><b class="ce">has greatly promoted ... / has made positive contributions to ...</b></li>
-        <li><span class="cw">象征 / 寓意 / 代表</span><b class="ce">symbolizes ... / represents ... / expressing the wish for ...</b></li>
-        <li><span class="cw">充分利用</span><b class="ce">make the best use of ...</b></li>
-        <li><span class="cw">然而 / 尽管</span><b class="ce">However, ... / Although ..., ...（两者不能同句）</b></li>
+        <li class="tk-fw-i" data-k="promote"><i class="cc">5 句 ▸</i><span class="cw">促进 / 推动 / 做出贡献</span><b class="ce">has greatly promoted ... / has made positive contributions to ...</b></li>
+        <li class="tk-fw-i" data-k="symbol"><i class="cc">3 句 ▸</i><span class="cw">象征 / 寓意 / 代表</span><b class="ce">symbolizes ... / represents ... / expressing the wish for ...</b></li>
+        <li class="tk-fw-i" data-k="useway"><i class="cc">4 句 ▸</i><span class="cw">充分利用</span><b class="ce">make the best use of ...</b></li>
+        <li class="tk-fw-i" data-k="conj"><i class="cc">8 句 ▸</i><span class="cw">然而 / 尽管</span><b class="ce">However, ... / Although ..., ...（两者不能同句）</b></li>
       </ul>
     </div>
 
@@ -1076,5 +1091,74 @@ document.addEventListener('click',function(e){
  if(go)go.click();
  setTimeout(function(){var b=document.querySelector('#rd-type button[data-t="'+t+'"]'); if(b)b.click(); try{history.replaceState(null,'','#reading')}catch(err){}},60);
 });
+</script>
+
+<script>
+(function(){
+  var MAP={recent:'近年来|如今|目前|当今',more:'越来越',number:'数量|人数|增加|增长',
+    history:'历史|始于|起源于|追溯到|多年',loc:'位于|坐落',one:'之一|最',part:'组成部分',
+    value:'重视|注重|关注',notonly:'不仅|而且',attract:'吸引|游客|参观',
+    promote:'促进|推动|贡献',symbol:'象征|寓意|代表',useway:'利用|借助',conj:'然而|但是|但|尽管|虽然'};
+  function esc(t){return String(t).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function all(){
+    var out=[];
+    (window.TQ||[]).forEach(function(x){(Array.isArray(x)?x:[x]).forEach(function(p){
+      (p.cn||[]).forEach(function(c,k){ out.push({ym:p.ym,ti:p.title,cn:c,en:(p.en||[])[k]||''}) });
+    })});
+    return out;
+  }
+  function jumpTo(title){
+    try{
+      if(typeof T!=='undefined'){T.f='all'}
+      if(typeof tBuildFilters==='function')tBuildFilters();
+      if(typeof tRender==='function')tRender();
+      var qs=document.querySelectorAll('#banklist .q');
+      for(var i=0;i<qs.length;i++){
+        var h=qs[i].querySelector('h3');
+        if(h&&h.textContent.indexOf(title)===0){
+          qs[i].scrollIntoView({block:'start',behavior:'smooth'});
+          qs[i].style.outline='2px solid var(--teal)';
+          setTimeout(function(el){return function(){el.style.outline=''}}(qs[i]),2600);
+          break;
+        }
+      }
+    }catch(e){}
+  }
+  var cache={};
+  function build(key){
+    if(cache[key])return cache[key];
+    var re=new RegExp(MAP[key]||'.'), list=all(), hit=[];
+    for(var i=0;i<list.length;i++){ if(re.test(list[i].cn)) hit.push(list[i]) }
+    cache[key]=hit; return hit;
+  }
+  document.querySelectorAll('#trash-card .tk-fw-i').forEach(function(li){
+    li.addEventListener('click',function(e){
+      if(e.target.closest('.tk-ev'))return;
+      var open=li.classList.contains('open');
+      var panel=li.querySelector('.tk-ev');
+      if(open){ li.classList.remove('open'); if(panel)panel.remove(); li.querySelector('.cc').textContent=li.dataset.n+' 句 ▸'; return; }
+      var key=li.dataset.k, hit=build(key), cc=li.querySelector('.cc');
+      li.dataset.n=(cc.textContent.match(/\d+/)||['0'])[0];
+      var box=document.createElement('div'); box.className='tk-ev';
+      var head='<div class="evh">命中 <b>'+hit.length+'</b> 句 · 点年份可跳到题库原文</div>';
+      var body=hit.slice(0,30).map(function(x){
+        return '<div class="evi"><span class="evym" data-t="'+esc(x.ti)+'">'+esc(x.ym+' · '+x.ti)+'</span>'+
+               '<p class="evcn">'+esc(x.cn)+'</p><p class="even tnr">'+esc(x.en)+'</p></div>';
+      }).join('');
+      box.innerHTML=head+body;
+      box.addEventListener('click',function(ev){
+        var c=ev.target.closest('.evym'); if(!c)return; ev.stopPropagation(); jumpTo(c.dataset.t);
+      });
+      li.appendChild(box);
+      li.classList.add('open');
+      cc.textContent='收起 ▾';
+    });
+  });
+  document.querySelectorAll('#trash-card .tk-fw-i').forEach(function(li){
+    var cc=li.querySelector('.cc'); if(!cc)return;
+    var n=build(li.dataset.k).length; li.dataset.n=n;
+    if(!li.classList.contains('open')) cc.textContent=n+' 句 ▸';
+  });
+})();
 </script>
 </body></html>
