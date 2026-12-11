@@ -320,6 +320,15 @@ html.night #view-reading .rd-cn-btn.on{background:#26332c;border-color:#4a5f45;c
 html.night #view-reading .rd-words span{background:#232b26;border-color:#3a463c;color:#cdd3c8}
 html.night #view-reading .rd-words b{color:#e6ece4}
 html.night #view-reading .rd-detail{border-left-color:#3a463c}
+#view-reading .rd-sheetbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0;padding:10px 13px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+#view-reading .rd-sb-label{font:600 12px/1 var(--sans);letter-spacing:.14em;color:var(--muted);margin-right:2px}
+#view-reading .rd-sb-chip{font:400 12.5px/1.2 var(--sans);color:var(--muted);border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 12px;cursor:pointer;transition:border-color .18s,color .18s,box-shadow .18s}
+#view-reading .rd-sb-chip b{color:var(--ink);font-weight:600;margin-right:7px}
+#view-reading .rd-sb-chip:hover{border-color:var(--teal)}
+#view-reading .rd-sb-chip.on{box-shadow:inset 0 0 0 2px var(--teal)}
+#view-reading .rd-sb-chip.on b{color:var(--teal)}
+#view-reading .rd-sb-tip{font-size:11.5px;color:var(--muted);margin-left:auto}
+html.night #view-reading .rd-sheetbar{background:#1d241f;border-color:#323a31}
 @media(max-width:550px){#view-reading .rd-score{grid-template-columns:repeat(2,1fr)}#view-reading .rd-qrow{grid-template-columns:38px minmax(0,1fr) 84px}#view-reading .rd-main{padding:21px 18px}}
 </style></head>
 <body>
@@ -503,7 +512,7 @@ html.night #view-reading .rd-detail{border-left-color:#3a463c}
 <button class="rd-cn-btn" id="rd-cn" type="button" aria-pressed="false" title="展开或收起词性与中文释义">释义·词性</button><div class="rd-timer" id="rd-timer"><button class="rd-tbtn" id="rd-timer-btn" type="button">计时</button><span class="rd-clock" id="rd-timer-time">00:00</span><span class="rd-sug" id="rd-timer-sug">建议 8 分钟</span><button class="rd-tbtn ghost" id="rd-timer-clear" type="button" title="归零" aria-label="计时归零">↺</button></div>
 </div>
 <div id="rd-score" class="rd-score" hidden></div>
-<div class="paper rd-main" id="rd-main"></div>
+<div class="rd-sheetbar" id="rd-sheetbar"><span class="rd-sb-label">答题卡</span><button class="rd-sb-chip on" type="button" data-t="cloze"><b>选词填空</b>26–35 · 建议 8 分钟</button><button class="rd-sb-chip" type="button" data-t="match"><b>段落匹配</b>36–45 · 建议 15 分钟</button><span class="rd-sb-tip">整卷阅读 40 分钟：选词 8′ · 匹配 15′ · 仔细阅读 17′</span></div><div class="paper rd-main" id="rd-main"></div>
 </section>
 
 </main></div><div id="toast" role="status" aria-live="polite"></div>
@@ -829,11 +838,17 @@ function renderMatch(b,host){
  '<p class="rd-dir">段落 A–L 与下面 10 个句子对应，每段可重复选用。先划题干关键词，再回原文找同义复述。</p>'+
  '<div class="rd-paras">'+paras+'</div><div class="rd-list">'+rows+'</div>';
 }
+function sbPaint(){
+ var bar=document.getElementById('rd-sheetbar'); if(!bar)return;
+ var cs=bar.querySelectorAll('.rd-sb-chip');
+ for(var i=0;i<cs.length;i++){cs[i].classList.toggle('on',cs[i].dataset.t===R.type);cs[i].setAttribute('aria-pressed',cs[i].dataset.t===R.type?'true':'false')}
+}
 function render(){
  var b=cur(),host=$('#rd-main');
  if(R.type==='cloze')renderCloze(b,host);else renderMatch(b,host);
  if(R.graded)showScore();else $('#rd-score').hidden=true;
  if(typeof tmPaint==='function')tmPaint();
+ sbPaint();
 }
 function stKey(){var b=cur();return 'rd_st_'+b.id+'_'+R.type}
 function saveState(){
@@ -867,6 +882,8 @@ window.rInit=function(){
  sel.innerHTML=READ_BANK.map(function(b,i){return '<option value="'+i+'">'+esc(b.ym)+' · '+esc(b.set)+' · '+esc(b.theme)+'</option>'}).join('');
  sel.onchange=function(){R.set=+sel.value;tmReset();loadState();render()};
  $$('#rd-type button').forEach(function(b){b.onclick=function(){R.type=b.dataset.t;tmReset();loadState();$$('#rd-type button').forEach(function(x){x.classList.toggle('active',x===b)});render()}});
+ var sb=document.getElementById('rd-sheetbar');
+ if(sb){sb.addEventListener('click',function(e){var c=e.target.closest('.rd-sb-chip');if(!c)return;var tb=document.querySelector('#rd-type button[data-t="'+c.dataset.t+'"]');if(tb)tb.click()})}
  $('#rd-grade').onclick=grade;
  $('#rd-reset').onclick=function(){R.ans={};R.graded=false;LST=0;TM.base=0;tmReset();clearState();render()};
  $('#rd-timer-btn').onclick=function(){TM.run?tmPause():tmStart()};
