@@ -132,6 +132,85 @@ html.night ::selection{background:#3c4a33;color:#f0ecdd}
   --tt-serif:"Times New Roman",Times,Georgia,serif;
 }
 html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
+#view-daily .d-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:6px 0 12px}
+#view-daily .t-eyebrow{display:block;font-family:"Times New Roman",serif;font-size:13px;letter-spacing:.16em;color:var(--muted);margin-bottom:7px}
+#view-daily .d-head h2{font-family:"SimSun",serif;font-size:29px;font-weight:600;line-height:1.35}
+#view-daily .d-headr{text-align:right;line-height:1.5;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:9px 16px}
+#view-daily .d-headr b{display:block;font-family:Georgia,serif;font-size:24px;color:var(--teal)}
+#view-daily .d-headr span{font-size:12.5px;color:var(--muted);letter-spacing:.06em}
+#view-daily .d-lead{font-family:"SimSun",serif;font-size:16px;color:#65746d;line-height:1.9;margin:0 0 18px}
+#view-daily .d-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-bottom:16px}
+#view-daily .d-cell{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:12px 14px}
+#view-daily .d-cell u{text-decoration:none;display:block;font-size:12.5px;color:var(--muted);letter-spacing:.1em}
+#view-daily .d-cell b{display:block;font-family:Georgia,serif;font-size:23px;color:var(--teal);margin-top:2px;line-height:1.3}
+#view-daily .d-cell s{text-decoration:none;font-size:13px;color:var(--muted);font-family:"Microsoft YaHei",sans-serif}
+#view-daily .d-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:19px 21px;margin-bottom:15px}
+#view-daily .d-cardtop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:13px}
+#view-daily .eyebrow{font-size:12.5px;letter-spacing:.1em;color:var(--muted)}
+#view-daily .d-idx{font-size:12.5px;color:var(--muted);font-family:Georgia,serif}
+#view-daily .d-legend{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted)}
+#view-daily .d-legend s{text-decoration:none;width:12px;height:12px;border-radius:3px;display:inline-block;border:1px solid #d8dfd6;background:#f0f3eb}
+#view-daily .d-heatwrap{overflow-x:auto;padding-bottom:2px}
+#view-daily #d-heat{display:grid;grid-template-rows:repeat(7,13px);grid-auto-flow:column;grid-auto-columns:13px;gap:4px;width:max-content}
+#view-daily #d-heat i{border-radius:3px;display:block;border:1px solid #dde3da;background:#f0f3eb}
+#view-daily #d-heat i.h1{background:#cfe4d5;border-color:#bfd8c6}
+#view-daily #d-heat i.h2{background:#93c6a6;border-color:#86b99a}
+#view-daily #d-heat i.h3{background:#4f9d76;border-color:#459168}
+#view-daily #d-heat i.h4{background:#1d6a4c;border-color:#1a6145}
+#view-daily #d-heat i.today{outline:2px solid var(--accent);outline-offset:1px}
+#view-daily .d-note{font-size:13px;color:var(--muted);line-height:1.8;margin:11px 0 0}
+#view-daily .d-src{font-size:12.5px;color:#8a9481;margin-bottom:9px;letter-spacing:.02em}
+#view-daily .d-cn{font-family:"SimSun",serif;font-size:23px;line-height:1.8;color:var(--ink);margin:0 0 13px;padding-left:13px;border-left:3px solid var(--accent)}
+#view-daily textarea{width:100%;min-height:120px;resize:vertical;font-family:"Times New Roman",serif;font-size:22px;line-height:1.75;border:1px solid #d6ddce;border-radius:8px;padding:14px;background:#fffef9;color:#253a31}
+#view-daily textarea::placeholder{font-family:"SimSun",serif;font-size:16px;line-height:1.9;color:#9aa28f}
+#view-daily .d-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:11px;flex-wrap:wrap}
+#view-daily .d-bar>span{font-size:13px;color:var(--muted);font-family:Georgia,serif}
+#view-daily .d-btns{display:flex;gap:9px;flex-wrap:wrap}
+#view-daily .primary{background:var(--teal);color:#fff;border:1px solid var(--teal);border-radius:8px;padding:10px 18px;font-size:15px}
+#view-daily .secondary{background:transparent;color:var(--teal);border:1px solid #b9c7bd;border-radius:8px;padding:10px 16px;font-size:15px}
+#view-daily .d-ans{margin-top:15px;border-top:1px dashed var(--line);padding-top:15px}
+#view-daily .d-anslab{font-size:12.5px;letter-spacing:.08em;color:var(--muted);margin:13px 0 6px}
+#view-daily .d-anslab:first-child{margin-top:0}
+#view-daily .d-ref{font-family:"Times New Roman",serif;font-size:22px;line-height:1.8;color:#1f4b3f;background:#f2f6ef;border-radius:8px;padding:12px 14px;margin:0}
+#view-daily .d-diff{font-family:"Times New Roman",serif;font-size:21px;line-height:2;background:#f7f5ec;border-radius:8px;padding:12px 14px;margin:0;overflow-wrap:break-word}
+#view-daily .d-diff s{text-decoration:line-through;color:#b2483a;background:#f7e7e4;border-radius:3px;padding:0 3px}
+#view-daily .d-diff b{font-weight:400;color:#236599;background:#e6eff7;border-bottom:1px solid #236599;border-radius:3px;padding:0 3px}
+#view-daily .d-eval{display:flex;gap:9px;flex-wrap:wrap}
+#view-daily .d-eval button{border:1px solid #b9c7bd;background:transparent;color:var(--teal);border-radius:8px;padding:9px 20px;font-size:15px}
+#view-daily .d-eval button[data-s="2"]{border-color:#4b7d5b;color:#2c5f3f}
+#view-daily .d-eval button[data-s="0"]{border-color:#b2483a;color:#a2412f}
+#view-daily .d-two{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+#view-daily .d-list{display:grid;gap:8px}
+#view-daily .d-item{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--bg);display:flex;align-items:center;gap:10px;justify-content:space-between}
+#view-daily .d-item p{margin:0;font-family:"SimSun",serif;font-size:14.5px;line-height:1.7;color:var(--ink);flex:1 1 auto}
+#view-daily .d-item p em{font-style:normal;color:var(--muted);font-size:12px;display:block}
+#view-daily .d-item button{white-space:nowrap;font-size:12.5px;border:1px solid #d5ddd2;background:var(--paper);color:var(--teal);border-radius:6px;padding:6px 10px}
+#view-daily .d-tag{font-size:12px;border-radius:20px;padding:2px 9px;white-space:nowrap;font-family:"Microsoft YaHei",sans-serif}
+#view-daily .d-tag.s2{background:#e4efe4;color:#2f6543;border:1px solid #b9d3bd}
+#view-daily .d-tag.s1{background:#f8f0dd;color:#8a6320;border:1px solid #e2d0a6}
+#view-daily .d-tag.s0{background:#f8e7e3;color:#a2412f;border:1px solid #e6c3ba}
+#view-daily .d-empty{font-size:13.5px;color:var(--muted);line-height:1.8;padding:6px 0}
+#view-daily .d-backup .d-btns{margin-top:4px}
+html.night #view-daily .d-cell,html.night #view-daily .d-card{background:#20261f;border-color:#333b31}
+html.night #view-daily .d-lead{color:#9aa79c}
+html.night #view-daily .d-cn{color:#e8eee7;border-left-color:#b66a23}
+html.night #view-daily textarea{background:#1b211c;border-color:#3a443c;color:#e3ebe3}
+html.night #view-daily .d-ref{background:#1d2b23;color:#bfe0cb}
+html.night #view-daily .d-diff{background:#26261c;color:#e6e3d6}
+html.night #view-daily .d-diff s{background:#3d2420;color:#e59184}
+html.night #view-daily .d-diff b{background:#1c3448;color:#8ec0e6;border-bottom-color:#8ec0e6}
+html.night #view-daily .d-item{background:#242b24;border-color:#343d33}
+html.night #view-daily .d-legend s{background:#232a24;border-color:#2f3830}
+html.night #view-daily .d-legend s:nth-of-type(2){background:#2c4636;border-color:#33503c}
+html.night #view-daily .d-legend s:nth-of-type(3){background:#376b4c;border-color:#3d7553}
+html.night #view-daily .d-legend s:nth-of-type(4){background:#54b57f;border-color:#5cb886}
+html.night #view-daily #d-heat i{background:#232a24;border-color:#2f3830}
+html.night #view-daily #d-heat i.h1{background:#2c4636;border-color:#33503c}
+html.night #view-daily #d-heat i.h2{background:#376b4c;border-color:#3d7553}
+html.night #view-daily #d-heat i.h3{background:#3f9364;border-color:#46996b}
+html.night #view-daily #d-heat i.h4{background:#54b57f;border-color:#5cb886}
+@media(max-width:900px){#view-daily .d-stats{grid-template-columns:repeat(2,1fr)}#view-daily .d-two{grid-template-columns:1fr}}
+@media(max-width:550px){#view-daily .d-card{padding:15px 14px}#view-daily .d-cn{font-size:19px}#view-daily textarea{font-size:19px;min-height:104px}#view-daily .d-ref,#view-daily .d-diff{font-size:18px}#view-daily .d-head h2{font-size:24px}}
 #view-translate .t-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:6px 0 16px}
 #view-translate .t-eyebrow{display:block;font-family:var(--tt-serif);font-size:13px;letter-spacing:.16em;color:var(--muted);margin-bottom:7px}
 #view-translate .t-head h2{font-family:"SimSun",serif;font-size:29px;font-weight:600;line-height:1.35}
@@ -497,7 +576,7 @@ html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
 </style></head>
 <body>
 <header class="topbar"><a class="brand" href="#today" aria-label="四级作文练习室首页"><span class="brand-mark" aria-hidden="true">W</span><span>四级作文<span class="brand-sub">考前练习室</span></span></a><div class="top-tools"><button id="cn-toggle" aria-pressed="true">中英对照</button><button id="color-toggle" aria-pressed="true">替换标色</button><button id="night-toggle" aria-pressed="false" title="夜间护眼：深色底，夜里改稿不刺眼">夜间</button><div class="size-tools"><button id="font-smaller" aria-label="缩小字号">A−</button><button id="font-larger" aria-label="放大字号">A＋</button></div></div></header>
-<div class="shell"><aside class="sidebar"><div class="side-caption">你的练习顺序</div><nav aria-label="学习导航"><button data-view="today" class="nav-item"><span class="nav-icon" aria-hidden="true">◧</span>今天先背<span class="nav-tag">主力</span></button><button data-view="build" class="nav-item"><span class="nav-icon" aria-hidden="true">▤</span>选素材套用</button><button data-view="library" class="nav-item"><span class="nav-icon" aria-hidden="true">▥</span>真题与模板</button><button data-view="practice" class="nav-item"><span class="nav-icon" aria-hidden="true">✎</span>默写练习</button><button data-view="translate" class="nav-item"><span class="nav-icon" aria-hidden="true">译</span>汉译英<span class="nav-tag">41 段</span></button><button data-view="reading" class="nav-item"><span class="nav-icon" aria-hidden="true">◫</span>阅读精练<span class="nav-tag">选词·匹配</span></button></nav><div class="side-note"><span class="mini-label">先把一小部分练熟</span><p>不必一次学完。<br>今天只选一组素材，<br>写出一段完整的英文。</p><a href="pdf/四级作文_考前减负卡_5句加1组素材.pdf" target="_blank" rel="noopener">下载 3 页减负卡</a></div><div class="side-footer">英文 Times New Roman<br>进度与草稿仅保存在当前浏览器</div></aside>
+<div class="shell"><aside class="sidebar"><div class="side-caption">你的练习顺序</div><nav aria-label="学习导航"><button data-view="today" class="nav-item"><span class="nav-icon" aria-hidden="true">◧</span>今天先背<span class="nav-tag">主力</span></button><button data-view="build" class="nav-item"><span class="nav-icon" aria-hidden="true">▤</span>选素材套用</button><button data-view="library" class="nav-item"><span class="nav-icon" aria-hidden="true">▥</span>真题与模板</button><button data-view="practice" class="nav-item"><span class="nav-icon" aria-hidden="true">✎</span>默写练习</button><button data-view="translate" class="nav-item"><span class="nav-icon" aria-hidden="true">译</span>汉译英<span class="nav-tag">41 段</span></button><button data-view="reading" class="nav-item"><span class="nav-icon" aria-hidden="true">◫</span>阅读精练<span class="nav-tag">选词·匹配</span></button><button data-view="daily" class="nav-item"><span class="nav-icon" aria-hidden="true">日</span>每日翻译<span class="nav-tag">热力图</span></button></nav><div class="side-note"><span class="mini-label">先把一小部分练熟</span><p>不必一次学完。<br>今天只选一组素材，<br>写出一段完整的英文。</p><a href="pdf/四级作文_考前减负卡_5句加1组素材.pdf" target="_blank" rel="noopener">下载 3 页减负卡</a></div><div class="side-footer">英文 Times New Roman<br>进度与草稿仅保存在当前浏览器</div></aside>
 <main id="main" tabindex="-1">
 <section id="view-today" class="view">
 <div class="tg-card" id="goal-table">
@@ -791,6 +870,49 @@ html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
   
 </section>
 
+<section id="view-daily" class="view" hidden>
+<div class="d-head">
+ <div><div class="t-eyebrow">CET-4 · DAILY TRANSLATION</div><h2>每日翻译 · 一句一句练</h2></div>
+ <div class="d-headr"><b id="d-streak">0</b><span>连续打卡天数</span></div>
+</div>
+<p class="d-lead">题库是站里真题原文的 <b id="d-pool-n">210</b> 句。今天只练 3 句：写一句 → 看参考译文 → 逐词核对 → 自评。记录存在这台浏览器里，站点改版也不清。</p>
+
+<div class="d-stats"><div class="d-cell"><u>今天</u><b id="d-s-today">0 / 3</b><s>句</s></div><div class="d-cell"><u>累计</u><b id="d-s-all">0</b><s>句</s></div><div class="d-cell"><u>掌握</u><b id="d-s-master">0</b><s>句自评全对</s></div><div class="d-cell"><u>错句本</u><b id="d-s-weak">0</b><s>句待重练</s></div></div>
+
+<div class="d-card">
+ <div class="d-cardtop"><span class="eyebrow">练习热力图</span><span class="d-legend"><i>少</i><s class="h1"></s><s class="h2"></s><s class="h3"></s><s class="h4"></s><i>多</i></span></div>
+ <div class="d-heatwrap"><div id="d-heat"></div></div>
+ <p class="d-note" id="d-heatnote"></p>
+</div>
+
+<div class="d-card">
+ <div class="d-cardtop"><span class="eyebrow">今天这一句</span><span class="d-idx" id="d-idx"></span></div>
+ <div class="d-src" id="d-src"></div>
+ <p class="d-cn" id="d-cn"></p>
+ <textarea id="d-in" spellcheck="false" placeholder="在这里写英文；不会的词先用简单词绕过去。"></textarea>
+ <div class="d-bar"><span id="d-wc">0 词</span><div class="d-btns"><button class="secondary" id="d-skip" type="button">换一句</button><button class="primary" id="d-reveal" type="button">看答案</button></div></div>
+ <div id="d-ans" class="d-ans" hidden>
+  <div class="d-anslab">参考译文</div>
+  <p class="d-ref" id="d-ref"></p>
+  <div class="d-anslab">逐词核对 · 蓝色＝你漏写，红色＝你多写或拼错</div>
+  <p class="d-diff" id="d-diff"></p>
+  <div class="d-anslab">诚实自评，直接决定热力图深浅</div>
+  <div class="d-eval"><button data-s="2" type="button">全对</button><button data-s="1" type="button">有错</button><button data-s="0" type="button">不会</button></div>
+ </div>
+</div>
+
+<div class="d-two">
+ <div class="d-card"><div class="d-cardtop"><span class="eyebrow">今天练过</span><span class="d-idx" id="d-today-n"></span></div><div id="d-today" class="d-list"></div></div>
+ <div class="d-card"><div class="d-cardtop"><span class="eyebrow">错句本 · 点一下重练</span><span class="d-idx" id="d-weak-n"></span></div><div id="d-weak" class="d-list"></div></div>
+</div>
+
+<div class="d-card d-backup">
+ <div class="d-cardtop"><span class="eyebrow">记录备份</span></div>
+ <p class="d-note">记录只认固定键 <b>trd_v1</b>（改版绝不改名），所以更新站点不会清掉。但清浏览器缓存、换电脑、换浏览器都会丢——每周点一次导出留个底。</p>
+ <div class="d-btns"><button class="secondary" id="d-exp" type="button">导出 JSON</button><button class="secondary" id="d-imp" type="button">导入 JSON</button><input type="file" id="d-file" accept=".json,application/json" hidden></div>
+</div>
+</section>
+
 <section id="view-reading" class="view" hidden>
 <div class="page-heading"><div class="eyebrow">CET-4 · READING</div><h1>阅读精练 · 选词填空 + 段落匹配</h1><p>先自己选答案，再点「批改」。选词填空每题 3.55 分，段落匹配每题 7.1 分；批改后逐题给出原文定位、做题做法和核心词。</p></div>
 <div class="rd-toolbar">
@@ -844,7 +966,7 @@ $('#night-toggle').onclick=()=>{state.night=!state.night;storage.set('night',sta
 $('#font-smaller').onclick=()=>{state.font=Math.max(21,state.font-1);storage.set('font',state.font);settings()};
 $('#font-larger').onclick=()=>{state.font=Math.min(30,state.font+1);storage.set('font',state.font);settings()};
 
-function show(view,scroll=true){if(!['today','build','library','practice','translate','reading'].includes(view))view='today';$$('.view').forEach(el=>el.hidden=el.id!=='view-'+view);$$('[data-view]').forEach(b=>{const a=b.dataset.view===view;b.classList.toggle('active',a);if(a)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(location.hash!=='#'+view)history.replaceState(null,'','#'+view);if(scroll)window.scrollTo({top:0,behavior:'instant'});if(view==='translate')tInit();if(view==='reading')window.rInit&&rInit();document.title=({today:'今天先背',build:'选素材套用',library:'真题与模板',practice:'默写练习',translate:'汉译英',reading:'阅读精练'}[view])+' · 四级练习室'}
+function show(view,scroll=true){if(!['today','build','library','practice','translate','reading','daily'].includes(view))view='today';$$('.view').forEach(el=>el.hidden=el.id!=='view-'+view);$$('[data-view]').forEach(b=>{const a=b.dataset.view===view;b.classList.toggle('active',a);if(a)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(location.hash!=='#'+view)history.replaceState(null,'','#'+view);if(scroll)window.scrollTo({top:0,behavior:'instant'});if(view==='translate')tInit();if(view==='reading')window.rInit&&rInit();if(view==='daily')window.dInit&&dInit();document.title=({today:'今天先背',build:'选素材套用',library:'真题与模板',practice:'默写练习',translate:'汉译英',reading:'阅读精练',daily:'每日翻译'}[view])+' · 四级练习室'}
 $$('[data-view]').forEach(b=>b.onclick=()=>show(b.dataset.view));$$('[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
 
 const sentences=[
@@ -1293,6 +1415,247 @@ document.addEventListener('click',function(e){
     var n=build(li.dataset.k).length; li.dataset.n=n;
     if(!li.classList.contains('open')) cc.textContent=n+' 句 ▸';
   });
+})();
+</script>
+<script>
+(function(){
+var KEY='trd_v1', MIR='trd_v1_mirror';
+var S={days:{},best:{},cur:0,draft:{id:'',text:''}}, P=null, BIND=false;
+function $(x){return document.getElementById(x)}
+function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function day(d){var x=d||new Date();return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2)+'-'+('0'+x.getDate()).slice(-2)}
+function addDay(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n)}
+function pool(){
+ if(P)return P; P=[];
+ (window.TQ||[]).forEach(function(x){
+  (Array.isArray(x)?x:[x]).forEach(function(p){
+   var cn=p.cn||[], en=p.en||[];
+   cn.forEach(function(c,k){var e=en[k]; if(!c||!e)return;
+    P.push({id:p.ym+'|'+p.title+'|'+k, ym:p.ym, ti:p.title, set:p.set||'', cn:c, en:e});
+   });
+  });
+ });
+ return P;
+}
+function norm(o){
+ if(!o||typeof o!=='object')return null;
+ var r={days:{},best:{},cur:0,draft:{id:'',text:''}};
+ if(o.draft&&o.draft.id)r.draft={id:String(o.draft.id),text:String(o.draft.text||'').slice(0,1200)};
+ if(o.days&&typeof o.days==='object'){
+  Object.keys(o.days).forEach(function(d){
+   var v=o.days[d]; if(!v||!v.items||!v.items.length)return;
+   r.days[d]={n:0,items:v.items.filter(function(it){return it&&it.id}).map(function(it){
+     return {id:String(it.id),s:(+it.s===1||+it.s===2)?+it.s:0,my:String(it.my||'').slice(0,800),t:+it.t||0};
+   })};
+   r.days[d].n=r.days[d].items.length;
+  });
+ }
+ if(o.best&&typeof o.best==='object')Object.keys(o.best).forEach(function(k){r.best[k]=Math.max(0,Math.min(2,+o.best[k]||0))});
+ r.cur=Math.max(0,+o.cur||0);
+ return r;
+}
+function load(){
+ var o=null;
+ try{o=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+ var n=norm(o);
+ if(!n){try{o=JSON.parse(localStorage.getItem(MIR)||'null')}catch(e){} n=norm(o)}
+ if(n)S=n;
+}
+function save(){try{var t=JSON.stringify(S);localStorage.setItem(KEY,t);localStorage.setItem(MIR,t)}catch(e){}}
+function total(){var k=Object.keys(S.days),t=0;k.forEach(function(d){t+=S.days[d].n});return t}
+function masters(){var k=Object.keys(S.best),c=0;k.forEach(function(i){if(S.best[i]===2)c++});return c}
+function weakIds(){
+ var seen={},out=[];
+ Object.keys(S.days).forEach(function(d){S.days[d].items.forEach(function(it){if(seen[it.id])return;seen[it.id]=1;if((S.best[it.id]||0)<2)out.push(it.id)})});
+ return out;
+}
+function streak(){
+ var k=0,d=new Date();
+ if(!(S.days[day(d)]&&S.days[day(d)].n))d=addDay(d,-1);
+ while(S.days[day(d)]&&S.days[day(d)].n){k++;d=addDay(d,-1)}
+ return k;
+}
+function lvl(n){if(!n)return 0;if(n<=2)return 1;if(n<=5)return 2;if(n<=10)return 3;return 4}
+function paintHeat(){
+ var host=$('d-heat'); if(!host)return;
+ var now=new Date(), dow=(now.getDay()+6)%7;
+ var end=addDay(now,6-dow), cols=20;
+ var start=addDay(end,-(cols*7-1));
+ var h='',tot=0,act=0,days7=0,d7=addDay(now,-6);
+ for(var c=0;c<cols;c++){
+  for(var r=0;r<7;r++){
+   var d=addDay(start,c*7+r), ds=day(d), v=(S.days[ds]&&S.days[ds].n)||0;
+   tot+=v; if(v)act++;
+   if(d>=d7&&d<=now)days7+=v;
+   h+='<i class="h'+lvl(v)+(ds===day()?' today':'')+'" title="'+ds+' · '+v+' 句"></i>';
+  }
+ }
+ host.innerHTML=h;
+ var nt=$('d-heatnote');
+ if(nt)nt.textContent='近 20 周有练习 '+act+' 天，累计 '+tot+' 句；最近 7 天 '+days7+' 句。今天格子在下方有橙色边框。';
+}
+function paintStats(){
+ var t=(S.days[day()]&&S.days[day()].n)||0;
+ if($('d-s-today'))$('d-s-today').textContent=t+' / 3';
+ if($('d-s-all'))$('d-s-all').textContent=total();
+ if($('d-s-master'))$('d-s-master').textContent=masters();
+ var w=weakIds().length;
+ if($('d-s-weak'))$('d-s-weak').textContent=w;
+ if($('d-weak-n'))$('d-weak-n').textContent=w?('共 '+w+' 句'):'';
+ if($('d-streak'))$('d-streak').textContent=streak();
+ if($('d-pool-n'))$('d-pool-n').textContent=pool().length;
+}
+function findIdx(id){var p=pool();for(var i=0;i<p.length;i++)if(p[i].id===id)return i;return -1}
+function curIdx(){
+ var p=pool(); if(!p.length)return -1;
+ var today=S.days[day()]||{items:[]};
+ if(!S.cur&&S.cur!==0)S.cur=0;
+ if(S.cur<0||S.cur>=p.length)S.cur=0;
+ var used={}; today.items.forEach(function(it){used[it.id]=1});
+ if(!used[p[S.cur].id])return S.cur;
+ for(var k=1;k<=p.length;k++){var j=(S.cur+k)%p.length;if(!used[p[j].id]){S.cur=j;break}}
+ return S.cur;
+}
+function paintSentence(){
+ var p=pool(), i=curIdx();
+ if(i<0||!p.length){if($('d-cn'))$('d-cn').textContent='题库未加载';return}
+ var q=p[i];
+ if($('d-src'))$('d-src').textContent=q.ym+' · '+q.ti+(q.set?' · '+q.set:'');
+ if($('d-cn'))$('d-cn').textContent=q.cn;
+ if($('d-idx'))$('d-idx').textContent='第 '+(i+1)+' / '+p.length+' 句';
+ if($('d-in')){
+  var dr=S.draft&&S.draft.id===q.id?S.draft.text:'';
+  $('d-in').value=dr;
+  if($('d-wc'))$('d-wc').textContent=toks(dr).length+' 词';
+ }
+ if($('d-wc')&&!$('d-in'))$('d-wc').textContent='0 词';
+ if($('d-ref'))$('d-ref').textContent=q.en;
+ if($('d-ans'))$('d-ans').hidden=true;
+ save();
+}
+function toks(t){return String(t||'').toLowerCase().replace(/[^a-z0-9'-]+/g,' ').split(' ').filter(function(w){return w.length})}
+function diff(mine,ref){
+ var a=toks(mine), b=toks(ref), c1={}, c2={};
+ b.forEach(function(w){c1[w]=(c1[w]||0)+1});
+ var l1=a.map(function(w){if(c1[w]){c1[w]--;return esc(w)}return '<s>'+esc(w)+'</s>'}).join(' ');
+ a.forEach(function(w){c2[w]=(c2[w]||0)+1});
+ var l2=b.map(function(w){if(c2[w]){c2[w]--;return esc(w)}return '<b>'+esc(w)+'</b>'}).join(' ');
+ return '<u style="text-decoration:none;color:#6c7875;font-size:12px">你写的</u><br>'+(l1||'<s>（空白）</s>')+
+        '<br><u style="text-decoration:none;color:#6c7875;font-size:12px">参考</u><br>'+(l2||'');
+}
+function reveal(){
+ var p=pool(), i=curIdx(); if(i<0)return;
+ var q=p[i], mine=($('d-in')?$('d-in').value:'')||'';
+ if($('d-diff'))$('d-diff').innerHTML=diff(mine,q.en);
+ if($('d-ans'))$('d-ans').hidden=false;
+ if($('d-ans'))$('d-ans').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function record(s){
+ var p=pool(), i=curIdx(); if(i<0)return;
+ var q=p[i], d=day(), mine=($('d-in')?$('d-in').value:'')||'';
+ var box=S.days[d]||(S.days[d]={n:0,items:[]});
+ var ex=-1; box.items.forEach(function(it,k){if(it.id===q.id)ex=k});
+ var rec={id:q.id,s:s,my:mine.slice(0,800),t:Date.now()};
+ if(ex>-1)box.items[ex]=rec; else box.items.push(rec);
+ box.n=box.items.length;
+ if(s>(S.best[q.id]||0))S.best[q.id]=s;
+ save();
+ S.cur=(i+1)%p.length;
+ paintSentence(); paintHeat(); paintStats(); paintToday(); paintWeak();
+}
+function goNext(){
+ var p=pool(); if(!p.length)return;
+ S.cur=(curIdx()+1)%p.length;
+ paintSentence();
+}
+function itemHtml(it,withTag){
+ var idx=findIdx(it.id), q=idx>-1?pool()[idx]:null;
+ var cn=q?q.cn:'（原句未在题库中找到）';
+ var tag='<span class="d-tag s'+(it.s||0)+'">'+(['不会','有错','全对'][it.s||0])+'</span>';
+ return '<div class="d-item"><p>'+esc(cn.length>34?cn.slice(0,34)+'…':cn)+'<em>'+esc(q?q.ym+' · '+q.ti:'')+'</em></p>'+tag+'<button data-id="'+esc(it.id)+'" type="button">重练</button></div>';
+}
+function paintToday(){
+ var host=$('d-today'); if(!host)return;
+ var box=S.days[day()]||{items:[]};
+ if($('d-today-n'))$('d-today-n').textContent=box.items.length?('共 '+box.items.length+' 句'):'';
+ if(!box.items.length){host.innerHTML='<div class="d-empty">今天还没练。先写第一句，写完点「看答案」。</div>';return}
+ host.innerHTML=box.items.slice().reverse().map(function(it){return itemHtml(it,true)}).join('');
+}
+function paintWeak(){
+ var host=$('d-weak'); if(!host)return;
+ var all=weakIds().slice().reverse(), ids=all.slice(0,8);
+ if($('d-weak-n'))$('d-weak-n').textContent=all.length?('共 '+all.length+' 句 · 显示最近 8 句'):'';
+ if(!all.length){host.innerHTML='<div class="d-empty">还没有错句。自评「有错」或「不会」的句子会自动收进来。</div>';return}
+ host.innerHTML=ids.map(function(id){return itemHtml({id:id,s:S.best[id]||0})}).join('');
+}
+function exportJson(){
+ var o={v:1,exported:new Date().toISOString(),data:S};
+ var b=new Blob([JSON.stringify(o,null,1)],{type:'application/json'});
+ var a=document.createElement('a');
+ a.href=URL.createObjectURL(b); a.download='四级翻译练习_'+day()+'.json';
+ document.body.appendChild(a); a.click(); document.body.removeChild(a);
+ setTimeout(function(){URL.revokeObjectURL(a.href)},1200);
+}
+function importJson(file){
+ var rd=new FileReader();
+ rd.onload=function(){
+  try{
+   var o=JSON.parse(rd.result);
+   var n=norm(o&&o.data?o.data:o);
+   if(!n){toast('文件里没有可用的记录');return}
+   Object.keys(n.days).forEach(function(d){
+    var cur=S.days[d];
+    if(!cur){S.days[d]=n.days[d];return}
+    n.days[d].items.forEach(function(it){
+     var ex=-1; cur.items.forEach(function(x,k){if(x.id===it.id)ex=k});
+     if(ex>-1){if((it.s||0)>(cur.items[ex].s||0))cur.items[ex]=it;} else cur.items.push(it);
+    });
+    cur.n=cur.items.length;
+   });
+   Object.keys(n.best).forEach(function(k){S.best[k]=Math.max(S.best[k]||0,n.best[k])});
+   save(); paintAll(); toast('已合并导入的记录');
+  }catch(e){toast('导入失败：不是有效的 JSON')}
+ };
+ rd.readAsText(file);
+}
+function toast(t){
+ var el=document.getElementById('toast'); if(!el)return;
+ el.textContent=t; el.classList.add('show');
+ clearTimeout(toast._t); toast._t=setTimeout(function(){el.classList.remove('show')},2200);
+}
+function paintAll(){paintHeat();paintStats();paintSentence();paintToday();paintWeak()}
+function bind(){
+ if(BIND)return; BIND=true;
+ var vin=$('d-in');
+ if(vin){
+  vin.addEventListener('input',function(){
+   var n=toks(vin.value).length; if($('d-wc'))$('d-wc').textContent=n+' 词';
+   var p=pool(), i=curIdx(); if(i<0)return;
+   S.draft={id:p[i].id,text:vin.value};
+   clearTimeout(vin._t); vin._t=setTimeout(save,500);
+  });
+  vin.addEventListener('keydown',function(e){if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();reveal()}});
+ }
+ if($('d-reveal'))$('d-reveal').onclick=reveal;
+ if($('d-skip'))$('d-skip').onclick=goNext;
+ var ev=document.querySelector('#view-daily .d-eval');
+ if(ev)ev.addEventListener('click',function(e){var b=e.target.closest('button[data-s]');if(!b)return;record(+b.dataset.s)});
+ var lists=[$('d-today'),$('d-weak')];
+ lists.forEach(function(host){if(!host)return;host.addEventListener('click',function(e){
+  var b=e.target.closest('button[data-id]'); if(!b)return;
+  var idx=findIdx(b.dataset.id); if(idx<0)return;
+  S.cur=idx; save(); paintSentence();
+  document.querySelector('#view-daily .d-card:nth-of-type(3)').scrollIntoView({behavior:'smooth',block:'start'});
+ })});
+ if($('d-exp'))$('d-exp').onclick=exportJson;
+ if($('d-imp'))$('d-imp').onclick=function(){var f=$('d-file');if(f)f.click()};
+ if($('d-file'))$('d-file').onchange=function(e){var f=e.target.files&&e.target.files[0];if(f)importJson(f);e.target.value=''};
+}
+window.dInit=function(){
+ if(!window.TQ||!window.TQ.length){return}
+ load(); bind(); paintAll();
+};
+if((location.hash||'').slice(1)==='daily')window.dInit();
 })();
 </script>
 </body></html>
