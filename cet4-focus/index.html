@@ -767,6 +767,32 @@ html.night .stat-row b{color:#a9cabb}
 .big-num{font-family:Georgia,serif;font-size:42px;color:var(--teal);margin:0;line-height:1.1}
 html.night .big-num{color:#a9cabb}
 .rule-list{margin:0;padding-left:18px;font-size:14px;line-height:1.95;color:var(--muted)}
+.ring-card{margin-top:13px;border:1px solid var(--line);border-radius:13px;background:var(--paper);padding:15px 17px 13px}
+.ring-head{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted);margin-bottom:4px}
+.ring-wrap{display:flex;align-items:center;gap:10px}
+#ring-svg{width:186px;height:186px;flex:none;overflow:visible}
+#ring-svg circle{fill:none;stroke-linecap:round;transform:rotate(-90deg);transform-origin:120px 120px}
+.ring-track{stroke:rgba(23,63,64,.13)}
+.tg-cet4{stroke:rgba(31,125,92,.17)}.tg-cet6{stroke:rgba(47,123,166,.17)}.tg-ky{stroke:rgba(192,122,36,.17)}.tg-ielts{stroke:rgba(107,95,168,.17)}
+html.night .tg-cet4{stroke:rgba(111,211,166,.20)}html.night .tg-cet6{stroke:rgba(121,182,216,.20)}html.night .tg-ky{stroke:rgba(224,165,94,.20)}html.night .tg-ielts{stroke:rgba(169,158,224,.20)}
+.ring-fill{transition:stroke-dasharray .95s cubic-bezier(.22,1,.36,1)}
+.ring-dot{opacity:0;transition:opacity .3s}
+.rd-cet4{fill:#1f7d5c}.rd-cet6{fill:#2f7ba6}.rd-ky{fill:#c07a24}.rd-ielts{fill:#6b5fa8}
+html.night .rd-cet4{fill:#6fd3a6}html.night .rd-cet6{fill:#79b6d8}html.night .rd-ky{fill:#e0a55e}html.night .rd-ielts{fill:#a99ee0}
+.rg-cet4{stroke:#1f7d5c}.rg-cet6{stroke:#2f7ba6}.rg-ky{stroke:#c07a24}.rg-ielts{stroke:#6b5fa8}
+html.night .rg-cet4{stroke:#6fd3a6}html.night .rg-cet6{stroke:#79b6d8}html.night .rg-ky{stroke:#e0a55e}html.night .rg-ielts{stroke:#a99ee0}
+#ring-total{font-family:Georgia,serif;font-size:34px;font-weight:600;fill:var(--teal)}
+html.night #ring-total{fill:#a9cabb}
+.ring-sub{font-size:10px;fill:var(--muted);letter-spacing:.06em}
+.ring-legend{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:11.5px;color:var(--muted);min-width:0}
+.ring-legend li{display:grid;grid-template-columns:7px minmax(0,1fr) auto;gap:7px;align-items:center}
+.ring-legend i{width:7px;height:7px;border-radius:50%;display:block}
+.ring-legend .sw-cet4{background:#1f7d5c}.ring-legend .sw-cet6{background:#2f7ba6}.ring-legend .sw-ky{background:#c07a24}.ring-legend .sw-ielts{background:#6b5fa8}
+html.night .ring-legend .sw-cet4{background:#6fd3a6}html.night .ring-legend .sw-cet6{background:#79b6d8}html.night .ring-legend .sw-ky{background:#e0a55e}html.night .ring-legend .sw-ielts{background:#a99ee0}
+.ring-legend b{font-family:Georgia,serif;font-size:12.5px;font-weight:600;color:var(--ink);white-space:nowrap}
+html.night .ring-legend b{color:#d8d3c3}
+@media(max-width:560px){.ring-wrap{flex-direction:column;align-items:flex-start}.ring-legend{grid-template-columns:1fr 1fr;width:100%;display:grid}}
+
 @media(max-width:1080px){.hero1{grid-template-columns:1fr}.mod-grid,.panel-row{grid-template-columns:1fr}.step-row{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.step-row{grid-template-columns:1fr}.stat4{grid-template-columns:1fr 1fr}}
 </style>
@@ -801,9 +827,12 @@ html.night .big-num{color:#a9cabb}
       <div class="st"><b id="h-s-weak">0</b><span>待复习词</span></div>
       <div class="st"><b id="h-s-day">0</b><span>连续打卡</span></div>
     </div>
-    <div class="mini-heat">
-      <div class="mh-title"><span>最近 20 周</span><span id="h-heat-note">每格 = 当天词数 + 句数</span></div>
-      <div id="h-heat" class="hheat"></div>
+    <div class="ring-card">
+      <div class="ring-head"><span>能量转盘</span><span id="ring-note">—</span></div>
+      <div class="ring-wrap">
+        <svg id="ring-svg" viewBox="0 0 240 240" role="img" aria-label="四级、六级、考研、雅思掌握进度"></svg>
+        <ul class="ring-legend" id="ring-legend"></ul>
+      </div>
     </div>
     <button class="btn-line wide" id="h-continue" data-go="words">继续上次那个词</button>
   </div>
@@ -817,8 +846,12 @@ html.night .big-num{color:#a9cabb}
 </div>
 
 <div class="panel-row">
+  <div class="panel"><h2>练习热力图</h2><div id="h-heat" class="hheat"></div><p class="panel-note" id="h-heat-note">每格 = 当天词数 + 句数，四档 1–9 / 10–29 / 30–59 / 60+；今天那格有橙框。</p></div>
   <div class="panel"><h2>今天最该做的两件事</h2><ol class="do-list"><li><b>单词 20 个</b>：测试态下，英文看一眼能立刻说出中文与词性，才算过。</li><li><b>翻译 1 句</b>：写完对着参考逐词核，错了进错句本，第二天重练。</li></ol><p class="panel-note">别用四选一刷词，那只是熟悉感，不是记住。</p></div>
+</div>
+<div class="panel-row">
   <div class="panel"><h2>单项练习</h2><div class="quick-links"><button data-go="today">今天先背</button><button data-go="build">选素材套用</button><button data-go="library">真题与模板</button><button data-go="practice">默写练习</button></div><p class="panel-note">写作区把它们串成一条线；这里按单项直进。</p></div>
+  <div class="panel"><h2>能量怎么算</h2><ul class="rule-list"><li>内圈到外圈：四级 → 六级 → 考研 → 雅思。</li><li>只统计测试态判「全对」的词，一个词算一次。</li><li>同一个词属多个考试，几圈都会各加一点。</li><li>每日一句走另一套记录，不占这四个圈。</li></ul></div>
 </div>
 </section>
 
@@ -2463,6 +2496,72 @@ if((location.hash||'').slice(1)==='words')window.wInit();
       paintGoal();
     };
   }
+
+  var RINGS=[['cet4',40],['cet6',64],['ky',88],['ielts',112]];
+  var RING_LABEL={cet4:'四级',cet6:'六级',ky:'考研',ielts:'雅思'};
+  var RING_FALLBACK={cet4:3844,cet6:5401,ky:4796,ielts:5026};
+  var ringsDrawn=false;
+  function renderRings(){
+    var box=document.getElementById('ring-svg');
+    if(!box)return;
+    var W=wd(),know=(W.know&&typeof W.know==='object')?W.know:{};
+    var WD=(typeof window.WD!=='undefined'&&window.WD&&window.WD.length)?window.WD:null;
+    var tot={},got={},i,j,t;
+    for(i=0;i<RINGS.length;i++){tot[RINGS[i][0]]=0;got[RINGS[i][0]]=0;}
+    if(WD){
+      for(i=0;i<WD.length;i++){
+        var it=WD[i],tags=(it.g||'').split(' '),hit=know[it.w]?1:0;
+        for(j=0;j<tags.length;j++){t=tags[j];if(!(t in tot))continue;tot[t]++;got[t]+=hit;}
+      }
+    }else{
+      for(t in RING_FALLBACK)if(t in tot)tot[t]=RING_FALLBACK[t];
+    }
+    var learn=Object.keys(know).length;
+    var svg='';
+    for(i=0;i<RINGS.length;i++){
+      var rid=RINGS[i][0],r=RINGS[i][1],c=2*Math.PI*r;
+      svg+='<circle class="ring-track tg-'+rid+'" cx="120" cy="120" r="'+r+'" stroke-width="15"></circle>';
+      svg+='<circle class="ring-fill rg-'+rid+'" id="rf-'+rid+'" cx="120" cy="120" r="'+r+'" stroke-width="15" stroke-dasharray="0 '+c+'" data-c="'+c+'"></circle>';
+      svg+='<circle class="ring-dot rd-'+rid+'" id="rd-'+rid+'" cx="120" cy="120" r="4.6"></circle>';
+    }
+    svg+='<text id="ring-total" x="120" y="118" text-anchor="middle">'+learn+'</text>';
+    svg+='<text class="ring-sub" x="120" y="136" text-anchor="middle">已掌握 / 7811</text>';
+    box.innerHTML=svg;
+    var lg='';
+    for(i=0;i<RINGS.length;i++){
+      var lid=RINGS[i][0];
+      lg+='<li><i class="sw-'+lid+'"></i><span>'+RING_LABEL[lid]+'</span><b>'+got[lid]+' / '+tot[lid]+'</b></li>';
+    }
+    var lbox=document.getElementById('ring-legend');
+    if(lbox)lbox.innerHTML=lg;
+    var note=document.getElementById('ring-note');
+    var prev=ls('elab_ring_prev',0);
+    if(note){
+      if(learn>prev&&prev>0){note.textContent='+ '+(learn-prev)+' 词，能量涨了一点';}
+      else{note.textContent='掌握 '+learn+' 词';}
+    }
+    try{localStorage.setItem(P+'elab_ring_prev',JSON.stringify(learn))}catch(e){}
+    var apply=function(){
+      for(var k=0;k<RINGS.length;k++){
+        var aid=RINGS[k][0],el=document.getElementById('rf-'+aid);
+        if(!el)continue;
+        var cc=parseFloat(el.getAttribute('data-c')),pp=tot[aid]?Math.min(1,got[aid]/tot[aid]):0;
+        el.setAttribute('stroke-dasharray',(cc*pp)+' '+cc);
+        var dot=document.getElementById('rd-'+aid);
+        if(dot){
+          if(pp<=0.002){dot.setAttribute("cx","120");dot.setAttribute("cy",(120-RINGS[k][1]).toFixed(1));dot.style.opacity=.3;}
+          else{
+            var rr=RINGS[k][1],ang=-Math.PI/2+pp*2*Math.PI;
+            dot.setAttribute('cx',(120+rr*Math.cos(ang)).toFixed(1));
+            dot.setAttribute('cy',(120+rr*Math.sin(ang)).toFixed(1));
+            dot.style.opacity=1;
+          }
+        }
+      }
+    };
+    if(ringsDrawn){apply();}
+    else{ringsDrawn=true;setTimeout(apply,60);}
+  }
   function hInit(){
     var W=wd(),T=trd(),t=ds(new Date());
     var wdToday=W.days&&W.days[t]?num(W.days[t]):0;
@@ -2472,6 +2571,7 @@ if((location.hash||'').slice(1)==='words')window.wInit();
     function set(id,v){var e=document.getElementById(id);if(e)e.textContent=v}
     set('h-s-word',wdToday);set('h-s-sent',trToday);set('h-s-weak',weak);set('h-s-day',streak(map));
     paintHeat(document.getElementById('h-heat'),map);
+    renderRings();
     paintGoal();
     var curBtn=document.getElementById('h-continue');
     if(curBtn){
