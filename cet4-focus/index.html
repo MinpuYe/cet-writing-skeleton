@@ -1443,7 +1443,7 @@ document.addEventListener('click',function(e){
 <script>
 (function(){
 var KEY='trd_v1', MIR='trd_v1_mirror';
-var S={days:{},best:{},cur:0,draft:{id:'',text:''}}, P=null, BIND=false;
+var S={days:{},best:{},cur:0,draft:{id:'',text:''}}, P=null, BIND=false, NOJUMP=false;
 function $(x){return document.getElementById(x)}
 function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function day(d){var x=d||new Date();return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2)+'-'+('0'+x.getDate()).slice(-2)}
@@ -1534,6 +1534,7 @@ function curIdx(){
  var today=S.days[day()]||{items:[]};
  if(!S.cur&&S.cur!==0)S.cur=0;
  if(S.cur<0||S.cur>=p.length)S.cur=0;
+ if(NOJUMP)return S.cur;
  var used={}; today.items.forEach(function(it){used[it.id]=1});
  if(!used[p[S.cur].id])return S.cur;
  for(var k=1;k<=p.length;k++){var j=(S.cur+k)%p.length;if(!used[p[j].id]){S.cur=j;break}}
@@ -1696,8 +1697,7 @@ function goPrev(){
  var p=pool(); if(!p.length)return;
  var i=curIdx();
  var j=(i-1+p.length)%p.length;
- S.cur=j;
- paintSentence();
+ S.cur=j; NOJUMP=true; paintSentence(); NOJUMP=false;
 }
 function itemHtml(it,withTag){
  var idx=findIdx(it.id), q=idx>-1?pool()[idx]:null;
@@ -1782,7 +1782,7 @@ function bind(){
  lists.forEach(function(host){if(!host)return;host.addEventListener('click',function(e){
   var b=e.target.closest('button[data-id]'); if(!b)return;
   var idx=findIdx(b.dataset.id); if(idx<0)return;
-  S.cur=idx; save(); paintSentence();
+  S.cur=idx; NOJUMP=true; save(); paintSentence(); NOJUMP=false;
   document.querySelector('#view-daily .d-card:nth-of-type(3)').scrollIntoView({behavior:'smooth',block:'start'});
  })});
  if($('d-exp'))$('d-exp').onclick=exportJson;
