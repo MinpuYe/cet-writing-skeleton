@@ -837,6 +837,8 @@ html.night .exam-table th,html.night .exam-table td{border-color:#243029}
 html.night .exam-tip{color:#9aa89b}
 html.night .exam-state.ok{background:#1b3327;color:#8ed3a4}
 html.night .exam-state.no{background:#2a2318;color:#d3ac74}
+.w-pos-pick.need{outline:2px solid #c0532a;outline-offset:3px;border-radius:8px;animation:wNeed .35s 2}
+@keyframes wNeed{0%,100%{outline-color:#c0532a}50%{outline-color:transparent}}
 
 html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,.10),0 18px 38px rgba(0,0,0,.50),inset 0 0 50px rgba(47,255,170,.07)}
 @media(max-width:560px){.ring-wrap{flex-direction:column;align-items:flex-start}.ring-legend{grid-template-columns:1fr 1fr;width:100%;display:grid}}
@@ -2277,8 +2279,8 @@ if((location.hash||'').slice(1)==='daily')window.dInit();
 var KEY='wd_v1',MIR='wd_v1_mirror';
 function $(id){return document.getElementById(id);}
 var ALL=(window.WD||[]).slice();
-var S={days:{},know:{},weak:{},cur:0,scope:'all',mode:'study'};
-var pool=[],pi=0,cur=null,bound=false;
+var S={days:{},know:{},weak:{},cur:0,scope:'all',mode:'test'};
+var pool=[],pi=0,cur=null,bound=false,ansScore=null;
 
 function pad(n){return('0'+n).slice(-2);}
 function dkey(d){var x=d||new Date();return x.getFullYear()+'-'+pad(x.getMonth()+1)+'-'+pad(x.getDate());}
@@ -2295,6 +2297,7 @@ function load(){
   if(typeof o.cur==='number')S.cur=o.cur;
   if(o.scope)S.scope=o.scope;
   if(o.mode)S.mode=o.mode;
+  if(!o.mig1){S.mode='test';S.mig1=1;try{save();}catch(e){}}
  }catch(e){}
 }
 function save(){try{var s=JSON.stringify(S);localStorage.setItem(KEY,s);localStorage.setItem(MIR,s);}catch(e){}}
@@ -2355,6 +2358,11 @@ function paintWord(){
  $('w-pos-idx').textContent=(pool.length?pi+1:0)+' / '+pool.length;
  $('w-ans').hidden=true;
  $('w-eval').hidden=false;
+ ansScore=null;
+ if($('w-check'))$('w-check').textContent='对答案';
+ if($('w-in')){$('w-in').disabled=false;}
+ if($('w-ref'))$('w-ref').textContent='';
+ var kb0=$('w-know');if(kb0)kb0.textContent=(S.mode==='study')?'我记住了，去测试':'认识';
  if($('w-in'))$('w-in').value='';
  if($('w-pos-pick')){var pb0=$('w-pos-pick').querySelectorAll('button');for(var q0=0;q0<pb0.length;q0++){pb0[q0].classList.remove('on');pb0[q0].style.removeProperty('background-color');pb0[q0].style.removeProperty('color');}}
  var test=S.mode==='test';
@@ -2403,7 +2411,7 @@ function showAns(sc,info){
  var v=$('w-verdict');
  if(!info){
   $('w-verdict-lab').textContent='提示';
-  v.innerHTML='先在心里把词性和中文说一遍，再点「认识」或「不认识」。';
+  v.innerHTML='先心里过一遍词性和中文，再点「我记住了，去测试」，把中文自己写出来。';
   $('w-eval').hidden=true;
  }else{
   $('w-verdict-lab').textContent='自动判定（判错可以手动改）';
@@ -2420,17 +2428,23 @@ function showAns(sc,info){
 }
 function doCheck(){
  if(!cur)return;
+ if(ansScore!==null){var s0=ansScore;ansScore=null;rec(s0);return;}
  var el=$('w-in'),raw=el?el.value:'';
  if(!raw||!raw.trim()){if(el)el.focus();return;}
  var P=parse(raw),rs=refs(cur),sel=[];
  var pb=$('w-pos-pick')?$('w-pos-pick').querySelectorAll('button.on'):[];
  for(var qi=0;qi<pb.length;qi++){var pv=pb[qi].getAttribute('data-p');if(pv)sel.push(pv);}
  if(sel.length)P.pos=sel;
+ if(!sel.length){var pp=$('w-pos-pick');if(pp){pp.classList.add('need');setTimeout(function(){pp.classList.remove('need')},1400);}if(el)el.focus();return;}
  var rpos=String(cur.p||'').split('/').map(function(x){return x.replace(/\./g,'').trim();}).filter(Boolean);
  var posOK=P.pos.length>0&&rpos.some(function(rp){return P.pos.some(function(p){return posEq(p,rp);});});
  var cnOK=hitCn(P.cn,rs);
  var sc=(posOK&&cnOK)?2:((posOK||cnOK)?1:0);
  showAns(sc,{posOK:posOK,cnOK:cnOK,raw:raw,pos:sel.length?sel:P.pos});
+ ansScore=sc;
+ var cb=$('w-check');if(cb)cb.textContent='下一个 →';
+ if(el)el.disabled=true;
+ var ab=$('w-ans');if(ab)ab.scrollIntoView({block:'nearest'});
 }
 function rec(score){
  if(!cur)return;
@@ -2497,7 +2511,10 @@ function bind(){
   setScope(this.getAttribute('data-g'));S.cur=0;buildPool();save();paintWord();
  };
  $('w-reveal').onclick=function(){if(cur)showAns(0,null);};
- $('w-know').onclick=function(){rec(2);};
+ $('w-know').onclick=function(){
+  if(S.mode==='study'){S.mode='test';save();paintWord();var e0=$('w-in');if(e0)e0.focus();return;}
+  rec(2);
+ };
  $('w-noknow').onclick=function(){rec(0);};
  $('w-skip').onclick=function(){pi=(pi+1)%Math.max(1,pool.length);S.cur=pi;save();paintWord();};
  $('w-skip2').onclick=function(){pi=(pi+1)%Math.max(1,pool.length);S.cur=pi;save();paintWord();};
