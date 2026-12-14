@@ -2537,8 +2537,9 @@ if((location.hash||'').slice(1)==='words')window.wInit();
     var note=document.getElementById('ring-note');
     var prev=ls('elab_ring_prev',0);
     if(note){
-      if(learn>prev&&prev>0){note.textContent='+ '+(learn-prev)+' 词，能量涨了一点';}
-      else{note.textContent='掌握 '+learn+' 词';}
+      if(learn===0){note.textContent='还空着，先去测 20 个词';}
+      else if(learn>prev&&prev>0){note.textContent='+ '+(learn-prev)+' 词，能量涨了一点';}
+      else{note.textContent='已掌握 '+learn+' 词';}
     }
     try{localStorage.setItem(P+'elab_ring_prev',JSON.stringify(learn))}catch(e){}
     var apply=function(){
