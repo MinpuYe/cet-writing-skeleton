@@ -680,6 +680,12 @@ html.night #view-words #w-heat i{background:#232a24;border-color:#2f3830}
 html.night #view-words #w-heat i.h1{background:#2c4636;border-color:#33503c}
 html.night #view-words #w-heat i.h2{background:#376b4c;border-color:#3d7553}
 html.night #view-words #w-heat i.h3{background:#3f9364;border-color:#46996b}
+#view-words .w-pos-pick{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 11px}
+#view-words .w-pos-pick button{border:1px solid #d5ddd2;background:#fffdf8;color:#7c877a;border-radius:8px;padding:7px 13px;font-size:14.5px;cursor:pointer;font-family:"Times New Roman",Times,serif;line-height:1.2}
+#view-words .w-pos-pick button:hover{border-color:var(--teal);color:var(--teal)}
+#view-words .w-pos-pick button.on{background:#173f40;border-color:#173f40;color:#fff !important}
+html.night #view-words .w-pos-pick button{background:#1b211c;border-color:#3a443c;color:#c8d3c9}
+html.night #view-words .w-pos-pick button.on{background:#2f7d63 !important;border-color:#2f7d63;color:#fff !important}
 html.night #view-words #w-heat i.h4{background:#54b57f;border-color:#5cb886}
 @media(max-width:900px){#view-words .w-stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:550px){#view-words .w-card{padding:15px 14px}#view-words .w-word{font-size:40px}#view-words .w-seg button{padding:9px 16px}}
@@ -1060,7 +1066,8 @@ html.night #view-words #w-heat i.h4{background:#54b57f;border-color:#5cb886}
  </div>
 
  <div id="w-test" hidden>
-  <input id="w-in" type="text" autocomplete="off" spellcheck="false" placeholder="写词性 + 中文，例：n. 问题 / 发行">
+  <div class="w-pos-pick" id="w-pos-pick" role="group" aria-label="先选这个词的词性，再写中文"><button data-p="n" type="button">n.</button><button data-p="v" type="button">v.</button><button data-p="vt" type="button">vt.</button><button data-p="vi" type="button">vi.</button><button data-p="adj" type="button">adj.</button><button data-p="adv" type="button">adv.</button><button data-p="prep" type="button">prep.</button><button data-p="conj" type="button">conj.</button><button data-p="pron" type="button">pron.</button><button data-p="num" type="button">num.</button><button data-p="art" type="button">art.</button><button data-p="int" type="button">int.</button></div>
+  <input id="w-in" type="text" autocomplete="off" spellcheck="false" placeholder="只写中文意思，例：放弃 / 抛弃">
   <div class="w-btns"><button class="w-primary" id="w-check" type="button">对答案</button><button class="w-sec" id="w-skip2" type="button">换一个</button></div>
  </div>
 
@@ -2031,6 +2038,7 @@ function paintWord(){
  $('w-ans').hidden=true;
  $('w-eval').hidden=false;
  if($('w-in'))$('w-in').value='';
+ if($('w-pos-pick')){var pb0=$('w-pos-pick').querySelectorAll('button');for(var q0=0;q0<pb0.length;q0++){pb0[q0].classList.remove('on');pb0[q0].style.removeProperty('background-color');pb0[q0].style.removeProperty('color');}}
  var test=S.mode==='test';
  $('w-test').hidden=!test;
  $('w-study').hidden=test;
@@ -2082,7 +2090,7 @@ function showAns(sc,info){
  }else{
   $('w-verdict-lab').textContent='自动判定（判错可以手动改）';
   $('w-eval').hidden=false;
-  var P=parse(info.raw);
+  var P=(info.pos&&info.pos.length)?{pos:info.pos}:parse(info.raw);
   var a=info.posOK?'<span class="ok">对</span>':'<span class="bad">错</span>';
   var b=info.cnOK?'<span class="ok">对</span>':'<span class="bad">错</span>';
   var s3=sc===2?'<span class="ok">全对</span>':(sc===1?'<span class="half">半对</span>':'<span class="bad">错</span>');
@@ -2096,12 +2104,15 @@ function doCheck(){
  if(!cur)return;
  var el=$('w-in'),raw=el?el.value:'';
  if(!raw||!raw.trim()){if(el)el.focus();return;}
- var P=parse(raw),rs=refs(cur);
+ var P=parse(raw),rs=refs(cur),sel=[];
+ var pb=$('w-pos-pick')?$('w-pos-pick').querySelectorAll('button.on'):[];
+ for(var qi=0;qi<pb.length;qi++){var pv=pb[qi].getAttribute('data-p');if(pv)sel.push(pv);}
+ if(sel.length)P.pos=sel;
  var rpos=String(cur.p||'').split('/').map(function(x){return x.replace(/\./g,'').trim();}).filter(Boolean);
  var posOK=P.pos.length>0&&rpos.some(function(rp){return P.pos.some(function(p){return posEq(p,rp);});});
  var cnOK=hitCn(P.cn,rs);
  var sc=(posOK&&cnOK)?2:((posOK||cnOK)?1:0);
- showAns(sc,{posOK:posOK,cnOK:cnOK,raw:raw});
+ showAns(sc,{posOK:posOK,cnOK:cnOK,raw:raw,pos:sel.length?sel:P.pos});
 }
 function rec(score){
  if(!cur)return;
@@ -2172,6 +2183,21 @@ function bind(){
  $('w-noknow').onclick=function(){rec(0);};
  $('w-skip').onclick=function(){pi=(pi+1)%Math.max(1,pool.length);S.cur=pi;save();paintWord();};
  $('w-skip2').onclick=function(){pi=(pi+1)%Math.max(1,pool.length);S.cur=pi;save();paintWord();};
+ var pball=$('w-pos-pick').querySelectorAll('button');
+ for(var pq=0;pq<pball.length;pq++)pball[pq].style.setProperty('transition','none','important');
+ $('w-pos-pick').onclick=function(e){
+  var t=e.target.closest('button[data-p]');if(!t)return;
+  var was=t.classList.contains('on');
+  var all=this.querySelectorAll('button');
+  for(var z=0;z<all.length;z++){all[z].classList.remove('on');all[z].style.removeProperty('background-color');all[z].style.removeProperty('color');}
+  if(!was){
+   t.classList.add('on');
+   var nt=document.documentElement.classList.contains('night');
+   t.style.setProperty('background-color',nt?'#2f7d63':'#173f40','important');
+   t.style.setProperty('color','#fff','important');
+  }
+  if($('w-in'))$('w-in').focus();
+ };
  $('w-check').onclick=doCheck;
  $('w-shuffle').onclick=function(){
   for(var k=pool.length-1;k>0;k--){var q=Math.floor(Math.random()*(k+1));var tmp=pool[k];pool[k]=pool[q];pool[q]=tmp;}
