@@ -913,7 +913,7 @@ html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
  <div class="d-src" id="d-src"></div>
  <p class="d-cn" id="d-cn"></p>
  <textarea id="d-in" spellcheck="false" placeholder="在这里写英文；不会的词先用简单词绕过去。"></textarea>
- <div class="d-bar"><span id="d-wc">0 词</span><div class="d-btns"><button class="secondary" id="d-skip" type="button">换一句</button><button class="primary" id="d-reveal" type="button">看答案</button></div></div>
+ <div class="d-bar"><span id="d-wc">0 词</span><div class="d-btns"><button class="secondary" id="d-prev" type="button" title="回到上一句（Ctrl+←）">上一句</button><button class="secondary" id="d-skip" type="button" title="跳过，去下一句（Ctrl+→）">换一句</button><button class="primary" id="d-reveal" type="button">看答案</button></div></div>
  <div id="d-ans" class="d-ans" hidden>
   <div class="d-anslab">参考译文</div>
   <p class="d-ref" id="d-ref"></p>
@@ -1692,6 +1692,13 @@ function goNext(){
  S.cur=(curIdx()+1)%p.length;
  paintSentence();
 }
+function goPrev(){
+ var p=pool(); if(!p.length)return;
+ var i=curIdx();
+ var j=(i-1+p.length)%p.length;
+ S.cur=j;
+ paintSentence();
+}
 function itemHtml(it,withTag){
  var idx=findIdx(it.id), q=idx>-1?pool()[idx]:null;
  var cn=q?q.cn:'（原句未在题库中找到）';
@@ -1762,6 +1769,13 @@ function bind(){
  }
  if($('d-reveal'))$('d-reveal').onclick=reveal;
  if($('d-skip'))$('d-skip').onclick=goNext;
+ if($('d-prev'))$('d-prev').onclick=goPrev;
+ document.addEventListener('keydown',function(e){
+  var v=document.getElementById('view-daily');
+  if(!v||v.hidden)return;
+  if((e.ctrlKey||e.metaKey)&&e.key==='ArrowLeft'){e.preventDefault();goPrev()}
+  if((e.ctrlKey||e.metaKey)&&e.key==='ArrowRight'){e.preventDefault();goNext()}
+ });
  var ev=document.querySelector('#view-daily .d-eval');
  if(ev)ev.addEventListener('click',function(e){var b=e.target.closest('button[data-s]');if(!b)return;record(+b.dataset.s)});
  var lists=[$('d-today'),$('d-weak')];
