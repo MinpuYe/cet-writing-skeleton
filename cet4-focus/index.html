@@ -845,6 +845,7 @@ html.night .exam-state.no{background:#2a2318;color:#d3ac74}
 #view-words .w-idxnav button:hover{border-color:var(--teal);color:var(--teal)}
 html.night #view-words .w-idxnav button{background:#1b211c;border-color:#3a443c;color:#c8d3c9}
 #view-words .w-nextdue{color:var(--teal);font-weight:600}
+#view-words .w-duerow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 10px}
 #view-words .w-duebtn{border:1px solid #d5ddd2;background:#fffdf8;color:#7c877a;border-radius:8px;padding:6px 10px;font-size:12.5px;cursor:pointer;white-space:nowrap;flex:none}
 #view-words .w-duebtn.on{background:#173f40;border-color:#173f40;color:#fff}
 html.night #view-words .w-duebtn{background:#1b211c;border-color:#3a443c;color:#c8d3c9}
@@ -1335,7 +1336,8 @@ html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,
 </div>
 
 <div class="w-card">
- <div class="w-cardtop"><span class="w-eyebrow">错词复习</span><span class="w-idxnav"><span class="w-idx" id="w-weak-n"></span><button class="w-duebtn" id="w-due" type="button">只练到期的</button></span></div>
+ <div class="w-cardtop"><span class="w-eyebrow">错词复习</span></div>
+ <div class="w-duerow"><span class="w-idx" id="w-weak-n"></span><button class="w-duebtn" id="w-due" type="button">只练到期的</button></div>
  <p class="w-rhythm" id="w-rhythm">间隔节奏：答错 → 今天稍后再过一遍 → 答对第 1 次隔 1 天 → 第 2 次隔 2 天 → 第 3 次 4 天 → 第 4 次 7 天 → 第 5 次 15 天 → 第 6 次 30 天 → 之后 60 天。半对退到 1 天，答错清零重来。</p>
  <div id="w-weak" class="w-list"></div>
 </div>
