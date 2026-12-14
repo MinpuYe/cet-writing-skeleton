@@ -191,6 +191,21 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
 #view-daily .d-tag.s0{background:#f8e7e3;color:#a2412f;border:1px solid #e6c3ba}
 #view-daily .d-empty{font-size:13.5px;color:var(--muted);line-height:1.8;padding:6px 0}
 #view-daily .d-backup .d-btns{margin-top:4px}
+#view-daily .d-sum{font-size:14px;color:var(--muted);line-height:1.8;margin:0 0 9px}
+#view-daily .d-sum b{color:var(--teal);font-weight:600}
+#view-daily .d-chg{width:100%;border-collapse:collapse;font-size:15px}
+#view-daily .d-chg th{font-size:12.5px;letter-spacing:.06em;color:var(--muted);font-weight:400;text-align:left;padding:0 10px 6px;border-bottom:1px solid var(--line)}
+#view-daily .d-chg td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+#view-daily .d-chg td.d-a{font-family:"Times New Roman",serif;font-size:19px;width:32%}
+#view-daily .d-chg td.d-b{font-family:"Times New Roman",serif;font-size:19px;color:#1f4b3f;width:32%}
+#view-daily .d-chg td.d-h{font-size:13px;color:var(--muted);width:36%}
+#view-daily .d-chg s{text-decoration:line-through;color:#b2483a;background:#f7e7e4;border-radius:3px;padding:0 3px}
+#view-daily .d-chg b{font-weight:400}
+#view-daily .d-gap{font-style:normal;font-family:"Microsoft YaHei",sans-serif;font-size:12.5px;color:#9aa28f}
+#view-daily .d-more{font-size:13px;color:var(--muted);margin:9px 0 0}
+html.night #view-daily .d-chg s{background:#3d2420;color:#e59184}
+html.night #view-daily .d-chg td.d-b{color:#bfe0cb}
+html.night #view-daily .d-chg td,html.night #view-daily .d-chg th{border-color:#333b31}
 html.night #view-daily .d-cell,html.night #view-daily .d-card{background:#20261f;border-color:#333b31}
 html.night #view-daily .d-lead{color:#9aa79c}
 html.night #view-daily .d-cn{color:#e8eee7;border-left-color:#b66a23}
@@ -894,7 +909,7 @@ html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
  <div id="d-ans" class="d-ans" hidden>
   <div class="d-anslab">参考译文</div>
   <p class="d-ref" id="d-ref"></p>
-  <div class="d-anslab">逐词核对 · 蓝色＝你漏写，红色＝你多写或拼错</div>
+  <div class="d-anslab">改错清单 · 左列是你写的，右列是参考</div>
   <p class="d-diff" id="d-diff"></p>
   <div class="d-anslab">诚实自评，直接决定热力图深浅</div>
   <div class="d-eval"><button data-s="2" type="button">全对</button><button data-s="1" type="button">有错</button><button data-s="0" type="button">不会</button></div>
@@ -1534,14 +1549,104 @@ function paintSentence(){
  save();
 }
 function toks(t){return String(t||'').toLowerCase().replace(/[^a-z0-9'-]+/g,' ').split(' ').filter(function(w){return w.length})}
+function words(t){return String(t||'').split(/[^A-Za-z0-9'\-]+/).filter(function(w){return w.length})}
+function low(w){return String(w).toLowerCase()}
+function lev(a,b){
+ var n=a.length,m=b.length,i,j,d=[];
+ for(i=0;i<=n;i++){d[i]=[i]}
+ for(j=0;j<=m;j++)d[0][j]=j;
+ for(i=1;i<=n;i++)for(j=1;j<=m;j++){
+  d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a.charAt(i-1)===b.charAt(j-1)?0:1));
+ }
+ return d[n][m];
+}
+var ART={the:1,a:1,an:1,this:1,these:1,those:1,its:1,their:1};
+var PREP={of:1,for:1,in:1,on:1,at:1,to:1,with:1,by:1,from:1,about:1,as:1,into:1,over:1};
+function alignOps(A,B){
+ var n=A.length,m=B.length,i,j,t=[];
+ for(i=0;i<=n;i++){t[i]=[];for(j=0;j<=m;j++)t[i][j]=0}
+ for(i=n-1;i>=0;i--)for(j=m-1;j>=0;j--){
+  t[i][j]=low(A[i])===low(B[j])?t[i+1][j+1]+1:Math.max(t[i+1][j],t[i][j+1]);
+ }
+ var ops=[],x=0,y=0;
+ while(x<n&&y<m){
+  if(low(A[x])===low(B[y])){ops.push({t:'eq',a:A[x]});x++;y++}
+  else if(t[x+1][y]>=t[x][y+1]){ops.push({t:'del',a:A[x]});x++}
+  else {ops.push({t:'ins',b:B[y]});y++}
+ }
+ while(x<n){ops.push({t:'del',a:A[x]});x++}
+ while(y<m){ops.push({t:'ins',b:B[y]});y++}
+ return ops;
+}
+function changes(ops){
+ var out=[],i=0,pos=0;
+ while(i<ops.length){
+  if(ops[i].t==='eq'){i++;pos++;continue}
+  var block=[];
+  while(i<ops.length&&ops[i].t!=='eq'){
+   block.push({t:ops[i].t,w:ops[i].t==='del'?ops[i].a:ops[i].b,p:pos});
+   i++;pos++;
+  }
+  out=out.concat(pairUp(block));
+ }
+ return out;
+}
+function isFunc(w){var x=low(w);return !!(ART[x]||PREP[x])}
+function pairUp(block){
+ var dels=[],inss=[],usedIn={},doneDel={},rows=[];
+ block.forEach(function(o){(o.t==='del'?dels:inss).push(o)});
+ dels.forEach(function(d){
+  var best=-1,bd=99;
+  inss.forEach(function(s,j){
+   if(usedIn[j])return;
+   var v=lev(low(d.w),low(s.w));
+   if(v<bd){bd=v;best=j}
+  });
+  if(best>-1&&bd<=2){usedIn[best]=1;doneDel[d.p]=1;rows.push({a:d.w,b:inss[best].w,p:Math.min(d.p,inss[best].p)})}
+ });
+ dels.forEach(function(d){
+  if(doneDel[d.p])return;
+  for(var j=0;j<inss.length;j++){
+   if(usedIn[j]||isFunc(inss[j].w))continue;
+   usedIn[j]=1;doneDel[d.p]=1;rows.push({a:d.w,b:inss[j].w,p:Math.min(d.p,inss[j].p)});
+   break;
+  }
+ });
+ dels.forEach(function(d){if(!doneDel[d.p])rows.push({a:d.w,b:'',p:d.p})});
+ inss.forEach(function(s,j){if(!usedIn[j])rows.push({a:'',b:s.w,p:s.p})});
+ rows.sort(function(x,y){return x.p-y.p});
+ return rows;
+}
+function hintOf(a,b){
+ if(!b)return '多余，删掉';
+ if(!a){
+  var w=low(b);
+  if(ART[w])return '漏冠词或限定词，不能省';
+  if(PREP[w])return '漏介词，固定搭配要补';
+  return '漏写';
+ }
+ var x=low(a),y=low(b);
+ if(x===y)return '大小写或写法';
+ if(x.charAt(0)===y.charAt(0)&&Math.abs(x.length-y.length)<=2&&lev(x,y)<=2)return '拼写有误';
+ if(ART[x]||ART[y])return '冠词或限定词用错';
+ if(PREP[x]||PREP[y])return '介词搭配不对';
+ return '用词不同';
+}
 function diff(mine,ref){
- var a=toks(mine), b=toks(ref), c1={}, c2={};
- b.forEach(function(w){c1[w]=(c1[w]||0)+1});
- var l1=a.map(function(w){if(c1[w]){c1[w]--;return esc(w)}return '<s>'+esc(w)+'</s>'}).join(' ');
- a.forEach(function(w){c2[w]=(c2[w]||0)+1});
- var l2=b.map(function(w){if(c2[w]){c2[w]--;return esc(w)}return '<b>'+esc(w)+'</b>'}).join(' ');
- return '<u style="text-decoration:none;color:#6c7875;font-size:12px">你写的</u><br>'+(l1||'<s>（空白）</s>')+
-        '<br><u style="text-decoration:none;color:#6c7875;font-size:12px">参考</u><br>'+(l2||'');
+ var A=words(mine), B=words(ref);
+ var ops=alignOps(A,B);
+ var same=ops.filter(function(o){return o.t==='eq'}).length;
+ var ch=changes(ops);
+ if(!A.length)return '<div class="d-sum">还没写英文。先写一句，再点「看答案」。</div>';
+ if(!ch.length)return '<div class="d-sum"><b>零差异</b> · 你写 '+A.length+' 词，参考 '+B.length+' 词，逐词对应正确。</div>';
+ var rows=ch.slice(0,10).map(function(c){
+  var l=c.a?'<s>'+esc(c.a)+'</s>':'<i class="d-gap">（这里漏了）</i>';
+  var r=c.b?esc(c.b):'<i class="d-gap">（删掉）</i>';
+  return '<tr><td class="d-a">'+l+'</td><td class="d-b">'+r+'</td><td class="d-h">'+hintOf(c.a,c.b)+'</td></tr>';
+ }).join('');
+ var more=ch.length>10?('<p class="d-more">还有 '+(ch.length-10)+' 处未列出：先把句子结构对齐，再逐词抠。</p>'):'';
+ return '<div class="d-sum">你写 <b>'+A.length+'</b> 词，参考 <b>'+B.length+'</b> 词；<b>'+same+'</b> 处一致，<b>'+ch.length+'</b> 处要改。</div>'+
+  '<table class="d-chg"><thead><tr><th>你写的</th><th>参考</th><th>提示</th></tr></thead><tbody>'+rows+'</tbody></table>'+more;
 }
 function reveal(){
  var p=pool(), i=curIdx(); if(i<0)return;
