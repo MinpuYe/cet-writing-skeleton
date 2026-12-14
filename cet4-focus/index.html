@@ -767,31 +767,48 @@ html.night .stat-row b{color:#a9cabb}
 .big-num{font-family:Georgia,serif;font-size:42px;color:var(--teal);margin:0;line-height:1.1}
 html.night .big-num{color:#a9cabb}
 .rule-list{margin:0;padding-left:18px;font-size:14px;line-height:1.95;color:var(--muted)}
-.ring-card{margin-top:13px;border:1px solid var(--line);border-radius:13px;background:var(--paper);padding:15px 17px 13px}
-.ring-head{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted);margin-bottom:4px}
+.ring-card{position:relative;overflow:hidden;margin-top:13px;border:1px solid #1e4438;border-radius:14px;padding:15px 17px 14px;background:radial-gradient(125% 105% at 50% -12%,#12352a 0%,#0b1713 52%,#070e0b 100%);box-shadow:0 0 0 1px rgba(47,255,170,.06),0 16px 34px rgba(0,0,0,.20),inset 0 0 46px rgba(47,255,170,.05)}
+.ring-card:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(47,255,170,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(47,255,170,.055) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:radial-gradient(86% 76% at 50% 26%,#000,transparent 86%);mask-image:radial-gradient(86% 76% at 50% 26%,#000,transparent 86%);pointer-events:none}
+.ring-card>*{position:relative;z-index:1}
+.ring-head{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#7fae9e;margin-bottom:4px}
+.ring-head span:first-child{letter-spacing:.16em;color:#8fe6c4;text-transform:uppercase}
 .ring-wrap{display:flex;align-items:center;gap:10px}
 #ring-svg{width:186px;height:186px;flex:none;overflow:visible}
 #ring-svg circle{fill:none;stroke-linecap:round;transform:rotate(-90deg);transform-origin:120px 120px}
-.ring-track{stroke:rgba(23,63,64,.13)}
-.tg-cet4{stroke:rgba(31,125,92,.17)}.tg-cet6{stroke:rgba(47,123,166,.17)}.tg-ky{stroke:rgba(192,122,36,.17)}.tg-ielts{stroke:rgba(107,95,168,.17)}
-html.night .tg-cet4{stroke:rgba(111,211,166,.20)}html.night .tg-cet6{stroke:rgba(121,182,216,.20)}html.night .tg-ky{stroke:rgba(224,165,94,.20)}html.night .tg-ielts{stroke:rgba(169,158,224,.20)}
+.ring-track{stroke:rgba(160,255,220,.10)}
+.tg-cet4{stroke:rgba(59,255,176,.22)}.tg-cet6{stroke:rgba(79,200,255,.22)}.tg-ky{stroke:rgba(255,182,77,.22)}.tg-ielts{stroke:rgba(180,131,255,.22)}
 .ring-fill{transition:stroke-dasharray .95s cubic-bezier(.22,1,.36,1)}
+.rg-cet4{stroke:#3bffb0;filter:drop-shadow(0 0 5px rgba(59,255,176,.95))}
+.rg-cet6{stroke:#4fc8ff;filter:drop-shadow(0 0 5px rgba(79,200,255,.95))}
+.rg-ky{stroke:#ffb64d;filter:drop-shadow(0 0 5px rgba(255,182,77,.95))}
+.rg-ielts{stroke:#b483ff;filter:drop-shadow(0 0 5px rgba(180,131,255,.95))}
 .ring-dot{opacity:0;transition:opacity .3s}
-.rd-cet4{fill:#1f7d5c}.rd-cet6{fill:#2f7ba6}.rd-ky{fill:#c07a24}.rd-ielts{fill:#6b5fa8}
-html.night .rd-cet4{fill:#6fd3a6}html.night .rd-cet6{fill:#79b6d8}html.night .rd-ky{fill:#e0a55e}html.night .rd-ielts{fill:#a99ee0}
-.rg-cet4{stroke:#1f7d5c}.rg-cet6{stroke:#2f7ba6}.rg-ky{stroke:#c07a24}.rg-ielts{stroke:#6b5fa8}
-html.night .rg-cet4{stroke:#6fd3a6}html.night .rg-cet6{stroke:#79b6d8}html.night .rg-ky{stroke:#e0a55e}html.night .rg-ielts{stroke:#a99ee0}
-#ring-total{font-family:Georgia,serif;font-size:34px;font-weight:600;fill:var(--teal)}
-html.night #ring-total{fill:#a9cabb}
-.ring-sub{font-size:10px;fill:var(--muted);letter-spacing:.06em}
-.ring-legend{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:11.5px;color:var(--muted);min-width:0}
+.rd-cet4{fill:#a8ffd8;filter:drop-shadow(0 0 6px rgba(59,255,176,1))}
+.rd-cet6{fill:#bdefff;filter:drop-shadow(0 0 6px rgba(79,200,255,1))}
+.rd-ky{fill:#ffd9a3;filter:drop-shadow(0 0 6px rgba(255,182,77,1))}
+.rd-ielts{fill:#dcc4ff;filter:drop-shadow(0 0 6px rgba(180,131,255,1))}
+#ring-total{font-family:Georgia,serif;font-size:34px;font-weight:600;fill:#f2fffa;filter:drop-shadow(0 0 9px rgba(59,255,176,.6))}
+.ring-sub{font-size:10px;fill:#8fbfae;letter-spacing:.06em}
+.ring-legend{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:11.5px;color:#95bdae;min-width:0}
 .ring-legend li{display:grid;grid-template-columns:7px minmax(0,1fr) auto;gap:7px;align-items:center}
 .ring-legend i{width:7px;height:7px;border-radius:50%;display:block}
-.ring-legend .sw-cet4{background:#1f7d5c}.ring-legend .sw-cet6{background:#2f7ba6}.ring-legend .sw-ky{background:#c07a24}.ring-legend .sw-ielts{background:#6b5fa8}
-html.night .ring-legend .sw-cet4{background:#6fd3a6}html.night .ring-legend .sw-cet6{background:#79b6d8}html.night .ring-legend .sw-ky{background:#e0a55e}html.night .ring-legend .sw-ielts{background:#a99ee0}
-.ring-legend b{font-family:Georgia,serif;font-size:12.5px;font-weight:600;color:var(--ink);white-space:nowrap}
-html.night .ring-legend b{color:#d8d3c3}
+.ring-legend .sw-cet4{background:#3bffb0;box-shadow:0 0 7px rgba(59,255,176,.9)}
+.ring-legend .sw-cet6{background:#4fc8ff;box-shadow:0 0 7px rgba(79,200,255,.9)}
+.ring-legend .sw-ky{background:#ffb64d;box-shadow:0 0 7px rgba(255,182,77,.9)}
+.ring-legend .sw-ielts{background:#b483ff;box-shadow:0 0 7px rgba(180,131,255,.9)}
+.ring-legend b{font-family:Georgia,serif;font-size:12.5px;font-weight:600;color:#eafff6;white-space:nowrap}
+.ring-heat{margin-top:12px;padding-top:12px;border-top:1px solid rgba(160,255,220,.12)}
+.ring-heat .hheat{justify-content:space-between}
+.rh-head{display:flex;justify-content:space-between;gap:8px;font-size:10.5px;color:#7fae9e;margin-bottom:9px;letter-spacing:.04em}
+.ring-card .hheat i{background:#16221d}
+.ring-card .hheat i.h1{background:#2b6f57}
+.ring-card .hheat i.h2{background:#3f9f76}
+.ring-card .hheat i.h3{background:#5fe0a3;box-shadow:0 0 6px rgba(95,224,163,.6)}
+.ring-card .hheat i.h4{background:#a2ffcf;box-shadow:0 0 10px rgba(162,255,207,.85)}
+.ring-card .hheat i.today{outline:2px solid #ffb64d;outline-offset:1px}
+html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,.10),0 18px 38px rgba(0,0,0,.50),inset 0 0 50px rgba(47,255,170,.07)}
 @media(max-width:560px){.ring-wrap{flex-direction:column;align-items:flex-start}.ring-legend{grid-template-columns:1fr 1fr;width:100%;display:grid}}
+.panel-row.single{grid-template-columns:1fr}
 
 @media(max-width:1080px){.hero1{grid-template-columns:1fr}.mod-grid,.panel-row{grid-template-columns:1fr}.step-row{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.step-row{grid-template-columns:1fr}.stat4{grid-template-columns:1fr 1fr}}
@@ -833,6 +850,10 @@ html.night .ring-legend b{color:#d8d3c3}
         <svg id="ring-svg" viewBox="0 0 240 240" role="img" aria-label="四级、六级、考研、雅思掌握进度"></svg>
         <ul class="ring-legend" id="ring-legend"></ul>
       </div>
+      <div class="ring-heat">
+        <div class="rh-head"><span>最近 20 周</span><span id="h-heat-note">词数 + 句数</span></div>
+        <div id="h-heat" class="hheat"></div>
+      </div>
     </div>
     <button class="btn-line wide" id="h-continue" data-go="words">继续上次那个词</button>
   </div>
@@ -846,12 +867,11 @@ html.night .ring-legend b{color:#d8d3c3}
 </div>
 
 <div class="panel-row">
-  <div class="panel"><h2>练习热力图</h2><div id="h-heat" class="hheat"></div><p class="panel-note" id="h-heat-note">每格 = 当天词数 + 句数，四档 1–9 / 10–29 / 30–59 / 60+；今天那格有橙框。</p></div>
   <div class="panel"><h2>今天最该做的两件事</h2><ol class="do-list"><li><b>单词 20 个</b>：测试态下，英文看一眼能立刻说出中文与词性，才算过。</li><li><b>翻译 1 句</b>：写完对着参考逐词核，错了进错句本，第二天重练。</li></ol><p class="panel-note">别用四选一刷词，那只是熟悉感，不是记住。</p></div>
-</div>
-<div class="panel-row">
-  <div class="panel"><h2>单项练习</h2><div class="quick-links"><button data-go="today">今天先背</button><button data-go="build">选素材套用</button><button data-go="library">真题与模板</button><button data-go="practice">默写练习</button></div><p class="panel-note">写作区把它们串成一条线；这里按单项直进。</p></div>
   <div class="panel"><h2>能量怎么算</h2><ul class="rule-list"><li>内圈到外圈：四级 → 六级 → 考研 → 雅思。</li><li>只统计测试态判「全对」的词，一个词算一次。</li><li>同一个词属多个考试，几圈都会各加一点。</li><li>每日一句走另一套记录，不占这四个圈。</li></ul></div>
+</div>
+<div class="panel-row single">
+  <div class="panel"><h2>单项练习</h2><div class="quick-links"><button data-go="today">今天先背</button><button data-go="build">选素材套用</button><button data-go="library">真题与模板</button><button data-go="practice">默写练习</button></div><p class="panel-note">写作区把它们串成一条线；这里按单项直进。</p></div>
 </div>
 </section>
 
