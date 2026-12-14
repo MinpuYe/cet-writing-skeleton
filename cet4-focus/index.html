@@ -837,6 +837,20 @@ html.night .exam-table th,html.night .exam-table td{border-color:#243029}
 html.night .exam-tip{color:#9aa89b}
 html.night .exam-state.ok{background:#1b3327;color:#8ed3a4}
 html.night .exam-state.no{background:#2a2318;color:#d3ac74}
+#view-words .w-cardtop{flex-wrap:nowrap}
+#view-words .w-idxnav{display:inline-flex;align-items:center;gap:7px;flex:none;white-space:nowrap}
+#view-words .w-idxnav .w-idx{white-space:nowrap}
+#view-words .w-eyebrow{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#view-words .w-idxnav button{width:32px;height:32px;padding:0;border:1px solid #d6ddce;background:#fffdf8;border-radius:8px;font-family:Georgia,serif;font-size:18px;line-height:1;color:#3f4a3d;cursor:pointer}
+#view-words .w-idxnav button:hover{border-color:var(--teal);color:var(--teal)}
+html.night #view-words .w-idxnav button{background:#1b211c;border-color:#3a443c;color:#c8d3c9}
+#view-words .w-nextdue{color:var(--teal);font-weight:600}
+#view-words .w-duebtn{border:1px solid #d5ddd2;background:#fffdf8;color:#7c877a;border-radius:8px;padding:6px 10px;font-size:12.5px;cursor:pointer;white-space:nowrap;flex:none}
+#view-words .w-duebtn.on{background:#173f40;border-color:#173f40;color:#fff}
+html.night #view-words .w-duebtn{background:#1b211c;border-color:#3a443c;color:#c8d3c9}
+html.night #view-words .w-duebtn.on{background:#2f7d63;border-color:#2f7d63;color:#fff}
+#view-words .w-rhythm{font-size:12.5px;color:var(--muted);line-height:1.7;margin:0 0 10px;padding:8px 10px;border-left:2px solid var(--teal);background:rgba(31,105,80,.04)}
+html.night #view-words .w-rhythm{background:rgba(47,125,99,.08)}
 .w-pos-pick.need{outline:2px solid #c0532a;outline-offset:3px;border-radius:8px;animation:wNeed .35s 2}
 @keyframes wNeed{0%,100%{outline-color:#c0532a}50%{outline-color:transparent}}
 
@@ -1291,7 +1305,7 @@ html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,
 </div>
 
 <div class="w-card">
- <div class="w-cardtop"><span class="w-eyebrow">一个一个过</span><span class="w-idx" id="w-pos-idx">0 / 0</span></div>
+ <div class="w-cardtop"><span class="w-eyebrow">一个一个过</span><span class="w-idxnav"><button id="w-prev" type="button" title="上一个（不计分）" aria-label="上一个">&#8249;</button><span class="w-idx" id="w-pos-idx">0 / 0</span><button id="w-next" type="button" title="下一个（不计分）" aria-label="下一个">&#8250;</button></span></div>
  <div class="w-bar2">
   <div class="w-seg" id="w-mode"><button data-m="study" class="on" type="button">学习</button><button data-m="test" type="button">测试</button></div>
   <button class="w-mini" id="w-shuffle" type="button" title="把当前范围的词打乱顺序">打乱</button>
@@ -1321,7 +1335,8 @@ html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,
 </div>
 
 <div class="w-card">
- <div class="w-cardtop"><span class="w-eyebrow">待复习 · 点一下重练</span><span class="w-idx" id="w-weak-n"></span></div>
+ <div class="w-cardtop"><span class="w-eyebrow">错词复习</span><span class="w-idxnav"><span class="w-idx" id="w-weak-n"></span><button class="w-duebtn" id="w-due" type="button">只练到期的</button></span></div>
+ <p class="w-rhythm" id="w-rhythm">间隔节奏：答错 → 今天稍后再过一遍 → 答对第 1 次隔 1 天 → 第 2 次隔 2 天 → 第 3 次 4 天 → 第 4 次 7 天 → 第 5 次 15 天 → 第 6 次 30 天 → 之后 60 天。半对退到 1 天，答错清零重来。</p>
  <div id="w-weak" class="w-list"></div>
 </div>
 
@@ -2279,11 +2294,31 @@ if((location.hash||'').slice(1)==='daily')window.dInit();
 var KEY='wd_v1',MIR='wd_v1_mirror';
 function $(id){return document.getElementById(id);}
 var ALL=(window.WD||[]).slice();
-var S={days:{},know:{},weak:{},cur:0,scope:'all',mode:'test'};
+var S={days:{},know:{},weak:{},rev:{},cur:0,scope:'all',mode:'test'};
 var pool=[],pi=0,cur=null,bound=false,ansScore=null;
 
 function pad(n){return('0'+n).slice(-2);}
 function dkey(d){var x=d||new Date();return x.getFullYear()+'-'+pad(x.getMonth()+1)+'-'+pad(x.getDate());}
+var IV=[1,2,4,7,15,30,60];
+var dueMode=false;
+function addDays(n){var x=new Date();x.setHours(0,0,0,0);x.setDate(x.getDate()+n);return dkey(x);}
+function diffDays(d){if(!d)return 1;var a=new Date(d+'T00:00:00'),b=new Date();b.setHours(0,0,0,0);return Math.round((a-b)/86400000);}
+function isDue(w){var r=S.rev[w];if(!r)return false;return (r.due||'')<=dkey();}
+function dueList(){return Object.keys(S.rev).filter(isDue);}
+function dueCount(){return dueList().length;}
+function sched(w,score){
+ var r=S.rev[w]||{n:0,due:dkey()};
+ if(score===2){r.n=(r.n||0)+1;r.due=addDays(IV[Math.min(r.n-1,IV.length-1)]);}
+ else if(score===1){r.n=1;r.due=addDays(1);}
+ else {r.n=0;r.due=dkey();}
+ S.rev[w]=r;
+}
+function dueText(w,score){
+ var n=(S.rev[w]&&S.rev[w].n)||0;
+ if(score===2){return '下次复习：'+IV[Math.min(n,IV.length-1)]+' 天后（答对第 '+(n+1)+' 次）';}
+ if(score===1){return '下次复习：明天（半对退回 1 天）';}
+ return '下次复习：今天稍后再过一遍';
+}
 function today(){var k=dkey();if(!S.days[k])S.days[k]={s:0,t:0,r:0};return S.days[k];}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];});}
 function load(){
@@ -2294,6 +2329,7 @@ function load(){
   if(o.days&&typeof o.days==='object')S.days=o.days;
   if(o.know&&typeof o.know==='object')S.know=o.know;
   if(o.weak&&typeof o.weak==='object')S.weak=o.weak;
+  if(o.rev&&typeof o.rev==='object')S.rev=o.rev;
   if(typeof o.cur==='number')S.cur=o.cur;
   if(o.scope)S.scope=o.scope;
   if(o.mode)S.mode=o.mode;
@@ -2302,7 +2338,16 @@ function load(){
 }
 function save(){try{var s=JSON.stringify(S);localStorage.setItem(KEY,s);localStorage.setItem(MIR,s);}catch(e){}}
 function poolFor(g){return ALL.filter(function(x){return g==='all'||(' '+x.g+' ').indexOf(' '+g+' ')>=0;});}
-function buildPool(){pool=poolFor(S.scope);if(!pool.length)pool=ALL.slice();pi=Math.min(Math.max(0,S.cur|0),pool.length-1);}
+function buildPool(){
+ if(dueMode){
+  var mp={};ALL.forEach(function(x){mp[x.w]=x;});
+  pool=dueList().map(function(w){return mp[w];}).filter(Boolean);
+  if(!pool.length)pool=poolFor(S.scope);
+ }else{pool=poolFor(S.scope);}
+ if(!pool.length)pool=ALL.slice();
+ pi=Math.min(Math.max(0,S.cur|0),pool.length-1);
+}
+function step(d){if(!pool.length)return;pi=(pi+d+pool.length)%pool.length;S.cur=pi;save();paintWord();}
 function total(){var n=0;Object.keys(S.days).forEach(function(k){var e=S.days[k];n+=(e.s||0)+(e.t||0);});return n;}
 function streak(){
  var n=0,x=new Date(),first=true;
@@ -2318,7 +2363,9 @@ function paintStats(){
  var d=today();
  $('w-s-s').textContent=d.s;$('w-s-t').textContent=d.t;
  $('w-s-r').textContent=d.t?Math.round(d.r/d.t*100)+'%':'—';
- $('w-s-w').textContent=Object.keys(S.weak).length;
+ $('w-s-w').textContent=dueCount();
+ var db=$('w-due');
+ if(db){var dc=dueCount();db.textContent=dueMode?'回到全部词':('只练到期的'+(dc?'（'+dc+'）':''));db.classList.toggle('on',dueMode);}
  $('w-streak').textContent=streak();
 }
 function paintHeat(){
@@ -2342,14 +2389,19 @@ function paintHeat(){
 }
 function paintWeak(){
  var host=$('w-weak');if(!host)return;
- var ws=Object.keys(S.weak).sort(function(a,b){return (S.weak[b]||0)-(S.weak[a]||0);});
- $('w-weak-n').textContent=ws.length?'共 '+ws.length+' 词':'';
- if(!ws.length){host.innerHTML='<div class="w-empty">还没有待复习的词。测试里判「半对 / 错」或学习里点「不认识」，都会自动收进来。</div>';return;}
  var map={};ALL.forEach(function(x){map[x.w]=x;});
- host.innerHTML=ws.slice(0,8).map(function(w){
-  var o=map[w]||{w:w,t:''};
-  return '<div class="w-item"><p>'+esc(o.w)+'<em>'+esc(o.t||'')+'</em></p><button data-w="'+esc(w)+'" type="button">重练 ×'+(S.weak[w]||0)+'</button></div>';
- }).join('')+(ws.length>8?'<p class="w-empty">共 '+ws.length+' 词，先显示前 8 个。</p>':'');
+ var all=Object.keys(S.rev);
+ var due=all.filter(isDue),soon=all.filter(function(w){return !isDue(w);});
+ due.sort(function(a,b){return (S.rev[a].due||'')<(S.rev[b].due||'')?-1:1;});
+ soon.sort(function(a,b){return (S.rev[a].due||'')<(S.rev[b].due||'')?-1:1;});
+ $('w-weak-n').textContent=all.length?('到期 '+due.length+' · 排队 '+soon.length):'';
+ if(!all.length){host.innerHTML='<div class="w-empty">还没有错词。测试里判「半对 / 错」或学习里点「不认识」，就会按间隔节奏排进复习队列。</div>';return;}
+ host.innerHTML=due.concat(soon).slice(0,10).map(function(w){
+  var o=map[w]||{w:w,t:''},r=S.rev[w]||{};
+  var dd=diffDays(r.due),tag=isDue(w)?'今天到期':('还有 '+dd+' 天');
+  if(!isDue(w)&&(!r.due||dd<1))tag='明天';
+  return '<div class="w-item"><p>'+esc(o.w)+'<em>'+esc(o.t||'')+' · 已过 '+(r.n||0)+' 轮，'+tag+'</em></p><button data-w="'+esc(w)+'" type="button" class="'+(isDue(w)?'':'w-sec')+'">'+(isDue(w)?'现在重练':'排队')+'</button></div>';
+ }).join('')+(all.length>10?'<p class="w-empty">共 '+all.length+' 词，先显示前 10 个（到期的在前）。</p>':'');
 }
 function paintWord(){
  cur=pool[pi]||null;
@@ -2442,6 +2494,8 @@ function doCheck(){
  var sc=(posOK&&cnOK)?2:((posOK||cnOK)?1:0);
  showAns(sc,{posOK:posOK,cnOK:cnOK,raw:raw,pos:sel.length?sel:P.pos});
  ansScore=sc;
+ var vt=$('w-verdict');
+ if(vt){vt.innerHTML+='<br><span class="w-nextdue">'+dueText(cur.w,sc)+'</span>';}
  var cb=$('w-check');if(cb)cb.textContent='下一个 →';
  if(el)el.disabled=true;
  var ab=$('w-ans');if(ab)ab.scrollIntoView({block:'nearest'});
@@ -2457,6 +2511,7 @@ function rec(score){
  }
  if(score===0||score===1){S.weak[w]=(S.weak[w]||0)+1;}
  else if(score===2){S.know[w]=1;delete S.weak[w];}
+ sched(w,score);
  save();paintStats();paintHeat();paintWeak();
  pi=(pi+1)%Math.max(1,pool.length);S.cur=pi;save();paintWord();
 }
@@ -2495,6 +2550,7 @@ function importJson(file){
    });
    if(o.know)Object.keys(o.know).forEach(function(k){S.know[k]=o.know[k];});
    if(o.weak)Object.keys(o.weak).forEach(function(k){S.weak[k]=Math.max(o.weak[k]||0,S.weak[k]||0);});
+   if(o.rev)Object.keys(o.rev).forEach(function(k){S.rev[k]=o.rev[k];});
    save();paintAll();alert('导入完成，记录已合并（取较大的那份）。');
   }catch(e){alert('这个文件读不出来，确认是本站「导出 JSON」得到的文件。');}
  };
@@ -2534,6 +2590,9 @@ function bind(){
   if($('w-in'))$('w-in').focus();
  };
  $('w-check').onclick=doCheck;
+ if($('w-prev'))$('w-prev').onclick=function(){step(-1);};
+ if($('w-next'))$('w-next').onclick=function(){step(1);};
+ if($('w-due'))$('w-due').onclick=function(){dueMode=!dueMode;S.cur=0;buildPool();save();paintWord();paintStats();paintWeak();};
  $('w-shuffle').onclick=function(){
   for(var k=pool.length-1;k>0;k--){var q=Math.floor(Math.random()*(k+1));var tmp=pool[k];pool[k]=pool[q];pool[q]=tmp;}
   pi=0;S.cur=0;save();paintWord();
