@@ -203,6 +203,14 @@ html.night #view-translate{--soft:#1d2621;--soft2:#2a2419}
 #view-daily .d-chg b{font-weight:400}
 #view-daily .d-gap{font-style:normal;font-family:"Microsoft YaHei",sans-serif;font-size:12.5px;color:#9aa28f}
 #view-daily .d-more{font-size:13px;color:var(--muted);margin:9px 0 0}
+#view-daily .d-mark{font-family:"Times New Roman",serif;font-size:22px;line-height:2.15;background:#fbf6ea;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:12px 15px;margin:0 0 12px;overflow-wrap:break-word}
+#view-daily .d-mark s{text-decoration:line-through;color:#b2483a}
+#view-daily .d-mark ins{text-decoration:none;color:#24724a;font-weight:700;background:#e3f1e6;border-radius:3px;padding:0 4px;margin-left:1px}
+#view-daily .d-mark .d-wk{color:#202c2b}
+html.night #view-daily .d-mark{background:#2a2519}
+html.night #view-daily .d-mark s{color:#e59184}
+html.night #view-daily .d-mark ins{color:#8fd9ab;background:#1e3a28}
+html.night #view-daily .d-mark .d-wk{color:#dfe7de}
 html.night #view-daily .d-chg s{background:#3d2420;color:#e59184}
 html.night #view-daily .d-chg td.d-b{color:#bfe0cb}
 html.night #view-daily .d-chg td,html.night #view-daily .d-chg th{border-color:#333b31}
@@ -909,7 +917,7 @@ html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
  <div id="d-ans" class="d-ans" hidden>
   <div class="d-anslab">参考译文</div>
   <p class="d-ref" id="d-ref"></p>
-  <div class="d-anslab">改错清单 · 左列是你写的，右列是参考</div>
+  <div class="d-anslab">原句划改 · 划掉＝该删，绿色＝该补</div>
   <p class="d-diff" id="d-diff"></p>
   <div class="d-anslab">诚实自评，直接决定热力图深浅</div>
   <div class="d-eval"><button data-s="2" type="button">全对</button><button data-s="1" type="button">有错</button><button data-s="0" type="button">不会</button></div>
@@ -1632,20 +1640,31 @@ function hintOf(a,b){
  if(PREP[x]||PREP[y])return '介词搭配不对';
  return '用词不同';
 }
+function marked(ops){
+ var out='',i,o;
+ for(i=0;i<ops.length;i++){
+  o=ops[i];
+  if(o.t==='eq'){out+='<span class="d-wk">'+esc(o.a)+'</span> '}
+  else if(o.t==='del'){out+='<s>'+esc(o.a)+'</s> '}
+  else {out+='<ins>'+esc(o.b)+'</ins> '}
+ }
+ return out.replace(/\s+$/,'');
+}
 function diff(mine,ref){
  var A=words(mine), B=words(ref);
  var ops=alignOps(A,B);
  var same=ops.filter(function(o){return o.t==='eq'}).length;
  var ch=changes(ops);
  if(!A.length)return '<div class="d-sum">还没写英文。先写一句，再点「看答案」。</div>';
- if(!ch.length)return '<div class="d-sum"><b>零差异</b> · 你写 '+A.length+' 词，参考 '+B.length+' 词，逐词对应正确。</div>';
+ var mk='<div class="d-mark">'+marked(ops)+'</div>';
+ if(!ch.length)return mk+'<div class="d-sum"><b>零差异</b> · 你写 '+A.length+' 词，参考 '+B.length+' 词，逐词对应正确。</div>';
  var rows=ch.slice(0,10).map(function(c){
   var l=c.a?'<s>'+esc(c.a)+'</s>':'<i class="d-gap">（这里漏了）</i>';
   var r=c.b?esc(c.b):'<i class="d-gap">（删掉）</i>';
   return '<tr><td class="d-a">'+l+'</td><td class="d-b">'+r+'</td><td class="d-h">'+hintOf(c.a,c.b)+'</td></tr>';
  }).join('');
  var more=ch.length>10?('<p class="d-more">还有 '+(ch.length-10)+' 处未列出：先把句子结构对齐，再逐词抠。</p>'):'';
- return '<div class="d-sum">你写 <b>'+A.length+'</b> 词，参考 <b>'+B.length+'</b> 词；<b>'+same+'</b> 处一致，<b>'+ch.length+'</b> 处要改。</div>'+
+ return mk+'<div class="d-sum">你写 <b>'+A.length+'</b> 词，参考 <b>'+B.length+'</b> 词；<b>'+same+'</b> 处一致，<b>'+ch.length+'</b> 处要改。</div>'+
   '<table class="d-chg"><thead><tr><th>你写的</th><th>参考</th><th>提示</th></tr></thead><tbody>'+rows+'</tbody></table>'+more;
 }
 function reveal(){
