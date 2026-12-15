@@ -694,6 +694,28 @@ html.night #view-words .w-exsrc{color:#c3b492;border-color:#4a4634;background:#2
 #view-words .w-item p em{font-style:normal;color:var(--muted);font-size:12px;display:block;font-family:"Times New Roman",serif}
 #view-words .w-item button{white-space:nowrap;font-size:12.5px;border:1px solid #d5ddd2;background:var(--paper);color:var(--teal);border-radius:6px;padding:6px 10px;cursor:pointer;font-family:inherit}
 #view-words .w-empty{font-size:13.5px;color:var(--muted);line-height:1.8;padding:6px 0}
+#view-words .w-examrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 16px;padding:10px 12px;border:1px dashed #d3dccf;border-radius:10px;background:#fafbf7}
+#view-words .w-examlab{font-size:12.5px;letter-spacing:.1em;color:var(--muted)}
+#view-words .w-exam{border:1px solid #cfd8cc;background:var(--paper);color:var(--teal);border-radius:20px;padding:7px 14px;font-size:13.5px;cursor:pointer;font-family:inherit}
+#view-words .w-exam:hover{border-color:var(--teal)}
+#view-words .w-exam s{text-decoration:none;font-size:11.5px;opacity:.72;margin-left:5px;font-family:Georgia,serif}
+#view-words .w-exam:disabled{opacity:.45;cursor:default}
+#view-words .w-badge{display:inline-block;white-space:nowrap;font-size:11.5px;border-radius:4px;padding:1px 7px;font-family:"Microsoft YaHei",sans-serif}
+#view-words .w-badge.bad{background:#fbf1ee;color:#9c5a49;border:1px solid #e0bdb4}
+#view-words .w-badge.ok{background:#f0f5ec;color:#546b4c;border:1px solid #cadbc4}
+#view-words .w-duebtn:disabled{opacity:.45;cursor:default}
+html.night #view-words .w-examrow{background:#1e241e;border-color:#333b31}
+html.night #view-words .w-exam{background:#242b24;border-color:#3a443c;color:#bfe0cb}
+html.night #view-words .w-badge.bad{background:#33231f;border-color:#5a3a30;color:#e0a293}
+html.night #view-words .w-badge.ok{background:#22301f;border-color:#3c5038;color:#a9c7a0}
+@media (max-width:640px){
+ #view-words .w-examrow{gap:6px;padding:9px 10px}
+ #view-words .w-exam{padding:6px 11px;font-size:13px}
+ #view-words .w-cardtop{align-items:flex-start}
+ #view-words .w-cardtop .w-idx{font-size:12px}
+ #view-words .w-duerow{flex-wrap:wrap;gap:7px}
+ #view-words .w-item{flex-wrap:wrap;gap:8px}
+}
 html.night #view-words .w-card,html.night #view-words .w-cell,html.night #view-words .w-headr{background:#20261f;border-color:#333b31}
 html.night #view-words .w-lead{color:#9aa79c}
 html.night #view-words .w-word{color:#e8eee7}
@@ -1342,6 +1364,7 @@ html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,
  </div>
  <div class="w-scope" id="w-scope"><button data-g="all" class="on" type="button">全部<s id="w-n-all">0</s></button><button data-g="cet4" type="button">四级<s id="w-n-cet4">0</s></button><button data-g="cet6" type="button">六级<s id="w-n-cet6">0</s></button><button data-g="ky" type="button">考研<s id="w-n-ky">0</s></button><button data-g="ielts" type="button">雅思<s id="w-n-ielts">0</s></button></div>
 
+ <div class="w-examrow" id="w-examrow"><span class="w-examlab">考试</span><button class="w-exam" id="w-ex-known" type="button">所学测试<s id="w-ex-n-known">0</s></button><button class="w-exam" id="w-ex-all" type="button">总体测试<s id="w-ex-n-all2">20</s></button><button class="w-exam" id="w-ex-wrong" type="button">错题重练<s id="w-ex-n-wrong">0</s></button></div>
  <div class="w-word" id="w-word">—</div>
  <div class="w-ph" id="w-ph"></div>
 
@@ -1371,9 +1394,10 @@ html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,
  </div>
 </div>
 
-<div class="w-card">
- <div class="w-cardtop"><span class="w-eyebrow">错词复习</span></div>
- <div class="w-duerow"><span class="w-idx" id="w-weak-n"></span><button class="w-duebtn" id="w-due" type="button">只练到期的</button></div>
+<div class="w-card" id="w-wrongcard">
+ <div class="w-cardtop"><span class="w-eyebrow">错题本</span><span class="w-idx" id="w-wrong-sum">共 0 词</span></div>
+ <div class="w-duerow"><span class="w-idx" id="w-weak-n"></span><button class="w-duebtn" id="w-wrong-retry" type="button">重练未攻下</button><button class="w-duebtn" id="w-wrong-all" type="button">全部重练</button><button class="w-duebtn" id="w-due" type="button">只练到期的</button><button class="w-duebtn" id="w-wrong-clear" type="button">清空错题本</button></div>
+ <p class="w-note">写错过的词会自动记进来；之后测对了标「已攻下」，记录不删。右边按钮可以单项重练。</p>
  <p class="w-rhythm" id="w-rhythm">间隔节奏：答错 → 今天稍后再过一遍 → 答对第 1 次隔 1 天 → 第 2 次隔 2 天 → 第 3 次 4 天 → 第 4 次 7 天 → 第 5 次 15 天 → 第 6 次 30 天 → 之后 60 天。半对退到 1 天，答错清零重来。</p>
  <div id="w-weak" class="w-list"></div>
 </div>
@@ -2369,7 +2393,7 @@ if((location.hash||'').slice(1)==='daily')window.dInit();
 var KEY='wd_v1',MIR='wd_v1_mirror';
 function $(id){return document.getElementById(id);}
 var ALL=(window.WD||[]).slice();
-var S={days:{},know:{},weak:{},rev:{},cur:0,scope:'all',mode:'test',batch:null};
+var S={days:{},know:{},weak:{},rev:{},wrong:{},cur:0,scope:'all',mode:'test',batch:null,mig2:0};
 var pool=[],pi=0,cur=null,bound=false,ansScore=null;
 
 function pad(n){return('0'+n).slice(-2);}
@@ -2394,6 +2418,17 @@ function dueText(w,score){
  if(score===1){return '下次复习：明天（半对退回 1 天）';}
  return '下次复习：今天稍后再过一遍';
 }
+function wrongSet(){return (S.wrong&&typeof S.wrong==='object')?S.wrong:{};}
+function wrongKeys(){return Object.keys(wrongSet());}
+function markWrong(w){
+ var e=wrongSet()[w]||{n:0,last:'',ok:0};
+ e.n=(e.n||0)+1;e.last=dkey();e.ok=0;S.wrong[w]=e;
+ S.weak[w]=(S.weak[w]||0)+1;
+}
+function markFixed(w){
+ var e=wrongSet()[w];if(!e)return;
+ e.ok=1;e.fix=dkey();S.wrong[w]=e;
+}
 function today(){var k=dkey();if(!S.days[k])S.days[k]={s:0,t:0,r:0};return S.days[k];}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c];});}
 function load(){
@@ -2405,11 +2440,22 @@ function load(){
   if(o.know&&typeof o.know==='object')S.know=o.know;
   if(o.weak&&typeof o.weak==='object')S.weak=o.weak;
   if(o.rev&&typeof o.rev==='object')S.rev=o.rev;
+  if(o.wrong&&typeof o.wrong==='object')S.wrong=o.wrong;
+  if(o.mig2)S.mig2=o.mig2;
   if(typeof o.cur==='number')S.cur=o.cur;
   if(o.scope)S.scope=o.scope;
   if(o.mode)S.mode=o.mode;
  if(o.batch&&o.batch.list&&o.batch.list.length)S.batch=o.batch;
   if(!o.mig1){S.mode='test';S.mig1=1;try{save();}catch(e){}}
+  if(!o.mig2){
+   Object.keys(S.weak||{}).forEach(function(w){
+    var c0=S.weak[w]||0;if(!c0)return;
+    var e0=S.wrong[w]||{n:0,last:'',ok:0};
+    if((e0.n||0)<c0)e0.n=c0;
+    S.wrong[w]=e0;
+   });
+   S.mig2=1;try{save();}catch(e){}
+  }
  }catch(e){}
 }
 function save(){try{var s=JSON.stringify(S);localStorage.setItem(KEY,s);localStorage.setItem(MIR,s);}catch(e){}}
@@ -2463,21 +2509,38 @@ function paintHeat(){
  host.innerHTML=out.join('');
  $('w-heatnote').textContent='近 20 周有练习 '+cnt+' 天，累计 '+total()+' 词。今天格子有橙色边框；颜色越深当天过的词越多（1–9 / 10–29 / 30–59 / 60+）。';
 }
+function paintExamCounts(){
+ var base=poolFor(S.scope),ws=wrongSet();
+ var kn=base.filter(function(x){return !!S.know[x.w];}).length;
+ var op=base.filter(function(x){return ws[x.w]&&!ws[x.w].ok;}).length;
+ if($('w-ex-n-known'))$('w-ex-n-known').textContent=kn;
+ if($('w-ex-n-all2'))$('w-ex-n-all2').textContent=Math.min(BN,ALL.length);
+ if($('w-ex-n-wrong'))$('w-ex-n-wrong').textContent=op;
+ var eb=$('w-ex-known');if(eb)eb.disabled=!kn;
+ var wb=$('w-ex-wrong');if(wb)wb.disabled=!op;
+}
 function paintWeak(){
  var host=$('w-weak');if(!host)return;
  var map={};ALL.forEach(function(x){map[x.w]=x;});
- var all=Object.keys(S.rev);
- var due=all.filter(isDue),soon=all.filter(function(w){return !isDue(w);});
- due.sort(function(a,b){return (S.rev[a].due||'')<(S.rev[b].due||'')?-1:1;});
- soon.sort(function(a,b){return (S.rev[a].due||'')<(S.rev[b].due||'')?-1:1;});
- $('w-weak-n').textContent=all.length?('到期 '+due.length+' · 排队 '+soon.length):'';
- if(!all.length){host.innerHTML='<div class="w-empty">还没有错词。测试里判「半对 / 错」或学习里点「不认识」，就会按间隔节奏排进复习队列。</div>';return;}
- host.innerHTML=due.concat(soon).slice(0,10).map(function(w){
-  var o=map[w]||{w:w,t:''},r=S.rev[w]||{};
-  var dd=diffDays(r.due),tag=isDue(w)?'今天到期':('还有 '+dd+' 天');
-  if(!isDue(w)&&(!r.due||dd<1))tag='明天';
-  return '<div class="w-item"><p>'+esc(o.w)+'<em>'+esc(o.t||'')+' · 已过 '+(r.n||0)+' 轮，'+tag+'</em></p><button data-w="'+esc(w)+'" type="button" class="'+(isDue(w)?'':'w-sec')+'">'+(isDue(w)?'现在重练':'排队')+'</button></div>';
- }).join('')+(all.length>10?'<p class="w-empty">共 '+all.length+' 词，先显示前 10 个（到期的在前）。</p>':'');
+ var ws=wrongSet();
+ var ks=wrongKeys().filter(function(w){return !!map[w];});
+ var open=ks.filter(function(w){return !ws[w].ok;});
+ var fixed=ks.filter(function(w){return !!ws[w].ok;});
+ var dueAll=Object.keys(S.rev).filter(isDue);
+ if($('w-wrong-sum'))$('w-wrong-sum').textContent='共 '+ks.length+' · 未攻下 '+open.length+' · 已攻下 '+fixed.length;
+ if($('w-weak-n'))$('w-weak-n').textContent=dueAll.length?('复习队列到期 '+dueAll.length+' 词'):'复习队列今天没有到期词';
+ var rb=$('w-wrong-retry');if(rb){rb.textContent='重练未攻下'+(open.length?'（'+open.length+'）':'');rb.disabled=!open.length;}
+ var ab=$('w-wrong-all');if(ab){ab.textContent='全部重练'+(ks.length?'（'+ks.length+'）':'');ab.disabled=!ks.length;}
+ var cb=$('w-wrong-clear');if(cb)cb.disabled=!ks.length;
+ if(!ks.length){host.innerHTML='<div class="w-empty">错题本还是空的。测试里判「半对 / 错」的词、学习里点「不认识」的词，都会自动记进来；之后测对了会标成「已攻下」，记录仍留在本子里。</div>';paintExamCounts();return;}
+ function row(w){
+  var o=map[w],e=ws[w]||{},dd=e.last?diffDays(e.last):0;
+  var when=e.last?(dd<=0?'今天写错':(dd+' 天前写错')):'早前写错';
+  return '<div class="w-item"><p>'+esc(o.w)+'<em>'+esc(o.t||'')+' · 错 '+(e.n||1)+' 次 · '+when+'</em></p><span class="w-badge '+(e.ok?'ok':'bad')+'">'+(e.ok?'已攻下':'未攻下')+'</span><button data-w="'+esc(w)+'" type="button">'+(e.ok?'再练':'练')+'</button></div>';
+ }
+ var show=open.concat(fixed);
+ host.innerHTML=show.slice(0,20).map(row).join('')+(show.length>20?'<p class="w-empty">共 '+show.length+' 词，先显示 20 个（未攻下的在前）。要一次过完就点上面的「全部重练」。</p>':'');
+ paintExamCounts();
 }
 function paintWord(){
  cur=pool[pi]||null;
@@ -2502,7 +2565,7 @@ function paintWord(){
  else{$('w-word').style.display='';$('w-ph').style.display='';}
  if(ph==='done')renderDone();
  if(ph==='test'&&$('w-in'))$('w-in').focus();
- paintBatch();
+ paintBatch();paintExamCounts();
 }
 var BN=20;
 function batchOn(){return !!(S.batch&&S.batch.list&&S.batch.list.length);}
@@ -2524,28 +2587,67 @@ function newBatch(n){
  if(!ALL.length)return;
  n=n||BN;
  var list=pickBatch(n);
- S.batch={list:list,i:0,phase:'study',res:{}};
+ S.batch={list:list,i:0,phase:'study',res:{},kind:'batch'};
  pool=list.map(mapWord).filter(Boolean);
  pi=0;S.cur=0;save();paintWord();
+}
+function shuffleArr(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function examPool(kind){
+ var ws=wrongSet();
+ if(kind==='all')return ALL.slice();
+ if(kind==='known')return poolFor(S.scope).filter(function(x){return !!S.know[x.w];});
+ if(kind==='wrong')return poolFor(S.scope).filter(function(x){return ws[x.w]&&!ws[x.w].ok;});
+ if(kind==='wrongAll')return poolFor(S.scope).filter(function(x){return !!ws[x.w];});
+ return ALL.slice();
+}
+function startExam(kind,n){
+ var cand=examPool(kind);
+ if(!cand.length){
+  if(kind==='known')alert('还没有标记为学过的词。先在「① 学」里过一批，再回来考。');
+  else if(kind==='wrong'||kind==='wrongAll')alert('错题本还是空的。测试里判「半对 / 错」的词会自动进来。');
+  else alert('这个范围没有可考的词。');
+  return;
+ }
+ if(kind==='wrong'||kind==='wrongAll'){
+  var rnd={};cand.forEach(function(x){rnd[x.w]=Math.random();});
+  cand=cand.slice().sort(function(a,b){
+   var ea=wrongSet()[a.w]||{},eb=wrongSet()[b.w]||{};
+   return ((eb.n||0)-(ea.n||0))||(rnd[a.w]-rnd[b.w]);
+  });
+ }else{
+  cand=shuffleArr(cand.slice());
+ }
+ n=n||BN;
+ var pick=cand.slice(0,Math.min(n,cand.length));
+ S.batch={list:pick.map(function(x){return x.w;}),i:0,phase:'test',res:{},kind:kind};
+ pool=pick;pi=0;S.cur=0;save();paintWord();
+ var v=$('view-words');if(v)v.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function bAdvance(){
  var b=S.batch;if(!b)return;
  b.i=(b.i|0)+1;
  if(b.i>=b.list.length){
-  if(b.phase==='study'){b.phase='test';b.i=0;save();paintWord();return;}
+  if(b.phase==='study'){b.phase='test';b.i=0;pi=0;S.cur=0;save();paintWord();return;}
   b.phase='done';save();paintWord();return;
  }
+ pi=Math.min(b.i,Math.max(0,pool.length-1));S.cur=pi;
  save();paintWord();
 }
 function paintBatch(){
  var b=S.batch;if(!$('w-step-study'))return;
  var n=b?b.list.length:0,i=b?(b.i|0):0;
+ var kind=(b&&b.kind)?b.kind:'batch',exam=kind!=='batch';
  var sDone=b?(b.phase==='study'?i:n):0;
  var tDone=b?(b.phase==='test'?i:(b.phase==='done'?n:0)):0;
  $('w-bp-study').textContent=sDone+' / '+n;
  $('w-bp-test').textContent=tDone+' / '+n;
+ $('w-step-study').style.display=exam?'none':'';
  $('w-step-study').className='w-bstep'+(b&&b.phase==='study'?' on':'')+(sDone>=n&&n?' done':'');
- $('w-step-test').className='w-bstep'+(b&&b.phase==='test'?' on':'')+(b&&b.phase==='done'?' done':'');
+ $('w-step-test').className='w-bstep'+(b&&b.phase==='test'?' on':'')+((b&&b.phase==='done')?' done':'');
+ var ar=document.querySelector('#w-batchbar .w-barrow');if(ar)ar.style.display=exam?'none':'';
+ var lb=$('w-step-test').querySelector('b');if(lb)lb.textContent=exam?'试卷':'② 测';
+ var nb=$('w-newbatch');
+ if(nb)nb.textContent=exam?(kind==='known'?'换一组学过的':((kind==='wrong'||kind==='wrongAll')?'再抓一轮错题':'换一组题')):'换一批';
 }
 function renderDone(){
  var host=$('w-done'),b=S.batch;if(!host||!b)return;
@@ -2553,27 +2655,31 @@ function renderDone(){
  var full=[],half=[],miss=[];
  b.list.forEach(function(w){var v=b.res?b.res[w]:0;if(v===2)full.push(w);else if(v===1)half.push(w);else miss.push(w);});
  var n=b.list.length,rate=n?Math.round((full.length+half.length*0.5)/n*100):0;
+ var kind=b.kind||'batch',exam=kind!=='batch';
+ var title=kind==='known'?('所学测试 · '+n+' 题测完'):(kind==='all'?('总体测试 · '+n+' 题测完'):((kind==='wrong'||kind==='wrongAll')?('错题重练 · '+n+' 词测完'):('本批 '+n+' 个词测完')));
  function chips(arr,cls){return arr.map(function(w){return '<button class="w-chip '+cls+'" data-rew="'+esc(w)+'" type="button">'+esc(w)+'</button>';}).join('');}
- host.innerHTML='<div class="w-donebox"><h3>本批 '+n+' 个词测完</h3>'+
+ host.innerHTML='<div class="w-donebox"><h3>'+title+'</h3>'+
   '<p class="w-donerow"><b>'+full.length+'</b>全对 · <b>'+half.length+'</b>半对 · <b>'+miss.length+'</b>错 ｜ 得分率 '+rate+'%</p>'+
   (miss.length?'<div class="w-anslab">没写对 · 点词重练</div><div class="w-chips">'+chips(miss,'bad')+'</div>':'')+
   (half.length?'<div class="w-anslab">半对</div><div class="w-chips">'+chips(half,'half')+'</div>':'')+
   (full.length?'<div class="w-anslab">全对</div><div class="w-chips">'+chips(full,'ok')+'</div>':'')+
-  '<div class="w-donebtns"><button class="w-primary" id="w-again" type="button">换一批新词</button>'+
+  '<div class="w-donebtns"><button class="w-primary" id="w-again" type="button">'+(exam?'再来一轮':'换一批新词')+'</button>'+
   ((miss.length+half.length)?'<button class="w-sec" id="w-reonly" type="button">只重测没对的 '+(miss.length+half.length)+' 词</button>':'')+
+  (exam?'<button class="w-sec" id="w-backbatch" type="button">回到批学习</button>':'')+
   '</div></div>';
  host.onclick=function(e){
   var t=e.target?e.target.closest('button[data-rew]'):null;
-  if(t){var w=t.getAttribute('data-rew');S.batch={list:[w],i:0,phase:'test',res:{}};pool=[map[w]].filter(Boolean);pi=0;S.cur=0;save();paintWord();return;}
-  if(e.target&&e.target.id==='w-again'){newBatch(BN);return;}
+  if(t){var w=t.getAttribute('data-rew');S.batch={list:[w],i:0,phase:'test',res:{},kind:'wrong'};pool=[map[w]].filter(Boolean);pi=0;S.cur=0;save();paintWord();return;}
+  if(e.target&&e.target.id==='w-again'){if(exam)startExam(kind,BN);else newBatch(BN);return;}
+  if(e.target&&e.target.id==='w-backbatch'){newBatch(BN);return;}
   if(e.target&&e.target.id==='w-reonly'){
    var keep=b.list.filter(function(w){return (b.res?b.res[w]:0)!==2;});
-   S.batch={list:keep,i:0,phase:'test',res:{}};
+   S.batch={list:keep,i:0,phase:'test',res:{},kind:kind};
    pool=keep.map(function(w){return map[w];}).filter(Boolean);pi=0;S.cur=0;save();paintWord();return;
   }
  };
 }
-function paintAll(){paintStats();paintHeat();paintWeak();paintWord();}
+function paintAll(){paintStats();paintHeat();paintWeak();paintExamCounts();paintWord();}
 
 var CN2EN={'及物动词':'vt','不及物动词':'vi','名词':'n','动词':'v','形容词':'adj','副词':'adv','介词':'prep','连词':'conj','代词':'pron','数词':'num','冠词':'art'};
 function parse(txt){
@@ -2673,8 +2779,8 @@ function rec(score){
   d.t++;
   if(score===2)d.r++;
  }
- if(score===0||score===1){S.weak[w]=(S.weak[w]||0)+1;}
- else if(score===2){S.know[w]=1;delete S.weak[w];}
+ if(score===0||score===1){markWrong(w);}
+ else if(score===2){S.know[w]=1;delete S.weak[w];markFixed(w);}
  sched(w,score);
  if(S.batch&&S.batch.list&&S.batch.list.indexOf(w)>=0){S.batch.res=S.batch.res||{};S.batch.res[w]=score;}
  save();paintStats();paintHeat();paintWeak();
@@ -2689,13 +2795,14 @@ function jumpTo(w){
   for(var j=0;j<pool.length;j++){if(pool[j].w===w){idx=j;break;}}
  }
  if(idx<0)return;
- S.batch={list:[w],i:0,phase:'test',res:{}};pool=[pool[idx]].filter(Boolean);pi=0;S.cur=0;save();paintWord();
+ S.batch={list:[w],i:0,phase:'test',res:{},kind:'wrong'};pool=[pool[idx]].filter(Boolean);pi=0;S.cur=0;save();paintWord();
  var v=$('view-words');if(v)v.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function setScope(g){
  S.scope=g;
  var bs=$('w-scope').querySelectorAll('button');
  for(var i=0;i<bs.length;i++)bs[i].classList.toggle('on',bs[i].getAttribute('data-g')===g);
+ paintExamCounts();
 }
 function exportJson(){
  var blob=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});
@@ -2716,6 +2823,10 @@ function importJson(file){
    });
    if(o.know)Object.keys(o.know).forEach(function(k){S.know[k]=o.know[k];});
    if(o.weak)Object.keys(o.weak).forEach(function(k){S.weak[k]=Math.max(o.weak[k]||0,S.weak[k]||0);});
+   if(o.wrong)Object.keys(o.wrong).forEach(function(k){
+    var a1=o.wrong[k]||{},b1=S.wrong[k]||{n:0,last:'',ok:0};
+    S.wrong[k]={n:Math.max(a1.n||0,b1.n||0),last:(a1.last||b1.last||''),fix:(a1.fix||b1.fix||''),ok:Math.max(a1.ok||0,b1.ok||0)};
+   });
    if(o.rev)Object.keys(o.rev).forEach(function(k){S.rev[k]=o.rev[k];});
    save();paintAll();alert('导入完成，记录已合并（取较大的那份）。');
   }catch(e){alert('这个文件读不出来，确认是本站「导出 JSON」得到的文件。');}
@@ -2740,7 +2851,7 @@ function bind(){
  $('w-noknow').onclick=function(){
   if(!cur)return;
   if(S.batch&&S.batch.phase==='study'){
-   S.weak[cur.w]=(S.weak[cur.w]||0)+1;sched(cur.w,0);var d1=today();d1.s++;save();paintStats();paintHeat();paintWeak();bAdvance();return;
+   markWrong(cur.w);sched(cur.w,0);var d1=today();d1.s++;save();paintStats();paintHeat();paintWeak();bAdvance();return;
   }
   rec(0);
  };
@@ -2784,6 +2895,16 @@ function bind(){
  $('w-weak').onclick=function(e){
   var t=e.target.closest('button[data-w]');if(!t)return;
   jumpTo(t.getAttribute('data-w'));
+ };
+ if($('w-ex-known'))$('w-ex-known').onclick=function(){startExam('known',BN);};
+ if($('w-ex-all'))$('w-ex-all').onclick=function(){startExam('all',BN);};
+ if($('w-ex-wrong'))$('w-ex-wrong').onclick=function(){startExam('wrong',BN);};
+ if($('w-wrong-retry'))$('w-wrong-retry').onclick=function(){startExam('wrong',BN);};
+ if($('w-wrong-all'))$('w-wrong-all').onclick=function(){startExam('wrongAll',BN);};
+ if($('w-wrong-clear'))$('w-wrong-clear').onclick=function(){
+  if(!wrongKeys().length)return;
+  if(!confirm('清空错题本？只清「写错过」的记录，已学标记和复习队列都保留。'))return;
+  S.wrong={};save();paintWeak();paintExamCounts();
  };
  if($('w-in'))$('w-in').addEventListener('keydown',function(e){
   if(e.key==='Enter'&&!e.isComposing){e.preventDefault();doCheck();}
