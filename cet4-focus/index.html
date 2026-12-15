@@ -659,6 +659,18 @@ html.night #view-today .tg-table tbody tr:hover td{background:#20281f}
 #view-words .w-eval button{border:1px solid #b9c7bd;background:transparent;color:var(--teal);border-radius:8px;padding:9px 20px;font-size:15px;cursor:pointer;font-family:inherit}
 #view-words .w-eval button[data-s="2"]{border-color:#4b7d5b;color:#2c5f3f}
 #view-words .w-eval button[data-s="0"]{border-color:#b2483a;color:#a2412f}
+#view-words .w-ex{margin-top:16px;border-top:1px dashed #dfe5d8;padding-top:10px}
+#view-words .w-ex .w-anslab{margin-top:0}
+#view-words .w-exline{font-family:"Times New Roman",Georgia,serif;font-size:17px;line-height:1.62;color:var(--ink);margin:0 0 12px}
+#view-words .w-exline b{color:#8a5a1f;font-weight:600}
+#view-words .w-excn{display:block;font-family:"Microsoft YaHei",sans-serif;font-size:13.5px;line-height:1.75;color:var(--muted);margin-top:4px}
+#view-words .w-exsrc{display:inline-block;margin-top:6px;font-family:"Microsoft YaHei",sans-serif;font-size:11.5px;color:#7d6b47;border:1px solid #e4dcc6;border-radius:5px;padding:1px 7px;background:#fbf8f0}
+#view-words .w-exwait{font-size:13px;color:var(--muted);margin:0}
+html.night #view-words .w-ex{border-color:#39443a}
+html.night #view-words .w-exline{color:#e3ebe3}
+html.night #view-words .w-exline b{color:#e0b169}
+html.night #view-words .w-excn{color:#9aa79c}
+html.night #view-words .w-exsrc{color:#c3b492;border-color:#4a4634;background:#2a2b22}
 #view-words .w-list{display:grid;gap:8px}
 #view-words .w-item{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--bg);display:flex;align-items:center;gap:10px;justify-content:space-between}
 #view-words .w-item p{margin:0;font-size:15px;line-height:1.7;color:var(--ink);flex:1 1 auto;font-family:"Microsoft YaHei",sans-serif}
@@ -1333,6 +1345,11 @@ html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,
   <p class="w-verdict" id="w-verdict"></p>
   <div class="w-eval" id="w-eval"><button data-s="2" type="button">全对</button><button data-s="1" type="button">半对</button><button data-s="0" type="button">错</button></div>
  </div>
+
+ <div id="w-ex" class="w-ex" hidden>
+  <div class="w-anslab">例句</div>
+  <div id="w-ex-body"></div>
+ </div>
 </div>
 
 <div class="w-card">
@@ -1441,6 +1458,18 @@ function loadReadBank(cb){
   sc.src="./阅读题库.js?v=2";
   sc.onload=function(){__rbLoaded=true;__rbLoading=false;var a=__rbCbs;__rbCbs=[];for(var i=0;i<a.length;i++){try{a[i]&&a[i]()}catch(e){}}};
   sc.onerror=function(){__rbLoading=false;};
+  document.head.appendChild(sc);
+}
+var __exLoaded=false,__exLoading=false,__exCbs=[];
+function loadExBank(cb){
+  if(__exLoaded){cb&&cb();return;}
+  if(cb)__exCbs.push(cb);
+  if(__exLoading)return;
+  __exLoading=true;
+  var sc=document.createElement("script");
+  sc.src="./例句库.js?v=1";
+  sc.onload=function(){__exLoaded=true;__exLoading=false;var a=__exCbs;__exCbs=[];for(var i=0;i<a.length;i++){try{a[i]&&a[i]()}catch(e){}}};
+  sc.onerror=function(){__exLoading=false;};
   document.head.appendChild(sc);
 }
 </script>
@@ -2411,6 +2440,7 @@ function paintWord(){
  $('w-ph').textContent=(cur&&cur.ph)?('/'+cur.ph.replace(/ә/g,'ə')+'/'):'';
  $('w-pos-idx').textContent=(pool.length?pi+1:0)+' / '+pool.length;
  $('w-ans').hidden=true;
+ var bx0=$('w-ex');if(bx0){bx0.hidden=true;if($('w-ex-body'))$('w-ex-body').innerHTML='';}
  $('w-eval').hidden=false;
  ansScore=null;
  if($('w-check'))$('w-check').textContent='对答案';
@@ -2460,6 +2490,19 @@ function hitCn(user,rs){
  }
  return false;
 }
+function paintEx(){
+ var box=$('w-ex'),body=$('w-ex-body');
+ if(!box||!body||!cur)return;
+ if(!window.EXW){box.hidden=false;body.innerHTML='<p class="w-exwait">例句加载中…</p>';return;}
+ var arr=window.EXW[cur.w];
+ if(!arr||!arr.length){box.hidden=true;body.innerHTML='';return;}
+ var re=new RegExp('\\b('+cur.w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'[a-z]{0,6})\\b','gi');
+ body.innerHTML=arr.slice(0,2).map(function(x){
+  var en=esc(x.e).replace(re,'<b>$1</b>');
+  return '<p class="w-exline">'+en+(x.c?'<span class="w-excn">'+esc(x.c)+'</span>':'')+(x.s?'<span class="w-exsrc">'+esc(x.s)+'</span>':'')+'</p>';
+ }).join('');
+ box.hidden=false;
+}
 function showAns(sc,info){
  $('w-ref').innerHTML='<b>'+esc(cur.p||'—')+'</b>'+esc(cur.t||'');
  var v=$('w-verdict');
@@ -2479,6 +2522,8 @@ function showAns(sc,info){
    +'<br>综合：'+s3;
  }
  $('w-ans').hidden=false;
+ if(typeof loadExBank==='function')loadExBank(paintEx);else paintEx();
+ paintEx();
 }
 function doCheck(){
  if(!cur)return;
