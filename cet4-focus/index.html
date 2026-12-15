@@ -701,6 +701,32 @@ html.night #view-words .w-exsrc{color:#c3b492;border-color:#4a4634;background:#2
 #view-words .w-logkpi s{text-decoration:none;font-size:11.5px;color:var(--muted)}
 #view-words .w-spark{flex:1 1 auto;max-width:520px;margin-left:auto;height:58px;display:block}
 @media (max-width:559px){#view-words .w-logtop{gap:12px}#view-words .w-spark{max-width:none;width:100%;margin:4px 0 0}}
+#view-words .w-gbar{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:4px 0 2px}
+#view-words .w-glist{display:grid;border-top:1px solid var(--line);margin:4px 0 12px}
+#view-words .w-grow{display:flex;align-items:center;gap:12px;padding:9px 2px;border-bottom:1px dashed var(--line)}
+#view-words .w-grow.ok{background:rgba(47,125,99,.05)}
+#view-words .w-grow.bad{background:rgba(162,65,47,.06)}
+#view-words .w-gn{font-family:var(--num);font-variant-numeric:lining-nums tabular-nums;font-size:12px;color:#b09572;flex:0 0 22px}
+#view-words .w-gmain{flex:1 1 auto;min-width:0}
+#view-words .w-gtop{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+#view-words .w-gw{font-family:"Times New Roman",Times,serif;font-size:21px;line-height:1.3;color:var(--ink);letter-spacing:.01em}
+#view-words .w-gph{font-family:var(--num);font-variant-numeric:lining-nums tabular-nums;font-size:12.5px;color:var(--muted)}
+#view-words .w-gcn{font-size:13px;line-height:1.65;color:#5f7069;margin-top:1px}
+#view-words .w-gcn b{font-family:var(--num);font-size:12.5px;color:#8a9a8f;font-weight:500;margin-right:2px}
+#view-words .w-gmk{display:flex;gap:6px;flex:0 0 auto}
+#view-words .w-gmk button{width:30px;height:30px;border-radius:50%;border:1px solid #d5ddd2;background:var(--paper);color:#9aa79c;font-size:13px;line-height:1;cursor:pointer;padding:0}
+#view-words .w-gmk .w-gok.on{background:#2f7d63;border-color:#2f7d63;color:#fff}
+#view-words .w-gmk .w-gno.on{background:#a2412f;border-color:#a2412f;color:#fff}
+#view-words .w-gbtns{display:flex;gap:9px;flex-wrap:wrap;margin:2px 0 10px}
+#view-words .w-gbtns button:disabled{opacity:.45;cursor:default}
+html.night #view-words .w-gcn{color:#9aa79c}
+html.night #view-words .w-gcn b{color:#8FA396}
+html.night #view-words .w-grow.ok{background:rgba(127,208,176,.07)}
+html.night #view-words .w-grow.bad{background:rgba(231,155,132,.08)}
+html.night #view-words .w-gmk button{background:#1b211c;border-color:#3a443c;color:#93a89a}
+html.night #view-words .w-gmk .w-gok.on{background:#2f7d63;border-color:#2f7d63;color:#fff}
+html.night #view-words .w-gmk .w-gno.on{background:#8a4b3c;border-color:#8a4b3c;color:#fff}
+@media(max-width:559px){#view-words .w-gw{font-size:19px}#view-words .w-grow{gap:9px}#view-words .w-gmk button{width:28px;height:28px}}
 #view-words .w-loglist{display:grid;gap:6px}
 #view-words .w-logrow{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;font-size:13px;color:#4f6357;border-bottom:1px dashed var(--line);padding:6px 0}
 #view-words .w-logrow b{font-family:var(--num);font-variant-numeric:lining-nums tabular-nums;font-size:15px;color:var(--teal);font-weight:600}
@@ -1394,7 +1420,7 @@ html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,
 </div>
 
 <div class="w-card">
- <div class="w-cardtop"><span class="w-eyebrow">一个一个过</span><span class="w-idxnav"><button id="w-prev" type="button" title="上一个（不计分）" aria-label="上一个">&#8249;</button><span class="w-idx" id="w-pos-idx">0 / 0</span><button id="w-next" type="button" title="下一个（不计分）" aria-label="下一个">&#8250;</button></span></div>
+ <div class="w-cardtop"><span class="w-eyebrow">一页十个</span><span class="w-idxnav"><button id="w-prev" type="button" title="上一个（不计分）" aria-label="上一个">&#8249;</button><span class="w-idx" id="w-pos-idx">0 / 0</span><button id="w-next" type="button" title="下一个（不计分）" aria-label="下一个">&#8250;</button></span></div>
  <div class="w-bar2">
   <div class="w-batch" id="w-batchbar"><span class="w-bstep on" id="w-step-study"><b>① 学</b><s id="w-bp-study">0 / 20</s></span><span class="w-barrow">→</span><span class="w-bstep" id="w-step-test"><b>② 测</b><s id="w-bp-test">0 / 20</s></span><button class="w-mini" id="w-newbatch" type="button">换一批</button></div>
   <button class="w-mini" id="w-shuffle" type="button" title="把当前范围的词打乱顺序">打乱</button>
@@ -1404,6 +1430,13 @@ html.night .ring-card{border-color:#2a5a48;box-shadow:0 0 0 1px rgba(47,255,170,
  <div class="w-examrow" id="w-examrow"><span class="w-examlab">考试</span><button class="w-exam" id="w-ex-known" type="button">所学测试<s id="w-ex-n-known">0</s></button><button class="w-exam" id="w-ex-all" type="button">总体测试<s id="w-ex-n-all2">20</s></button><button class="w-exam" id="w-ex-wrong" type="button">错题重练<s id="w-ex-n-wrong">0</s></button></div>
  <div class="w-word" id="w-word">—</div>
  <div class="w-ph" id="w-ph"></div>
+
+ <div id="w-grid" hidden>
+  <div class="w-gbar"><span class="w-eyebrow" id="w-glab">本页 10 词</span><span class="w-idx" id="w-gpage"></span></div>
+  <div class="w-glist" id="w-glist"></div>
+  <div class="w-gbtns"><button class="w-sec" id="w-gprev" type="button">上一页</button><button class="w-sec" id="w-gtest" type="button">开始测试</button><button class="w-primary" id="w-gnext" type="button">下一页</button></div>
+  <p class="w-note" id="w-gnote">一页 10 个，单词和中文一起看。右边 ✓ 记为学过、✗ 直接进错题本；不点也算学过，翻页时自动记。</p>
+ </div>
 
  <div id="w-study">
   <div class="w-btns"><button class="w-primary" id="w-reveal" type="button">看释义</button><button class="w-ok" id="w-know" type="button">认识</button><button class="w-bad" id="w-noknow" type="button">不认识</button><button class="w-sec" id="w-skip" type="button">换一个</button></div>
@@ -2519,7 +2552,7 @@ function buildPool(){
  if(!pool.length)pool=ALL.slice();
  pi=Math.min(Math.max(0,S.cur|0),pool.length-1);
 }
-function step(d){if(!pool.length)return;pi=(pi+d+pool.length)%pool.length;S.cur=pi;if(S.batch&&S.batch.phase!=='done')S.batch.i=pi;save();paintWord();paintBatch();}
+function step(d){if(S.batch&&S.batch.phase==='study'&&(S.batch.kind||'batch')==='batch'){gTurn(d);return;}if(!pool.length)return;pi=(pi+d+pool.length)%pool.length;S.cur=pi;if(S.batch&&S.batch.phase!=='done')S.batch.i=pi;save();paintWord();paintBatch();}
 function total(){var n=0;Object.keys(S.days).forEach(function(k){var e=S.days[k];n+=(e.s||0)+(e.t||0);});return n;}
 function streak(){
  var n=0,x=new Date(),first=true;
@@ -2596,7 +2629,9 @@ function paintWord(){
  cur=pool[pi]||null;
  $('w-word').textContent=cur?cur.w:'—';
  $('w-ph').textContent=(cur&&cur.ph)?('/'+cur.ph.replace(/ә/g,'ə')+'/'):'';
- $('w-pos-idx').textContent=(pool.length?pi+1:0)+' / '+pool.length;
+ var st0=(S.batch&&(S.batch.phase||'study'))||'study';
+ if(st0==='study'&&S.batch){$('w-pos-idx').textContent='第 '+(bPage()+1)+' / '+gPages()+' 页';}
+ else{$('w-pos-idx').textContent=(pool.length?pi+1:0)+' / '+pool.length;}
  $('w-ans').hidden=true;
  var bx0=$('w-ex');if(bx0){bx0.hidden=true;if($('w-ex-body'))$('w-ex-body').innerHTML='';}
  $('w-eval').hidden=false;
@@ -2609,15 +2644,71 @@ function paintWord(){
  if($('w-pos-pick')){var pb0=$('w-pos-pick').querySelectorAll('button');for(var q0=0;q0<pb0.length;q0++){pb0[q0].classList.remove('on');pb0[q0].style.removeProperty('background-color');pb0[q0].style.removeProperty('color');}}
  var ph=(S.batch&&S.batch.phase)||'study';
  $('w-test').hidden=ph!=='test';
- $('w-study').hidden=ph!=='study';
+ $('w-study').hidden=true;
+ var gd0=$('w-grid');if(gd0)gd0.hidden=(ph!=='study'||((S.batch&&S.batch.kind&&S.batch.kind!=='batch')));
  if($('w-done'))$('w-done').hidden=ph!=='done';
  if(ph==='done'&&S.batch){$('w-word').style.display='none';$('w-ph').style.display='none';$('w-pos-idx').textContent=S.batch.list.length+' / '+S.batch.list.length;}
+ else if(ph==='study'&&S.batch&&(S.batch.kind||'batch')==='batch'){$('w-word').style.display='none';$('w-ph').style.display='none';paintGrid();}
  else{$('w-word').style.display='';$('w-ph').style.display='';}
  if(ph==='done')renderDone();
  if(ph==='test'&&$('w-in'))$('w-in').focus();
  paintBatch();paintExamCounts();if(ph==='done')paintLog();
 }
-var BN=20;
+var BN=20,GP=10;
+function bPage(){return (S.batch&&(S.batch.page|0))||0;}
+function gPages(){var b=S.batch;return b?Math.max(1,Math.ceil(b.list.length/GP)):1;}
+function gSlice(){var b=S.batch;if(!b)return [];var p=bPage()*GP;return b.list.slice(p,p+GP);}
+function gState(w){
+ var m=(S.batch&&S.batch.mark)||{};
+ if(m[w]===1)return 1; if(m[w]===0)return 0;
+ if(S.know[w])return 1;
+ var x=S.wrong[w]; if(x&&!x.ok)return 0;
+ return -1;
+}
+function gMark(w,v){
+ if(!S.batch)return;
+ S.batch.mark=S.batch.mark||{};
+ if(v===1){S.batch.mark[w]=1;S.know[w]=1;}
+ else{S.batch.mark[w]=0;markWrong(w);sched(w,0);}
+ save();paintGrid();paintStats();paintHeat();paintWeak();paintExamCounts();paintBatch();
+}
+function gSeal(){
+ if(!S.batch)return;
+ S.batch.mark=S.batch.mark||{};
+ gSlice().forEach(function(w){S.batch.mark[w]=1;S.know[w]=1;});
+}
+function gStartTest(){
+ var b=S.batch;if(!b)return;
+ gSeal();b.phase='test';b.i=0;save();paintWord();paintBatch();
+}
+function gTurn(d){
+ var b=S.batch;if(!b)return;
+ var p=bPage(),tot=gPages();
+ if(d>0){gSeal();if(p>=tot-1){gStartTest();return;}b.page=p+1;}
+ else{if(p<=0)return;b.page=p-1;}
+ save();paintWord();paintBatch();
+}
+function paintGrid(){
+ var box=$('w-glist');if(!box)return;
+ var b=S.batch;if(!b){box.innerHTML='';return;}
+ var p=bPage(),tot=gPages(),ws=gSlice();
+ if($('w-gpage'))$('w-gpage').textContent='第 '+(p+1)+' / '+tot+' 页';
+ if($('w-glab'))$('w-glab').textContent=(p*GP+1)+'–'+(p*GP+ws.length)+' 词 · 共 '+b.list.length+' 词';
+ var map={};ALL.forEach(function(x){map[x.w]=x;});
+ box.innerHTML=ws.map(function(w,ii){
+  var o=map[w]||{w:w,ph:'',p:'',t:''},st=gState(w),no=p*GP+ii+1;
+  return '<div class="w-grow'+(st===1?' ok':(st===0?' bad':''))+'" data-w="'+esc(w)+'">'+
+   '<b class="w-gn">'+(no<10?'0':'')+no+'</b>'+
+   '<div class="w-gmain"><div class="w-gtop"><span class="w-gw">'+esc(o.w)+'</span>'+(o.ph?'<span class="w-gph">/'+esc(String(o.ph).replace(/ә/g,'ə'))+'/</span>':'')+'</div>'+
+   '<div class="w-gcn">'+(o.p?'<b>'+esc(o.p)+'</b> ':'')+esc(o.t||'')+'</div></div>'+
+   '<div class="w-gmk"><button type="button" class="w-gok'+(st===1?' on':'')+'" data-m="1" title="这个记住了" aria-label="认识 '+esc(w)+'">✓</button><button type="button" class="w-gno'+(st===0?' on':'')+'" data-m="0" title="不认识，进错题本" aria-label="不认识 '+esc(w)+'">✗</button></div>'+
+  '</div>';
+ }).join('');
+ if($('w-gprev'))$('w-gprev').disabled=(p<=0);
+ var gnext=$('w-gnext'),gtest=$('w-gtest');
+ if(gnext){gnext.hidden=(p>=tot-1);gnext.textContent='下一页（'+((p+1)*GP+1)+'–'+Math.min((p+2)*GP,b.list.length)+'）';}
+ if(gtest){gtest.hidden=(p<tot-1);gtest.textContent='开始测试（'+b.list.length+' 词）';}
+}
 function batchOn(){return !!(S.batch&&S.batch.list&&S.batch.list.length);}
 function mapWord(w){for(var i=0;i<ALL.length;i++){if(ALL[i].w===w)return ALL[i];}return null;}
 function pickBatch(n){
@@ -2637,7 +2728,7 @@ function newBatch(n){
  if(!ALL.length)return;
  n=n||BN;
  var list=pickBatch(n);
- S.batch={list:list,i:0,phase:'study',res:{},kind:'batch'};
+ S.batch={list:list,i:0,page:0,mark:{},phase:'study',res:{},kind:'batch'};
  pool=list.map(mapWord).filter(Boolean);
  pi=0;S.cur=0;save();paintWord();
 }
@@ -2669,7 +2760,7 @@ function startExam(kind,n){
  }
  n=n||BN;
  var pick=cand.slice(0,Math.min(n,cand.length));
- S.batch={list:pick.map(function(x){return x.w;}),i:0,phase:'test',res:{},kind:kind};
+ S.batch={list:pick.map(function(x){return x.w;}),i:0,page:0,mark:{},phase:'test',res:{},kind:kind};
  pool=pick;pi=0;S.cur=0;save();paintWord();
  var v=$('view-words');if(v)v.scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -2698,7 +2789,7 @@ function paintBatch(){
  var b=S.batch;if(!$('w-step-study'))return;
  var n=b?b.list.length:0,i=b?(b.i|0):0;
  var kind=(b&&b.kind)?b.kind:'batch',exam=kind!=='batch';
- var sDone=b?(b.phase==='study'?i:n):0;
+ var sDone=b?(b.phase==='study'?Math.min(((b.page|0)+1)*GP,n):n):0;
  var tDone=b?(b.phase==='test'?i:(b.phase==='done'?n:0)):0;
  $('w-bp-study').textContent=sDone+' / '+n;
  $('w-bp-test').textContent=tDone+' / '+n;
@@ -2940,6 +3031,14 @@ function bind(){
  b=$('w-scope').querySelectorAll('button');
  for(var j=0;j<b.length;j++)b[j].onclick=function(){
   setScope(this.getAttribute('data-g'));newBatch(BN);
+ };
+ if($('w-gprev'))$('w-gprev').onclick=function(){gTurn(-1);};
+ if($('w-gnext'))$('w-gnext').onclick=function(){gTurn(1);};
+ if($('w-gtest'))$('w-gtest').onclick=function(){gStartTest();};
+ if($('w-glist'))$('w-glist').onclick=function(e){
+  var b=e.target.closest('button[data-m]');if(!b)return;
+  var row=b.closest('.w-grow');if(!row)return;
+  gMark(row.getAttribute('data-w'),+b.getAttribute('data-m'));
  };
  $('w-reveal').onclick=function(){if(cur)showAns(0,null);};
  $('w-know').onclick=function(){
